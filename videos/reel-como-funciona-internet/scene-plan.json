@@ -1,0 +1,111 @@
+{
+  "total": 63.866667,
+  "outro": 59.84,
+  "scenes": [
+    {
+      "id": "i01",
+      "file": "01-i01.html",
+      "start": 0,
+      "end": 3.9,
+      "label": "ASÍ FUNCIONA INTERNET",
+      "title": "¿Cómo llega una web?"
+    },
+    {
+      "id": "i02",
+      "file": "02-i02.html",
+      "start": 3.9,
+      "end": 5.98,
+      "label": "LA IDEA PRINCIPAL",
+      "title": "Una red de redes."
+    },
+    {
+      "id": "i03",
+      "file": "03-i03.html",
+      "start": 5.98,
+      "end": 9.58,
+      "label": "LA INFRAESTRUCTURA",
+      "title": "Conexiones de verdad."
+    },
+    {
+      "id": "i04",
+      "file": "04-i04.html",
+      "start": 9.58,
+      "end": 14.62,
+      "label": "PASO 1 · IP",
+      "title": "Necesitas una dirección."
+    },
+    {
+      "id": "i05",
+      "file": "05-i05.html",
+      "start": 14.62,
+      "end": 24.38,
+      "label": "PASO 2 · DNS",
+      "title": "Del nombre a la IP."
+    },
+    {
+      "id": "i06",
+      "file": "06-i06.html",
+      "start": 24.38,
+      "end": 28.86,
+      "label": "PASO 3 · PAQUETES",
+      "title": "Un mensaje. Muchas piezas."
+    },
+    {
+      "id": "i07",
+      "file": "07-i07.html",
+      "start": 28.86,
+      "end": 31.58,
+      "label": "PASO 3 · PAQUETES",
+      "title": "Cada pieza sabe adónde va."
+    },
+    {
+      "id": "i08",
+      "file": "08-i08.html",
+      "start": 31.58,
+      "end": 35.1,
+      "label": "PASO 4 · RUTAS",
+      "title": "De red en red."
+    },
+    {
+      "id": "i09",
+      "file": "09-i09.html",
+      "start": 35.1,
+      "end": 38.22,
+      "label": "PASO 4 · RUTAS",
+      "title": "El camino puede cambiar."
+    },
+    {
+      "id": "i10",
+      "file": "10-i10.html",
+      "start": 38.22,
+      "end": 43.5,
+      "label": "BAJO EL MAR",
+      "title": "También cruza océanos."
+    },
+    {
+      "id": "i11",
+      "file": "11-i11.html",
+      "start": 43.5,
+      "end": 47.46,
+      "label": "PASO 5 · TCP",
+      "title": "Llegan fuera de orden."
+    },
+    {
+      "id": "i12",
+      "file": "12-i12.html",
+      "start": 47.46,
+      "end": 50.18,
+      "label": "PASO 5 · TCP",
+      "title": "Si falta una, se recupera."
+    },
+    {
+      "id": "i13",
+      "file": "13-i13.html",
+      "start": 50.18,
+      "end": 59.84,
+      "label": "ASÍ FUNCIONA INTERNET",
+      "title": "La página ya está aquí."
+    }
+  ],
+  "audio": "assets/vo/narracion.mp3"
+}

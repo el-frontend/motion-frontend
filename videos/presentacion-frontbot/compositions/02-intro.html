@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s2 { position: absolute; inset: 0; }
+#s2 .stage { position: absolute; inset: 0; background: #0B0B0C; perspective: 1800px; font-family: "Montserrat"; color: #ECECEE; }
+#s2 .glow { position: absolute; left: 30cqw; top: -20cqh; width: 80cqw; height: 140cqh; background: radial-gradient(closest-side, rgba(242,163,201,0.10), rgba(242,163,201,0)); }
+#s2 .lbl { position: absolute; left: 5cqw; top: 7cqh; font-family: "JetBrains Mono"; font-weight: 700; font-size: 0.95cqw; letter-spacing: 0.14em; color: #8B8B92; display: flex; align-items: center; gap: 0.7cqw; }
+#s2 .lbl b { display: block; width: 0.55cqw; height: 0.55cqw; border-radius: 50%; background: #F2A3C9; }
+#s2 .hl { position: absolute; left: 5cqw; width: 32cqw; top: 38cqh; font-weight: 900; font-size: 4.2cqw; line-height: 1.02; letter-spacing: -0.025em; color: #ECECEE; }
+#s2 .hl .w { display: inline-block; }
+#s2 .pk { color: #F2A3C9; }
+#s2 .sub { position: absolute; left: 5cqw; width: 30cqw; font-size: 1.45cqw; line-height: 1.45; color: #B4B4BA; }
+#s2 .win { position: absolute; left: 41cqw; top: 13cqh; width: 54cqw; height: 74cqh; background: #111113; border: 1px solid #232326; border-radius: 1.1cqw; box-shadow: 0 4cqw 8cqw rgba(0,0,0,0.55); overflow: hidden; }
+#s2 .bar { height: 4.4cqh; display: flex; align-items: center; gap: 0.5cqw; padding-left: 1.1cqw; border-bottom: 1px solid #232326; position: relative; }
+#s2 .bar i { display: block; width: 0.65cqw; height: 0.65cqw; border-radius: 50%; background: #2E2E33; }
+#s2 .bar .ttl { position: absolute; left: 0; right: 0; text-align: center; font-family: "JetBrains Mono"; font-size: 0.85cqw; color: #8B8B92; }
+#s2 .side { position: absolute; left: 0; top: 4.4cqh; bottom: 0; width: 11.5cqw; background: #0F0F11; border-right: 1px solid #232326; padding: 1.2cqw 0.8cqw; }
+#s2 .nav { font-size: 0.95cqw; color: #B4B4BA; padding: 0.45cqw 0.6cqw; border-radius: 0.5cqw; display: flex; align-items: center; gap: 0.5cqw; white-space: nowrap; }
+#s2 .nav.on { background: #1C1C20; color: #ECECEE; font-weight: 700; }
+#s2 .nav .av { display: block; width: 0.9cqw; height: 0.9cqw; border-radius: 50%; background: #F5B454; flex: none; }
+#s2 .nav .pkav { background: #F2A3C9; }
+#s2 .sec { font-family: "JetBrains Mono"; font-weight: 700; font-size: 0.75cqw; letter-spacing: 0.14em; color: #8B8B92; margin: 1.1cqw 0 0.4cqw 0.6cqw; }
+#s2 .main { position: absolute; left: 11.5cqw; right: 0; top: 4.4cqh; bottom: 0; padding: 1.8cqw 2.2cqw; }
+#s2 .h2 { font-weight: 900; font-size: 1.7cqw; letter-spacing: -0.02em; }
+#s2 .meta { font-family: "JetBrains Mono"; font-size: 0.85cqw; color: #8B8B92; }
+#s2 .card { background: #18181B; border: 1px solid #232326; border-radius: 0.8cqw; padding: 1cqw 1.2cqw; }
+#s2 .ui { font-size: 1cqw; line-height: 1.45; color: #ECECEE; }
+#s2 .soft { color: #B4B4BA; }
+#s2 .chip { display: inline-flex; align-items: center; gap: 0.45cqw; padding: 0.3cqw 0.8cqw; border-radius: 999px; font-size: 0.85cqw; font-weight: 700; white-space: nowrap; }
+#s2 .chip b { display: block; width: 0.5cqw; height: 0.5cqw; border-radius: 50%; background: currentColor; }
+#s2 .c-draft { color: #F5B454; background: rgba(245,180,84,0.12); }
+#s2 .c-ok { color: #5FD08A; background: rgba(95,208,138,0.12); }
+#s2 .c-fly { color: #6AA7FF; background: rgba(106,167,255,0.12); }
+#s2 .c-pub { color: #B58CFF; background: rgba(181,140,255,0.12); }
+#s2 .btn { position: absolute; display: flex; align-items: center; justify-content: center; border-radius: 0.6cqw; font-size: 1cqw; font-weight: 700; }
+#s2 .btn.pkb { background: #F2A3C9; color: #1A0F15; }
+#s2 .btn.ghost { border: 1px solid #2A2A2E; color: #ECECEE; background: #18181B; }
+#s2 .cur { position: absolute; left: 0; top: 0; width: 1.6cqw; opacity: 0; }
+#s2 .cur svg { display: block; width: 1.6cqw; }
+#s2 .ring { position: absolute; left: -2cqw; top: -2cqw; width: 4cqw; height: 4cqw; border-radius: 50%; border: 0.25cqw solid #F2A3C9; opacity: 0; }
+#s2 .mascot { display: block; }
+
+#s2 .ghostwin { left: 23cqw; top: 30cqh; width: 54cqw; height: 66cqh; opacity: 0.25; }
+#s2 .mascot { position: absolute; left: 41.5cqw; top: 12cqh; width: 17cqw; }
+#s2 .word { position: absolute; left: 0; right: 0; top: 52cqh; text-align: center; font-weight: 900; font-size: 7.2cqw; letter-spacing: -0.035em; line-height: 1; }
+#s2 .word .w { display: inline-block; }
+#s2 .tag { position: absolute; left: 0; right: 0; top: 66cqh; text-align: center; font-size: 1.8cqw; color: #B4B4BA; }
+#s2 .tag .w { display: inline-block; }
+</style>
+      <div id="root" data-composition-id="s2" data-duration="7.40">
+        <div id="s2"><div class="stage"><div class="glow" style="left:10cqw"></div>
+<div class="win ghostwin"><img src="assets/shots/chat-empty.png" alt="" style="position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; object-position:0 0"></div>
+<img class="mascot" src="assets/brand/logo/mascot.png" alt="">
+<div class="word"><span class="w">Frontbot</span></div>
+<div class="tag"><span class="w">Your</span> <span class="w">team</span> <span class="w">of</span> <span class="w pk">AI</span> <span class="w pk">agents,</span> <span class="w">on</span> <span class="w">your</span> <span class="w">Mac</span></div></div></div>
+      </div>
+      <script>
+  const S = "#s2", T0 = 0.4;
+  const tl = gsap.timeline({ paused: true });
+  const enter = (fromBlur) => tl.fromTo(S + " .stage", { opacity: 0, filter: "blur(" + fromBlur + "px)", scale: 1.03 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.6, ease: "power3.out" }, 0);
+  const exit = (d) => tl.to(S + " .stage", { opacity: 0, filter: "blur(10px)", scale: 0.94, duration: 0.5, ease: "power2.in" }, d - 0.5);
+  const words = (sel, t) => tl.fromTo(S + " " + sel + " .w", { yPercent: 40, opacity: 0, filter: "blur(8px)" }, { yPercent: 0, opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "power3.out", stagger: 0.05 }, t);
+  const winIn = (sel, t) => tl.fromTo(S + " " + sel, { rotationX: 18, y: 86, opacity: 0, transformOrigin: "50% 100%" }, { rotationX: 0, y: 0, opacity: 1, duration: 1.2, ease: "expo.out" }, t);
+  const pop = (sel, t, stagger) => tl.fromTo(S + " " + sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.7)", stagger: stagger || 0.08 }, t);
+  const rise = (sel, t, stagger) => tl.fromTo(S + " " + sel, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out", stagger: stagger || 0.08 }, t);
+  const curAt = (x, y, t) => tl.fromTo(S + " .cur", { x: x + 60, y: y + 90, opacity: 0 }, { x: x, y: y, opacity: 1, duration: 0.7, ease: "power3.out" }, t);
+  const curTo = (x, y, t, d) => tl.to(S + " .cur", { x: x, y: y, duration: d || 0.7, ease: "power2.inOut" }, t);
+  const click = (t, target) => {
+    tl.to(S + " .cur svg", { scale: 0.85, transformOrigin: "0% 0%", duration: 0.1, ease: "power2.in" }, t);
+    tl.to(S + " .cur svg", { scale: 1, duration: 0.25, ease: "back.out(1.7)" }, t + 0.1);
+    tl.fromTo(S + " .ring", { scale: 0, opacity: 0.85 }, { scale: 1, opacity: 0, duration: 0.55, ease: "power2.out" }, t);
+    if (target) {
+      tl.to(S + " " + target, { scale: 0.95, duration: 0.1, ease: "power2.in" }, t);
+      tl.to(S + " " + target, { scale: 1, duration: 0.3, ease: "back.out(1.7)" }, t + 0.1);
+    }
+  };
+  const swap = (outSel, inSel, t) => {
+    tl.to(S + " " + outSel, { opacity: 0, scale: 0.8, duration: 0.2, ease: "power2.in" }, t);
+    tl.fromTo(S + " " + inSel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.7)" }, t + 0.15);
+  };
+  const bob = (sel, t, until) => tl.fromTo(S + " " + sel, { y: 0 }, { y: -9, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor((until - t) / 0.8)) }, t);
+
+  enter(12);
+  winIn(".ghostwin", T0 + 0.1);
+  tl.fromTo(S + " .mascot", { y: -560, scale: 0.8 }, { y: 0, scale: 1, duration: 0.9, ease: "back.out(1.7)" }, T0 + 0.3);
+  tl.fromTo(S + " .mascot", { scaleY: 1 }, { scaleY: 0.9, transformOrigin: "50% 100%", duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1 }, T0 + 1.0);
+  bob(".mascot", T0 + 1.3, T0 + 6.4);
+  words(".word", T0 + 1.2);
+  words(".tag", T0 + 2.6);
+  // zoom-through hacia el chat
+  tl.to(S + " .stage", { scale: 1.5, opacity: 0, filter: "blur(10px)", duration: 0.55, ease: "power2.in" }, T0 + 6.45);
+
+  window.__timelines["s2"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

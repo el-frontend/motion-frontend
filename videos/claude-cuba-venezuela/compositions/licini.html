@@ -1,0 +1,28 @@
+<template>
+  <div id="escena-licini" class="capa" data-composition-id="licini" data-width="1080" data-height="1920">
+    <p id="cc-01" class="clip caption subtitulo" data-start="0.066667" data-duration="2.733333" data-track-index="2"><span>Un desarrollador venezolano llamado Antonio,</span></p>
+    <p id="cc-02" class="clip caption subtitulo" data-start="2.8" data-duration="1.666667" data-track-index="2"><span>Marco Antonio Licini,</span></p>
+    <p id="cc-03" class="clip caption subtitulo" data-start="4.466667" data-duration="1.666667" data-track-index="2"><span>cuenta que publicó un video</span></p>
+    <p id="cc-04" class="clip caption subtitulo" data-start="6.2" data-duration="2.433333" data-track-index="2"><span>diciendo que aún usaba Claude en Venezuela.</span></p>
+    <p id="cc-05" class="clip caption subtitulo" data-start="8.633333" data-duration="1.9" data-track-index="2"><span>Al enterarse de este fenómeno…</span></p>
+    <p id="cc-06" class="clip caption subtitulo" data-start="10.966667" data-duration="1.966667" data-track-index="2"><span>Y quince minutos después</span></p>
+    <p id="cc-07" class="clip caption subtitulo" data-start="13.033333" data-duration="1.866667" data-track-index="2"><span>le llegó el aviso de verificación.</span></p>
+    <p id="cc-08" class="clip caption subtitulo" data-start="14.933333" data-duration="1.2" data-track-index="2"><span>Dice que la completó,</span></p>
+    <p id="cc-09" class="clip caption subtitulo" data-start="16.266667" data-duration="1.5" data-track-index="2"><span>subió su identidad</span></p>
+    <p id="cc-10" class="clip caption subtitulo" data-start="18.166667" data-duration="2.3" data-track-index="2"><span>y le cerraron la cuenta completamente.</span></p>
+    <img id="politica-papel" class="clip inserto" data-start="12.166667" data-duration="3.133333" data-track-index="1" src="ElFrontend-Claude-Cuba-Venezuela/01-Reel-9x16/B-roll/PNG/R07-papel.png" alt="Política de regiones de Anthropic">
+    <section id="politica-letras" class="clip evidencia" data-start="15.3" data-duration="5.2" data-track-index="1"><p class="fuente">Anthropic · Política oficial</p><h2>Cuba y Venezuela no figuran en la lista</h2><div class="extractos"><figure><figcaption>Letra C</figcaption><img src="ElFrontend-Claude-Cuba-Venezuela/03-Fuentes/recortes-del-PDF/letra-C.png" alt="Croacia y Chipre son regiones admitidas"></figure><figure><figcaption>Letra V</figcaption><img src="ElFrontend-Claude-Cuba-Venezuela/03-Fuentes/recortes-del-PDF/letra-V.png" alt="Ciudad del Vaticano y Vietnam son regiones admitidas"></figure></div><p class="fuente-pie">Extractos del documento oficial</p></section>
+    <div id="rotulo-licini" class="clip" data-start="0" data-duration="6.166667" data-track-index="0"><p class="rotulo entrada">Marco Antonio Licini · Testimonio</p></div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-licini .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      window.__timelines["licini"] = tl;
+    })();
+  </script>
+</template>

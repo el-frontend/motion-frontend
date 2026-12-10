@@ -1,0 +1,23 @@
+Tu navegador envía un mensaje cada vez que pide una página. Se llama request HTTP.
+
+Es una petición al servidor, que contesta con una respuesta.
+
+Vamos por partes. El método dice qué quieres hacer: GET para pedir datos, POST para enviarlos, PUT para reemplazarlos y DELETE para borrarlos.
+
+La URL indica a qué recurso le hablas, por ejemplo, la lista de usuarios.
+
+Los headers llevan información extra, como el formato que aceptas.
+
+Y el body contiene los datos que envías, como un formulario. No todas las peticiones lo necesitan.
+
+El servidor responde con un código: doscientos, todo bien; cuatrocientos cuatro, no encontrado; quinientos, error del servidor.
+
+También puede devolver contenido: HTML, JSON o imágenes.
+
+Con HTTPS, el contenido viaja cifrado entre el cliente y el servidor.
+
+Una página puede necesitar muchos requests para cargar sus recursos.
+
+Petición y respuesta. Eso es HTTP.
+
+Sígueme para más.

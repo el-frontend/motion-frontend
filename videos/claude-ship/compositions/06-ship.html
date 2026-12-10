@@ -1,0 +1,37 @@
+<template>
+  <div id="ship" data-composition-id="ship" data-width="1080" data-height="1920">
+    <section class="launch dark terminal">
+      <div class="art terminal-field" aria-hidden="true"><div class="lower"></div></div>
+      <div class="content">
+        <header class="heading">
+          <p class="micro eyebrow">Desde tu terminal</p>
+          <h2 class="launch-title">Claude Code</h2>
+        </header>
+        <section class="panel soft">
+          <p class="prompt"><span class="prompt-mark" aria-hidden="true">›</span><code class="command">/ship</code></p>
+          <div class="panel-rule" aria-hidden="true"></div>
+          <div class="terminal-lines mono">
+            <p class="opens">Abre el PR</p>
+            <p class="reviews">Revisa los cambios</p>
+            <p class="works">Trabaja en los fallos</p>
+          </div>
+        </section>
+        <p class="small availability">Claude Team o Enterprise · GitHub</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("ship", ({ beat, reveal, draw, timeline, find }) => {
+      reveal(".heading", 0.05);
+      reveal(".panel", 0.23, { y: 36, duration: 0.4 });
+      timeline.fromTo(find(".command"), { clipPath: "inset(0 100% 0 0)" }, {
+        clipPath: "inset(0 0% 0 0)", duration: 0.49, ease: "steps(5)",
+      }, beat.command);
+      draw(".panel-rule", beat.command + 0.43);
+      reveal(".terminal-lines .opens", beat.opens, { x: -16, y: 0, duration: 0.24 });
+      reveal(".terminal-lines .reviews", beat.reviews, { x: -16, y: 0, duration: 0.24 });
+      reveal(".terminal-lines .works", beat.works, { x: -16, y: 0, duration: 0.24 });
+      reveal(".availability", beat.command + 0.58);
+    });
+  </script>
+</template>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s6 { position: absolute; inset: 0; background: #002323; }
+#s6 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #000000; transform: skewX(20deg); }
+#s6 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 15cqh; }
+#s6 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s6 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 13cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s6 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.4cqw; line-height: 1.2; color: #ffffff; margin-top: 2.4cqw; }
+#s6 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s6 .ln > span { display: block; }
+#s6 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s6 .chip { position: relative; padding: 1.4cqw 3.2cqw; font-family: "JetBrains Mono"; font-size: 5.4cqw; color: #ffffff; white-space: nowrap; }
+#s6 .chip .cbg { position: absolute; inset: 0; background: #000000; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s6 .chip .ctx { position: relative; display: block; }
+#s6 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 2.8cqw; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa3a3; }
+
+#s6-code { position: absolute; left: 6cqw; right: 6cqw; top: 44cqh; padding: 4cqw 5cqw; background: #000000; border-radius: 2cqw;
+  font-family: "JetBrains Mono"; font-size: 5.6cqw; line-height: 1.5; color: #ffffff; }
+#s6-next { color: #b98cff; }
+#s6-cur { display: inline-block; width: 0.6em; height: 1.1em; background: #9641fa; vertical-align: -0.2em; margin-left: 0.1em; }
+#s6-bars { position: absolute; left: 6cqw; right: 6cqw; top: 62.4cqh; display: flex; flex-direction: column; gap: 0.8cqh; }
+#s6 .row { display: flex; align-items: center; gap: 3cqw; }
+#s6 .bw { width: 26cqw; font-family: "JetBrains Mono"; font-size: 4.4cqw; line-height: 3cqh; color: #ffffff; }
+#s6 .track { position: relative; flex: 1; height: 3cqh; }
+#s6 .fill { position: absolute; left: 0; top: 0; bottom: 0; background: rgba(255,255,255,0.3); transform-origin: left; border-radius: 0.6cqw; }
+#s6 .top .fill { background: #9641fa; }
+#s6 .top .bw { color: #b98cff; }
+#s6-ex { position: absolute; left: 6cqw; top: 59.4cqh; color: #b98cff; }
+#s6-temp { position: absolute; right: 6cqw; top: 59cqh; padding: 0.6cqw 2.6cqw; }
+#s6-temp i { position: absolute; inset: 0; border: 0.35cqw solid #ffffff; transform: skewX(20deg); }
+#s6-temp span { position: relative; color: #ffffff; }
+#s6-loop { position: absolute; left: 6cqw; right: 6cqw; top: 75.6cqh; display: flex; align-items: center; justify-content: center; gap: 3cqw;
+  font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 7cqw; color: #ffffff; }
+#s6-loop svg { width: 8cqw; height: 8cqw; }
+
+      </style>
+      <div id="root" data-composition-id="s6" data-duration="8.25">
+        <div id="s6">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="hd"><div class="lbl">Paso 4 · 5</div><h1 class="ttl"><span class="ln"><span>Predicción</span></span></h1><p class="sub"><span class="ln"><span>Elige la siguiente palabra…</span></span><span class="ln"><span>y repite</span></span></p></div>
+<div id="s6-code">El banco de la plaza estaba <span id="s6-next"></span><i id="s6-cur"></i></div>
+<div id="s6-ex" class="tag">ejemplo</div>
+<div id="s6-temp" class="tag"><i></i><span>temperatura</span></div>
+<div id="s6-bars"><div class="row top"><span class="bw">ocupado</span><span class="track"><i class="fill" style="width:78%"></i></span></div><div class="row"><span class="bw">vacío</span><span class="track"><i class="fill" style="width:14%"></i></span></div><div class="row"><span class="bw">lleno</span><span class="track"><i class="fill" style="width:8%"></i></span></div></div>
+<div id="s6-loop"><svg viewBox="0 0 48 48"><path d="M40 24a16 16 0 1 1-4.7-11.3" fill="none" stroke="#9641fa" stroke-width="5" stroke-linecap="square" /><path d="M38 4 L38 15 L27 15" fill="none" stroke="#9641fa" stroke-width="5" stroke-linecap="square" /></svg><span>token a token</span></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s6 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s6 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s6 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.20);
+  tl.fromTo("#s6 .sub .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.50);
+  tl.fromTo("#s6-code", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.8, ease: "expo.out" }, 0.8);
+  tl.fromTo("#s6-cur", { opacity: 1 }, { opacity: 0, duration: 0.5, ease: "steps(1)", repeat: 7, yoyo: true }, 1.0);
+  // "calcula qué palabra es más probable" ≈ 1.9s → crecen las barras
+  tl.fromTo("#s6 .row", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out", stagger: 0.1 }, 1.9);
+  tl.fromTo("#s6 .fill", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power4.out", stagger: 0.1 }, 2.1);
+  tl.fromTo("#s6-ex", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power3.out" }, 2.4);
+  tl.fromTo("#s6-temp", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 2.8);
+  // "la elige" ≈ 3.9s
+  tl.fromTo("#s6 .top", { scale: 1 }, { scale: 1.06, transformOrigin: "0% 50%", duration: 0.2, ease: "power3.out", yoyo: true, repeat: 1 }, 3.9);
+  // "la añade" ≈ 4.7s → se escribe en la frase
+  const next = document.getElementById("s6-next"); const word = "ocupado"; const st = { n: 0 };
+  tl.fromTo(st, { n: 0 }, { n: word.length, duration: word.length * 0.04, ease: "none",
+    onUpdate: () => { next.textContent = word.slice(0, Math.round(st.n)); } }, 4.7);
+  // "token a token" ≈ 6.8s
+  tl.fromTo("#s6-loop", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 6.7);
+  tl.fromTo("#s6-loop svg", { rotation: -200 }, { rotation: 0, transformOrigin: "50% 50%", duration: 0.8, ease: "power4.out" }, 6.7);
+
+  window.__timelines["s6"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

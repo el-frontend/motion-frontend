@@ -1,0 +1,44 @@
+node_modules/
+.pnpm-store/
+out/
+.DS_Store
+.hyperframes/
+.waveform-cache/
+videos/*/renders/
+videos/*/snapshots/
+videos/*/.thumbnails/
+videos/*/qa/
+videos/*/review*/
+videos/*/check-result.json
+*.log
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.studio/
+studio/dist/
+studio/node_modules/
+integrations/video-wizard/
+
+# Referencias y material de producción local.
+/styles/claude-closed/cerraron su cuenta de claude.MP4
+/videos/claude-cuba-venezuela/bloqueo claude/
+/videos/claude-cuba-venezuela/transcripciones/
+/videos/claude-cuba-venezuela/ElFrontend-Claude-Cuba-Venezuela/
+/videos/claude-cuba-venezuela/ElFrontend-Claude-Cuba-Venezuela.zip
+/videos/claude-cuba-venezuela/assets/gancho-fijo.png
+/videos/claude-cuba-venezuela/assets/persona/
+/videos/claude-cuba-venezuela/assets/sonido/
+/videos/claude-cuba-venezuela/assets/voz.wav
+/videos/reel-jsconfmx-2026-dia-[12]/assets/clips/
+/videos/reel-jsconfmx-2026-dia-[12]/assets/fotos/
+/videos/reel-jsconfmx-2026-dia-[12]/musica*.mp3
+/videos/resumen-jsconfmx-2026/assets/contactos-*/
+/videos/resumen-jsconfmx-2026/assets/media-*/
+/videos/resumen-jsconfmx-2026/assets/music/
+/videos/resumen-jsconfmx-2026/assets/posters/
+/videos/resumen-jsconfmx-2026/assets/vo/
+
+# Efectos de stock que se obtienen por separado.
+/.agents/skills/media-use/audio/assets/sfx/*.mp3
+/.claude/skills/media-use/audio/assets/sfx/*.mp3

@@ -1,0 +1,84 @@
+{
+  "status": "aprobado",
+  "version": 2,
+  "approved_on": "2026-11-05",
+  "user_confirmation": "vamos con este audio",
+  "files": [
+    {
+      "path": "assets/vo/aprobado/v2/voz-completa-v2.mp3",
+      "sha256": "b7dade240138f2cd9a83398eef246ef6721788fb16fe14052e23868418cc2d53"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-0.wav",
+      "sha256": "30c92ed338020af37f970c9ece741955fb2e66e34adfa8aa7edcb51d5ab104ae"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-0.mp3",
+      "sha256": "e2ed44aece02c161d5d36f44b0b99144e3d17b884caf59662a33c40897874e4c"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-1.wav",
+      "sha256": "1fdc81cf1338cb4902b3a004aa816e1994951f032c662dcb873b304095bc140a"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-1.mp3",
+      "sha256": "9db0c12ffe3fe87caeff746dadc8d66d314c85d25b3773feffba55635d86db96"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-2.wav",
+      "sha256": "6c3669648bbf7f3fe293c0a5e0e92fcbece288ddf21f1f34635e64d9520d2e0d"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-2.mp3",
+      "sha256": "d5034d83fc968309f851b9b3c5851535a20970627fd878ec388ecf01519e9d20"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-3.wav",
+      "sha256": "cd4091e69d48809d52b04e4233f4e795ba8e828f4512348898445e1f84f6c324"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-3.mp3",
+      "sha256": "3efcc7210839ac38dfabb090a6074dc5c5f2bd5e02e7d1d04323d5b4f83dcc7f"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-4.wav",
+      "sha256": "7fe510e61990070bc35a4704cb4053dbf75dc8322a9e72f3263da601b62ea7b5"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-4.mp3",
+      "sha256": "0cd2f6f5c2d1d835764a4b8d7406377d9009f09b16cef1b4806d215e47e8b58a"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-5.wav",
+      "sha256": "372fbeed2464ce199d27f78bd2d44f56e5accc26d665a664e5e21da7ec0613e4"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-5.mp3",
+      "sha256": "029373f50e8feb2bd0774d992d81ac1b46b03910b506a5aa1900e03a3321d7b3"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-6.wav",
+      "sha256": "72c55096b87b9b1b9b8b61bbbe3cc734df226f50d3ef2c9221a67aca0fead1bf"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-6.mp3",
+      "sha256": "0152d685681ec7f1cc25b4d30cf8a601569b53e705804fdcbcfc47b8b220e789"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-7.wav",
+      "sha256": "9ffa1ca4efaef50ab936c08bd42cb31c201593b5a273290c3a526319c278d39b"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-7.mp3",
+      "sha256": "5ff404ac3973eba6a437c144b206bebfd76c0e65dbf9a056fad17a25fe3582e4"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-8.wav",
+      "sha256": "6fbb543e5c642b50aa36517808bb1c26c2b18184e8b994d464ae4fcab34a6c15"
+    },
+    {
+      "path": "assets/vo/aprobado/v2/vo-8.mp3",
+      "sha256": "6e7276d9e8b9d61649cea231eb2f9a2ff85bbb6c720d17b02ba02bb8f6c12953"
+    }
+  ]
+}

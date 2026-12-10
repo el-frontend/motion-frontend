@@ -1,0 +1,863 @@
+{
+  "text": "Abres una web. ¿Cómo llegan sus datos hasta ti?\n\nInternet es una red de redes conectadas por cables, fibra y antenas.\n\nPara encontrar el destino necesitas una dirección: la i pe.\n\nTú escribes un nombre, como el frontend punto com. El de ene ese permite encontrar la dirección i pe asociada a ese nombre.\n\nLos datos no viajan como un bloque gigante: se dividen en paquetes con información de origen y destino.\n\nLos routers los van pasando de una red a otra. Los paquetes pueden recorrer rutas distintas.\n\nParte de ese recorrido puede cruzar océanos por cables de fibra bajo el mar.\n\nCuando se usa te ce pe, este mantiene los datos en orden y permite recuperar los que no llegaron.\n\nTu dispositivo recibe los datos y el navegador construye la página.\n\nNombre, dirección, paquetes y rutas. Así funciona internet.\n\nSígueme para más.\n",
+  "words": [
+    {
+      "text": "Abres",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 0.48,
+      "end": 0.64
+    },
+    {
+      "text": "web.",
+      "type": "word",
+      "start": 0.72,
+      "end": 1.28
+    },
+    {
+      "text": "¿Cómo",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "text": "llegan",
+      "type": "word",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "text": "sus",
+      "type": "word",
+      "start": 2.28,
+      "end": 2.4
+    },
+    {
+      "text": "datos",
+      "type": "word",
+      "start": 2.6,
+      "end": 2.8
+    },
+    {
+      "text": "hasta",
+      "type": "word",
+      "start": 2.84,
+      "end": 3.04
+    },
+    {
+      "text": "ti?",
+      "type": "word",
+      "start": 3.12,
+      "end": 3.68
+    },
+    {
+      "text": "Internet",
+      "type": "word",
+      "start": 4.0,
+      "end": 4.64
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 4.72,
+      "end": 4.8
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 4.88,
+      "end": 5.04
+    },
+    {
+      "text": "red",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.36
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 5.44,
+      "end": 5.52
+    },
+    {
+      "text": "redes",
+      "type": "word",
+      "start": 5.6,
+      "end": 6.0
+    },
+    {
+      "text": "conectadas",
+      "type": "word",
+      "start": 6.08,
+      "end": 6.64
+    },
+    {
+      "text": "por",
+      "type": "word",
+      "start": 6.72,
+      "end": 6.88
+    },
+    {
+      "text": "cables,",
+      "type": "word",
+      "start": 6.96,
+      "end": 7.76
+    },
+    {
+      "text": "fibra",
+      "type": "word",
+      "start": 7.84,
+      "end": 8.24
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 8.4,
+      "end": 8.44
+    },
+    {
+      "text": "antenas.",
+      "type": "word",
+      "start": 8.48,
+      "end": 9.2
+    },
+    {
+      "text": "Para",
+      "type": "word",
+      "start": 9.68,
+      "end": 9.76
+    },
+    {
+      "text": "encontrar",
+      "type": "word",
+      "start": 9.84,
+      "end": 10.24
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.4
+    },
+    {
+      "text": "destino",
+      "type": "word",
+      "start": 10.56,
+      "end": 10.96
+    },
+    {
+      "text": "necesitas",
+      "type": "word",
+      "start": 11.12,
+      "end": 11.76
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 11.92,
+      "end": 12.08
+    },
+    {
+      "text": "dirección:",
+      "type": "word",
+      "start": 12.16,
+      "end": 13.2
+    },
+    {
+      "text": "la",
+      "type": "word",
+      "start": 13.28,
+      "end": 13.44
+    },
+    {
+      "text": "i",
+      "type": "word",
+      "start": 13.6,
+      "end": 13.76
+    },
+    {
+      "text": "pe.",
+      "type": "word",
+      "start": 13.92,
+      "end": 14.24
+    },
+    {
+      "text": "Tú",
+      "type": "word",
+      "start": 14.72,
+      "end": 14.8
+    },
+    {
+      "text": "escribes",
+      "type": "word",
+      "start": 14.88,
+      "end": 15.28
+    },
+    {
+      "text": "un",
+      "type": "word",
+      "start": 15.36,
+      "end": 15.44
+    },
+    {
+      "text": "nombre,",
+      "type": "word",
+      "start": 15.64,
+      "end": 16.08
+    },
+    {
+      "text": "como",
+      "type": "word",
+      "start": 16.24,
+      "end": 16.4
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 16.56,
+      "end": 16.8
+    },
+    {
+      "text": "frontend",
+      "type": "word",
+      "start": 17.08,
+      "end": 17.36
+    },
+    {
+      "text": "punto",
+      "type": "word",
+      "start": 17.52,
+      "end": 17.76
+    },
+    {
+      "text": "com.",
+      "type": "word",
+      "start": 17.84,
+      "end": 18.4
+    },
+    {
+      "text": "El",
+      "type": "word",
+      "start": 18.64,
+      "end": 18.72
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 18.8,
+      "end": 18.88
+    },
+    {
+      "text": "ene",
+      "type": "word",
+      "start": 19.04,
+      "end": 19.36
+    },
+    {
+      "text": "ese",
+      "type": "word",
+      "start": 19.44,
+      "end": 19.84
+    },
+    {
+      "text": "permite",
+      "type": "word",
+      "start": 20.0,
+      "end": 20.4
+    },
+    {
+      "text": "encontrar",
+      "type": "word",
+      "start": 20.48,
+      "end": 20.88
+    },
+    {
+      "text": "la",
+      "type": "word",
+      "start": 20.96,
+      "end": 21.04
+    },
+    {
+      "text": "dirección",
+      "type": "word",
+      "start": 21.16,
+      "end": 21.6
+    },
+    {
+      "text": "i",
+      "type": "word",
+      "start": 21.76,
+      "end": 21.92
+    },
+    {
+      "text": "pe",
+      "type": "word",
+      "start": 22.0,
+      "end": 22.24
+    },
+    {
+      "text": "asociada",
+      "type": "word",
+      "start": 22.4,
+      "end": 23.04
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 23.2,
+      "end": 23.28
+    },
+    {
+      "text": "ese",
+      "type": "word",
+      "start": 23.4,
+      "end": 23.52
+    },
+    {
+      "text": "nombre.",
+      "type": "word",
+      "start": 23.6,
+      "end": 24.08
+    },
+    {
+      "text": "Los",
+      "type": "word",
+      "start": 24.48,
+      "end": 24.64
+    },
+    {
+      "text": "datos",
+      "type": "word",
+      "start": 24.72,
+      "end": 25.12
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 25.28,
+      "end": 25.36
+    },
+    {
+      "text": "viajan",
+      "type": "word",
+      "start": 25.44,
+      "end": 25.84
+    },
+    {
+      "text": "como",
+      "type": "word",
+      "start": 25.92,
+      "end": 26.08
+    },
+    {
+      "text": "un",
+      "type": "word",
+      "start": 26.12,
+      "end": 26.16
+    },
+    {
+      "text": "bloque",
+      "type": "word",
+      "start": 26.24,
+      "end": 26.48
+    },
+    {
+      "text": "gigante:",
+      "type": "word",
+      "start": 26.56,
+      "end": 27.6
+    },
+    {
+      "text": "se",
+      "type": "word",
+      "start": 27.68,
+      "end": 27.76
+    },
+    {
+      "text": "dividen",
+      "type": "word",
+      "start": 27.84,
+      "end": 28.16
+    },
+    {
+      "text": "en",
+      "type": "word",
+      "start": 28.24,
+      "end": 28.32
+    },
+    {
+      "text": "paquetes",
+      "type": "word",
+      "start": 28.4,
+      "end": 28.88
+    },
+    {
+      "text": "con",
+      "type": "word",
+      "start": 28.96,
+      "end": 29.04
+    },
+    {
+      "text": "información",
+      "type": "word",
+      "start": 29.12,
+      "end": 29.76
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 29.84,
+      "end": 29.88
+    },
+    {
+      "text": "origen",
+      "type": "word",
+      "start": 29.92,
+      "end": 30.4
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 30.56,
+      "end": 30.6
+    },
+    {
+      "text": "destino.",
+      "type": "word",
+      "start": 30.64,
+      "end": 31.28
+    },
+    {
+      "text": "Los",
+      "type": "word",
+      "start": 31.68,
+      "end": 31.84
+    },
+    {
+      "text": "routers",
+      "type": "word",
+      "start": 31.92,
+      "end": 32.4
+    },
+    {
+      "text": "los",
+      "type": "word",
+      "start": 32.48,
+      "end": 32.64
+    },
+    {
+      "text": "van",
+      "type": "word",
+      "start": 32.72,
+      "end": 32.8
+    },
+    {
+      "text": "pasando",
+      "type": "word",
+      "start": 32.88,
+      "end": 33.36
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 33.44,
+      "end": 33.52
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 33.6,
+      "end": 33.76
+    },
+    {
+      "text": "red",
+      "type": "word",
+      "start": 33.92,
+      "end": 34.16
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 34.24,
+      "end": 34.32
+    },
+    {
+      "text": "otra.",
+      "type": "word",
+      "start": 34.4,
+      "end": 35.0
+    },
+    {
+      "text": "Los",
+      "type": "word",
+      "start": 35.2,
+      "end": 35.36
+    },
+    {
+      "text": "paquetes",
+      "type": "word",
+      "start": 35.44,
+      "end": 35.92
+    },
+    {
+      "text": "pueden",
+      "type": "word",
+      "start": 36.0,
+      "end": 36.24
+    },
+    {
+      "text": "recorrer",
+      "type": "word",
+      "start": 36.32,
+      "end": 36.72
+    },
+    {
+      "text": "rutas",
+      "type": "word",
+      "start": 36.76,
+      "end": 37.04
+    },
+    {
+      "text": "distintas.",
+      "type": "word",
+      "start": 37.12,
+      "end": 37.92
+    },
+    {
+      "text": "Parte",
+      "type": "word",
+      "start": 38.32,
+      "end": 38.64
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 38.72,
+      "end": 38.76
+    },
+    {
+      "text": "ese",
+      "type": "word",
+      "start": 38.8,
+      "end": 38.96
+    },
+    {
+      "text": "recorrido",
+      "type": "word",
+      "start": 39.04,
+      "end": 39.6
+    },
+    {
+      "text": "puede",
+      "type": "word",
+      "start": 39.76,
+      "end": 39.92
+    },
+    {
+      "text": "cruzar",
+      "type": "word",
+      "start": 40.0,
+      "end": 40.4
+    },
+    {
+      "text": "océanos",
+      "type": "word",
+      "start": 40.56,
+      "end": 41.12
+    },
+    {
+      "text": "por",
+      "type": "word",
+      "start": 41.2,
+      "end": 41.36
+    },
+    {
+      "text": "cables",
+      "type": "word",
+      "start": 41.52,
+      "end": 41.84
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 41.92,
+      "end": 42.0
+    },
+    {
+      "text": "fibra",
+      "type": "word",
+      "start": 42.16,
+      "end": 42.48
+    },
+    {
+      "text": "bajo",
+      "type": "word",
+      "start": 42.52,
+      "end": 42.72
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 42.76,
+      "end": 42.8
+    },
+    {
+      "text": "mar.",
+      "type": "word",
+      "start": 42.88,
+      "end": 43.4
+    },
+    {
+      "text": "Cuando",
+      "type": "word",
+      "start": 43.6,
+      "end": 43.84
+    },
+    {
+      "text": "se",
+      "type": "word",
+      "start": 43.92,
+      "end": 44.0
+    },
+    {
+      "text": "usa",
+      "type": "word",
+      "start": 44.08,
+      "end": 44.32
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 44.48,
+      "end": 44.64
+    },
+    {
+      "text": "ce",
+      "type": "word",
+      "start": 44.76,
+      "end": 44.88
+    },
+    {
+      "text": "pe,",
+      "type": "word",
+      "start": 45.0,
+      "end": 45.6
+    },
+    {
+      "text": "este",
+      "type": "word",
+      "start": 45.72,
+      "end": 45.84
+    },
+    {
+      "text": "mantiene",
+      "type": "word",
+      "start": 45.92,
+      "end": 46.32
+    },
+    {
+      "text": "los",
+      "type": "word",
+      "start": 46.4,
+      "end": 46.48
+    },
+    {
+      "text": "datos",
+      "type": "word",
+      "start": 46.56,
+      "end": 46.88
+    },
+    {
+      "text": "en",
+      "type": "word",
+      "start": 46.96,
+      "end": 47.04
+    },
+    {
+      "text": "orden",
+      "type": "word",
+      "start": 47.12,
+      "end": 47.52
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 47.56,
+      "end": 47.6
+    },
+    {
+      "text": "permite",
+      "type": "word",
+      "start": 47.68,
+      "end": 48.08
+    },
+    {
+      "text": "recuperar",
+      "type": "word",
+      "start": 48.2,
+      "end": 48.72
+    },
+    {
+      "text": "los",
+      "type": "word",
+      "start": 48.8,
+      "end": 48.88
+    },
+    {
+      "text": "que",
+      "type": "word",
+      "start": 48.96,
+      "end": 49.04
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 49.2,
+      "end": 49.28
+    },
+    {
+      "text": "llegaron.",
+      "type": "word",
+      "start": 49.36,
+      "end": 50.24
+    },
+    {
+      "text": "Tu",
+      "type": "word",
+      "start": 50.28,
+      "end": 50.32
+    },
+    {
+      "text": "dispositivo",
+      "type": "word",
+      "start": 50.4,
+      "end": 51.12
+    },
+    {
+      "text": "recibe",
+      "type": "word",
+      "start": 51.2,
+      "end": 51.6
+    },
+    {
+      "text": "los",
+      "type": "word",
+      "start": 51.68,
+      "end": 51.76
+    },
+    {
+      "text": "datos",
+      "type": "word",
+      "start": 52.0,
+      "end": 52.24
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 52.32,
+      "end": 52.36
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 52.4,
+      "end": 52.48
+    },
+    {
+      "text": "navegador",
+      "type": "word",
+      "start": 52.52,
+      "end": 53.12
+    },
+    {
+      "text": "construye",
+      "type": "word",
+      "start": 53.24,
+      "end": 53.76
+    },
+    {
+      "text": "la",
+      "type": "word",
+      "start": 53.8,
+      "end": 53.84
+    },
+    {
+      "text": "página.",
+      "type": "word",
+      "start": 53.92,
+      "end": 54.68
+    },
+    {
+      "text": "Nombre,",
+      "type": "word",
+      "start": 54.96,
+      "end": 55.6
+    },
+    {
+      "text": "dirección,",
+      "type": "word",
+      "start": 55.72,
+      "end": 56.64
+    },
+    {
+      "text": "paquetes",
+      "type": "word",
+      "start": 56.72,
+      "end": 57.36
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 57.44,
+      "end": 57.52
+    },
+    {
+      "text": "rutas.",
+      "type": "word",
+      "start": 57.6,
+      "end": 58.48
+    },
+    {
+      "text": "Así",
+      "type": "word",
+      "start": 58.6,
+      "end": 58.88
+    },
+    {
+      "text": "funciona",
+      "type": "word",
+      "start": 58.96,
+      "end": 59.36
+    },
+    {
+      "text": "internet.",
+      "type": "word",
+      "start": 59.64,
+      "end": 60.4
+    },
+    {
+      "text": "Sígueme",
+      "type": "word",
+      "start": 60.44,
+      "end": 60.88
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 61.0,
+      "end": 61.12
+    },
+    {
+      "text": "más.",
+      "type": "word",
+      "start": 61.16,
+      "end": 61.6
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Abres una web. ¿Cómo llegan sus datos hasta ti?
+
+Internet es una red de redes conectadas por cables, fibra y antenas.
+
+Para encontrar el destino necesitas una dirección: la i pe.
+
+Tú escribes un nombre, como el frontend punto com. El de ene ese permite encontrar la dirección i pe asociada a ese nombre.
+
+Los datos no viajan como un bloque gigante: se dividen en paquetes con información de origen y destino.
+
+Los routers los van pasando de una red a otra. Los paquetes pueden recorrer rutas distintas.
+
+Parte de ese recorrido puede cruzar océanos por cables de fibra bajo el mar.
+
+Cuando se usa te ce pe, este mantiene los datos en orden y permite recuperar los que no llegaron.
+
+Tu dispositivo recibe los datos y el navegador construye la página.
+
+Nombre, dirección, paquetes y rutas. Así funciona internet.
+
+Sígueme para más.

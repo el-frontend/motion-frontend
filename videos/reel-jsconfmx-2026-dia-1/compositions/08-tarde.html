@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s8 { position: absolute; inset: 0; background: #000000; overflow: hidden; }
+#s8 .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#s8 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s8 .ln > span { display: block; }
+#s8 .panel { position: absolute; inset: 0; transform: skewX(20deg); }
+#s8 .txt { position: relative; }
+#s8 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s8 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; line-height: 0.95; color: #ffffff; white-space: nowrap; }
+#s8 .hook { position: absolute; left: 7cqw; right: 7cqw; top: 62cqh; padding: 3.2cqw 3cqw 4cqw; text-align: center; }
+#s8 .hook .panel, #s8 .hook .ln > span { background: #000000; }
+#s8 .hook .lbl { font-size: 4.2cqw; margin-bottom: 1.2cqw; }
+#s8 .hook .ttl { font-size: 10.4cqw; }
+#s8 .chap { position: absolute; left: 12cqw; top: 70.6cqh; padding: 2.2cqw 6cqw 2.6cqw 5cqw; }
+#s8 .chap .panel, #s8 .chap .ln > span { background: #002323; }
+#s8 .chap .ttl { font-size: 9.4cqw; text-transform: uppercase; }
+#s8 .chap .lbl { font-size: 3.3cqw; margin-top: 0.8cqw; }
+      </style>
+      <div id="root" data-composition-id="s8" data-duration="7.39">
+        <div id="s8">
+          <video id="s8-m0" class="clip shot" src="assets/clips/c3491.mp4" data-start="0.00" data-duration="1.85" data-media-start="4.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s8-m1" class="clip shot" src="assets/clips/c3497.mp4" data-start="1.85" data-duration="1.38" data-media-start="20.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s8-m2" class="clip shot" src="assets/clips/c3500.mp4" data-start="3.23" data-duration="1.39" data-media-start="10.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s8-m3" class="clip shot" src="assets/clips/c3506.mp4" data-start="4.62" data-duration="1.37" data-media-start="8.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <img id="s8-m4" class="clip shot" src="assets/fotos/f3508.jpg" data-start="5.99" data-duration="1.40" data-track-index="0" alt="" data-layout-allow-overflow />
+          
+<div id="s8-card" class="chap" data-layout-allow-occlusion data-layout-allow-overflow>
+  <div class="panel"></div>
+  <div class="txt">
+    <div class="ttl"><span class="ln"><span>La tarde</span></span></div>
+    <div class="lbl"><span class="ln"><span>carpa a reventar</span></span></div>
+  </div>
+</div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s8-m0", { scale: 1.0 }, { scale: 1.07, duration: 1.85, ease: "none" }, 0.00);
+  tl.fromTo("#s8-m1", { scale: 1.0 }, { scale: 1.07, duration: 1.38, ease: "none" }, 1.85);
+  tl.fromTo("#s8-m2", { scale: 1.0 }, { scale: 1.07, duration: 1.39, ease: "none" }, 3.23);
+  tl.fromTo("#s8-m3", { scale: 1.0 }, { scale: 1.07, duration: 1.37, ease: "none" }, 4.62);
+  tl.fromTo("#s8-m4", { objectPosition: "20% 50%", scale: 1.04 }, { objectPosition: "80% 50%", scale: 1.04, duration: 1.40, ease: "none" }, 5.99);
+  tl.fromTo("#s8-card .panel", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.15);
+  tl.fromTo("#s8-card .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.25);
+  tl.fromTo("#s8-card .lbl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.4);
+  window.__timelines["s8"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

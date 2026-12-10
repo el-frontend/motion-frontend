@@ -1,0 +1,31 @@
+<template>
+  <div id="repo" data-composition-id="repo" data-width="1080" data-height="1920">
+    <section class="scene">
+      <div class="content">
+        <p class="eyebrow">Gemini 4</p>
+        <h2 class="title">En tu repo</h2>
+        <div class="choice-list">
+          <article class="panel choice h-choice">
+            <i aria-hidden="true"></i><h3 class="model">Hydrogen</h3><p class="choice-text">Arreglo rápido</p>
+          </article>
+          <article class="panel choice n-choice">
+            <i aria-hidden="true"></i><h3 class="model">Neon</h3><p class="choice-text">Refactor</p>
+          </article>
+          <article class="panel choice c-choice">
+            <i aria-hidden="true"></i><h3 class="model">Carbon</h3><p class="choice-text">Migración larga</p>
+          </article>
+        </div>
+        <p class="signature">El Frontend</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountGeminiScene("repo", ({ beat, reveal }) => {
+      reveal(".title", 0.05);
+      reveal(".h-choice", beat.hydrogen);
+      reveal(".n-choice", beat.neon);
+      reveal(".c-choice", beat.carbon);
+      reveal(".signature", beat.carbon + 0.63);
+    });
+  </script>
+</template>

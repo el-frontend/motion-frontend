@@ -1,0 +1,27 @@
+<template>
+  <div id="escena-alternativas" class="capa" data-composition-id="alternativas" data-width="1080" data-height="1920">
+    <p id="cc-34" class="clip caption subtitulo" data-start="0.033333" data-duration="3.566667" data-track-index="2"><span>Pudieras estar probando otras herramientas.</span></p>
+    <p id="cc-35" class="clip caption subtitulo" data-start="3.6" data-duration="1.833333" data-track-index="2"><span>Tenemos Codex,</span></p>
+    <p id="cc-36" class="clip caption subtitulo" data-start="5.533333" data-duration="0.8" data-track-index="2"><span>tenemos Devin,</span></p>
+    <p id="cc-37" class="clip caption subtitulo" data-start="6.533333" data-duration="1.9" data-track-index="2"><span>tenemos GitHub Copilot</span></p>
+    <p id="cc-38" class="clip caption subtitulo" data-start="8.566667" data-duration="2.433333" data-track-index="2"><span>y tenemos también Antigravity.</span></p>
+    <p id="cc-39" class="clip caption subtitulo" data-start="11" data-duration="3.533333" data-track-index="2"><span>Muchas de esas herramientas tienen el mismo problema,</span></p>
+    <p id="cc-40" class="clip caption subtitulo" data-start="14.566667" data-duration="2.833333" data-track-index="2"><span>tienen todos estos problemas de restricciones.</span></p>
+    <div id="rotulo-alternativas" class="clip" data-start="0" data-duration="17.433333" data-track-index="0"><p class="rotulo entrada">Revisa la disponibilidad en tu región</p></div>
+    <div id="herramienta-1" class="clip" data-start="3.9" data-duration="1.533333" data-track-index="1"><div class="herramienta entrada"><p>Asistentes de código</p><strong>Codex</strong></div></div>
+    <div id="herramienta-2" class="clip" data-start="5.433333" data-duration="1.1" data-track-index="1"><div class="herramienta entrada"><p>Asistentes de código</p><strong>Devin</strong></div></div>
+    <div id="herramienta-3" class="clip" data-start="6.533333" data-duration="1.966667" data-track-index="3"><div class="herramienta entrada"><p>Asistentes de código</p><strong>GitHub Copilot</strong></div></div>
+    <div id="herramienta-4" class="clip" data-start="9.033333" data-duration="2.266667" data-track-index="3"><div class="herramienta entrada"><p>Asistentes de código</p><strong>Antigravity</strong></div></div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-alternativas .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      window.__timelines["alternativas"] = tl;
+    })();
+  </script>
+</template>

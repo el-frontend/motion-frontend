@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s4 { position: absolute; inset: 0; background: #002323; }
+#s4 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #000000; transform: skewX(20deg); }
+#s4 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s4 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s4 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s4 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s4 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s4 .ln > span { display: block; }
+#s4 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s4 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s4 .chip .cbg { position: absolute; inset: 0; background: #000000; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s4 .chip .ctx { position: relative; display: block; }
+#s4 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s4 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s4 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #000000; }
+#s4 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s4 .def span { position: relative; }
+#s4 .ico { color: #ffffff; }
+/* indicador de fase */
+#s4 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s4 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s4 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s4 .st span { position: relative; }
+#s4 .st.done { color: #b98cff; }
+#s4 .st.done .sbg { border-color: #b98cff; }
+#s4 .st.on { color: #ffffff; }
+#s4 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #000000; }
+
+#s4 .ttl { font-size: 10cqw; }
+#s4-sent { position: absolute; left: 6cqw; right: 6cqw; top: 38.5cqh; padding: 3cqw 4cqw; background: #000000; border-radius: 2cqw;
+  font-family: "JetBrains Mono"; font-size: 4.8cqw; line-height: 1.4; color: #ffffff; white-space: nowrap; }
+#s4-ans { position: relative; display: inline-block; color: #ffffff; }
+#s4-cover { position: absolute; left: -0.2em; right: -0.2em; top: 0; bottom: 0; background: #9641fa; border-radius: 0.8cqw;
+  display: flex; align-items: center; justify-content: center; color: #ffffff; transform-origin: 0% 50%; }
+#s4-ex { position: absolute; right: 6cqw; top: 35.6cqh; color: #b98cff; }
+#s4 .row { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; }
+#s4 .row .tag { width: 26cqw; }
+#s4-guess { top: 48.6cqh; }
+#s4 .gw { position: relative; height: 6cqh; min-width: 30cqw; }
+#s4 .gw .chip { position: absolute; left: 0; top: 0.2cqh; }
+#s4 .gw .chip .ctx { display: flex; align-items: center; gap: 2cqw; }
+#s4 .gw svg { width: 5cqw; height: 5cqw; }
+#s4-g1 .cbg { border-color: #8fa3a3; }
+#s4-g2 .cbg { background: #9641fa; border-color: #9641fa; }
+#s4-err { top: 56.4cqh; }
+#s4-track { position: relative; flex: 1; height: 3cqh; background: rgba(255,255,255,0.12); border-radius: 0.6cqw; }
+#s4-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #b98cff; border-radius: 0.6cqw; transform-origin: left; }
+#s4-par { top: 63cqh; }
+#s4-dials { flex: 1; display: flex; justify-content: space-between; }
+#s4 .dial { width: 9cqw; height: 9cqw; }
+#s4 .dial svg { width: 100%; height: 100%; }
+#s4-loop { position: absolute; left: 6cqw; right: 6cqw; top: 71.5cqh; display: flex; align-items: center; justify-content: center; gap: 3cqw;
+  font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 7cqw; color: #ffffff; }
+#s4-loop svg { width: 9cqw; height: 9cqw; }
+
+      </style>
+      <div id="root" data-composition-id="s4" data-duration="11.15">
+        <div id="s4">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="stp"><div class="st on"><i class="sbg"></i><span>1 · Leer</span></div><div class="st "><i class="sbg"></i><span>2 · Imitar</span></div><div class="st "><i class="sbg"></i><span>3 · Feedback</span></div></div><div class="hd"><div class="lbl">Fase 1 · El juego</div><h1 class="ttl"><span class="ln"><span>Adivina la</span></span><span class="ln"><span>siguiente palabra</span></span></h1><p class="sub"></p></div>
+<div id="s4-ex" class="tag">ejemplo</div>
+<div id="s4-sent">El gato se sentó en el <span id="s4-ans">sofá<span id="s4-cover">?</span></span></div>
+<div id="s4-guess" class="row"><span class="tag">Predicción</span><div class="gw">
+  <div class="chip" id="s4-g1"><i class="cbg"></i><span class="ctx">coche <span id="s4-x"><svg viewBox="0 0 24 24"><path d="M5 5 L19 19 M19 5 L5 19" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="square" /></svg></span></span></div>
+  <div class="chip" id="s4-g2"><i class="cbg"></i><span class="ctx">sofá <svg viewBox="0 0 24 24"><path d="M4 12.5 L9.5 18 L20 6" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="square" /></svg></span></div>
+</div></div>
+<div id="s4-err" class="row"><span class="tag">Error</span><div id="s4-track"><i id="s4-fill"></i></div></div>
+<div id="s4-par" class="row"><span class="tag">Parámetros</span><div id="s4-dials"><div class="dial" id="s4-k0"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#b98cff" stroke-width="3" /><line x1="20" y1="20" x2="20" y2="7" stroke="#ffffff" stroke-width="4" stroke-linecap="round" /></svg></div><div class="dial" id="s4-k1"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#b98cff" stroke-width="3" /><line x1="20" y1="20" x2="20" y2="7" stroke="#ffffff" stroke-width="4" stroke-linecap="round" /></svg></div><div class="dial" id="s4-k2"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#b98cff" stroke-width="3" /><line x1="20" y1="20" x2="20" y2="7" stroke="#ffffff" stroke-width="4" stroke-linecap="round" /></svg></div><div class="dial" id="s4-k3"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#b98cff" stroke-width="3" /><line x1="20" y1="20" x2="20" y2="7" stroke="#ffffff" stroke-width="4" stroke-linecap="round" /></svg></div><div class="dial" id="s4-k4"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#b98cff" stroke-width="3" /><line x1="20" y1="20" x2="20" y2="7" stroke="#ffffff" stroke-width="4" stroke-linecap="round" /></svg></div><div class="dial" id="s4-k5"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#b98cff" stroke-width="3" /><line x1="20" y1="20" x2="20" y2="7" stroke="#ffffff" stroke-width="4" stroke-linecap="round" /></svg></div></div></div>
+<div id="s4-loop"><svg viewBox="0 0 48 48"><path d="M40 24a16 16 0 1 1-4.7-11.3" fill="none" stroke="#9641fa" stroke-width="5" stroke-linecap="square" /><path d="M38 4 L38 15 L27 15" fill="none" stroke="#9641fa" stroke-width="5" stroke-linecap="square" /></svg><span>× miles de millones</span></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s4 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s4 .st", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.05);
+  tl.fromTo("#s4 .st.on", { scale: 1 }, { scale: 1.08, duration: 0.2, ease: "power3.out", yoyo: true, repeat: 1 }, 0.45);
+  tl.fromTo("#s4 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s4 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.08 }, 2.2);
+  // la frase aparece completa… y se TAPA la última palabra ("tapa" ≈ 2.4)
+  tl.fromTo("#s4-sent", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.6, ease: "expo.out" }, 0.6);
+  tl.fromTo("#s4-cover", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power4.out" }, 2.45);
+  tl.fromTo("#s4-ex", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power3.out" }, 2.8);
+  // "intenta adivinarla" ≈ 3.8 → predicción 1
+  tl.fromTo(["#s4-guess", "#s4-err", "#s4-par"], { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out", stagger: 0.08 }, 3.5);
+  tl.fromTo("#s4-g2", { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+  tl.fromTo("#s4-g1", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 3.9);
+  tl.fromTo("#s4-fill", { scaleX: 0 }, { scaleX: 0, duration: 0.01 }, 0);
+  tl.fromTo("#s4-x", { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+  // "Si falla" 5.23 → error alto
+  tl.to("#s4-x", { opacity: 1, duration: 0.2, ease: "power3.out" }, 5.2);
+  tl.to("#s4-g1", { opacity: 0.5, duration: 0.3, ease: "power3.out" }, 5.25);
+  tl.to("#s4-fill", { scaleX: 0.88, duration: 0.6, ease: "power4.out" }, 5.25);
+  // "ajusta sus parámetros" 5.98 → giran los diales
+  tl.to("#s4-k0", { rotation: 70, duration: 0.8, ease: "power4.inOut" }, 6.00);
+  tl.to("#s4-k1", { rotation: -110, duration: 0.8, ease: "power4.inOut" }, 6.06);
+  tl.to("#s4-k2", { rotation: 40, duration: 0.8, ease: "power4.inOut" }, 6.12);
+  tl.to("#s4-k3", { rotation: 150, duration: 0.8, ease: "power4.inOut" }, 6.18);
+  tl.to("#s4-k4", { rotation: -60, duration: 0.8, ease: "power4.inOut" }, 6.24);
+  tl.to("#s4-k5", { rotation: 95, duration: 0.8, ease: "power4.inOut" }, 6.30);
+
+  // "Y repite" 7.65 → nueva predicción: acierta, el error baja
+  tl.to("#s4-g1", { opacity: 0, x: -30, duration: 0.25, ease: "power3.in" }, 7.6);
+  tl.fromTo("#s4-g2", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", immediateRender: false }, 7.8);
+  tl.to("#s4-fill", { scaleX: 0.08, duration: 0.6, ease: "power4.out" }, 7.9);
+  tl.to("#s4-cover", { scaleX: 0, transformOrigin: "100% 50%", duration: 0.3, ease: "power4.in" }, 8.1);
+  // "Miles de millones de veces" 8.67
+  tl.fromTo("#s4-loop", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 8.65);
+  tl.fromTo("#s4-loop svg", { rotation: -200 }, { rotation: 160, transformOrigin: "50% 50%", duration: 2.2, ease: "power2.out" }, 8.65);
+
+  window.__timelines["s4"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

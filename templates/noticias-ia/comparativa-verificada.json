@@ -1,0 +1,48 @@
+{
+  "samples": [
+    {
+      "slug": "muestra-noticias-liquid-glass",
+      "duration": "12.400000",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "audio_hash": "SHA256=99cccfb17daa3087da432749d5e344d8351d7f35e0f27e5fd02ee18a0220b29c",
+      "size_bytes": 2990430,
+      "sha256": "121f71215c8ad07cb80311fc226442290a259e9e38e9cb0252799d6b54c2ec1a",
+      "check": "strict: limpio",
+      "snapshots": "ambas escenas revisadas"
+    },
+    {
+      "slug": "muestra-noticias-elfrontend-web",
+      "duration": "12.400000",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "audio_hash": "SHA256=99cccfb17daa3087da432749d5e344d8351d7f35e0f27e5fd02ee18a0220b29c",
+      "size_bytes": 795074,
+      "sha256": "91e975260005d514698dafe5d6c92e38adfc79c5706d5d8257c2f387d9bf9d56",
+      "check": "strict: limpio",
+      "snapshots": "ambas escenas revisadas"
+    },
+    {
+      "slug": "muestra-noticias-modern-editorial",
+      "duration": "12.400000",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "audio_hash": "SHA256=99cccfb17daa3087da432749d5e344d8351d7f35e0f27e5fd02ee18a0220b29c",
+      "size_bytes": 1411221,
+      "sha256": "256ae9622ce7b6abbd724b153635b594efe3f2eba55fc8b7142318bcba5c25e3",
+      "check": "strict: limpio",
+      "snapshots": "ambas escenas revisadas"
+    }
+  ],
+  "rendered_audio_identical": true,
+  "comparison": "/Users/chao/Documents/projects/motion-frontend/out/noticias-ia-comparativa-estilos.mp4"
+}

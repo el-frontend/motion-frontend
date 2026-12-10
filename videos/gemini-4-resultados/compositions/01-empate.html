@@ -1,0 +1,36 @@
+<template>
+  <div id="empate" data-composition-id="empate" data-width="1080" data-height="1920">
+    <section class="scene hook">
+      <div class="content">
+        <p class="eyebrow">Google DeepMind</p>
+        <h1 class="title hero">Gemini 4</h1>
+        <p class="lead">Dos modelos empatan</p>
+        <div class="score-pair">
+          <article class="panel score-card neon">
+            <h2 class="model">Neon</h2>
+            <p class="display-number">60<span class="unit">pts</span></p>
+            <div class="clock" aria-hidden="true"><i></i></div>
+          </article>
+          <article class="panel score-card carbon">
+            <h2 class="model">Carbon</h2>
+            <p class="display-number">60<span class="unit">pts</span></p>
+            <div class="clock" aria-hidden="true"><i></i></div>
+          </article>
+        </div>
+        <p class="question">¿Cuál terminó primero?</p>
+        <p class="source micro">Artificial Analysis · 24 nov 2026</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountGeminiScene("empate", ({ timeline, find, beat, reveal }) => {
+      reveal(".lead", 0.09);
+      reveal(".score-card.neon", 0.31);
+      reveal(".score-card.carbon", 0.37);
+      reveal(".source", 0.56);
+      reveal(".question", beat.question);
+      timeline.fromTo(find(".neon .clock i"), { rotation: 0 }, { rotation: 160, duration: 0.8, ease: "power2.inOut" }, 0.78);
+      timeline.fromTo(find(".carbon .clock i"), { rotation: 0 }, { rotation: 345, duration: 1.86, ease: "power2.inOut" }, 0.78);
+    });
+  </script>
+</template>

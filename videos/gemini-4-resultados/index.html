@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080, height=1920">
+  <title>Gemini 4 · El Frontend</title>
+  <link rel="stylesheet" href="assets/short.css">
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; font-weight: 800; src: url("assets/brand/fonts/Bricolage-800.woff2") format("woff2"); }
+    @font-face { font-family: Geist; font-weight: 100 900; src: url("assets/brand/fonts/Geist-variable.woff2") format("woff2"); }
+    @font-face { font-family: "Geist Mono"; font-weight: 100 900; src: url("assets/brand/fonts/GeistMono-variable.woff2") format("woff2"); }
+  </style>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/beats.js"></script>
+  <script src="assets/motion.js"></script>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="46.2" data-width="1080" data-height="1920">
+    <div id="slot-empate" class="clip scene-host" data-composition-id="empate"
+      data-composition-src="compositions/01-empate.html" data-width="1080" data-height="1920"
+      data-start="0" data-duration="6.6" data-track-index="1"></div>
+    <div id="slot-hydrogen" class="clip scene-host" data-composition-id="hydrogen"
+      data-composition-src="compositions/02-hydrogen.html" data-width="1080" data-height="1920"
+      data-start="6.6" data-duration="8.966666" data-track-index="1"></div>
+    <div id="slot-tiempo" class="clip scene-host" data-composition-id="tiempo"
+      data-composition-src="compositions/03-tiempo.html" data-width="1080" data-height="1920"
+      data-start="15.566666" data-duration="8.133334" data-track-index="1"></div>
+    <div id="slot-costo" class="clip scene-host" data-composition-id="costo"
+      data-composition-src="compositions/04-costo.html" data-width="1080" data-height="1920"
+      data-start="23.7" data-duration="4.9" data-track-index="1"></div>
+    <div id="slot-cursor" class="clip scene-host" data-composition-id="cursor"
+      data-composition-src="compositions/05-cursor.html" data-width="1080" data-height="1920"
+      data-start="28.6" data-duration="7.9" data-track-index="1"></div>
+    <div id="slot-repo" class="clip scene-host" data-composition-id="repo"
+      data-composition-src="compositions/06-repo.html" data-width="1080" data-height="1920"
+      data-start="36.5" data-duration="9.7" data-track-index="1"></div>
+
+    <div class="reading-track" aria-hidden="true"><div class="reading-progress"></div></div>
+    <audio id="locucion-carlos-chao" src="assets/vo/narracion.wav"
+      data-start="0" data-duration="44.88" data-track-index="3" data-volume="1"></audio>
+
+    <p id="cc-01" class="clip caption" data-start="0.035" data-duration="2.08" data-track-index="2"><span>Google lanzó nuevos Gemini.</span></p>
+    <p id="cc-02" class="clip caption" data-start="2.115" data-duration="2.48" data-track-index="2"><span>Neon y Carbon empataron en una prueba,</span></p>
+    <p id="cc-03" class="clip caption" data-start="4.595" data-duration="1.948" data-track-index="2"><span>y uno tardó menos de la mitad.</span></p>
+    <p id="cc-04" class="clip caption" data-start="6.679" data-duration="2.6" data-track-index="2"><span>Hydrogen está pensado para iterar rápido.</span></p>
+    <p id="cc-05" class="clip caption" data-start="9.279" data-duration="1.8" data-track-index="2"><span>En la evaluación de Artificial Analysis</span></p>
+    <p id="cc-06" class="clip caption" data-start="11.079" data-duration="1.668" data-track-index="2"><span>sacó 51 puntos</span></p>
+    <p id="cc-07" class="clip caption" data-start="12.759" data-duration="1.92" data-track-index="2"><span>y promedió poco más de 8 minutos</span></p>
+    <p id="cc-08" class="clip caption" data-start="14.679" data-duration="0.948" data-track-index="2"><span>por tarea.</span></p>
+    <p id="cc-09" class="clip caption" data-start="15.643" data-duration="2.28" data-track-index="2"><span>Neon y Carbon sacaron 60,</span></p>
+    <p id="cc-10" class="clip caption" data-start="17.923" data-duration="1.8" data-track-index="2"><span>ambos con razonamiento alto.</span></p>
+    <p id="cc-11" class="clip caption" data-start="19.723" data-duration="2.228" data-track-index="2"><span>Neon promedió 15 minutos por tarea</span></p>
+    <p id="cc-12" class="clip caption" data-start="21.963" data-duration="1.828" data-track-index="2"><span>y Carbon, 35.</span></p>
+    <p id="cc-13" class="clip caption" data-start="23.794" data-duration="2.169" data-track-index="2"><span>En esas tareas, Neon también costó</span></p>
+    <p id="cc-14" class="clip caption" data-start="25.963" data-duration="1.44" data-track-index="2"><span>menos de la mitad con la tarifa</span></p>
+    <p id="cc-15" class="clip caption" data-start="27.403" data-duration="1.28" data-track-index="2"><span>estándar de Carbon.</span></p>
+    <p id="cc-16" class="clip caption" data-start="28.683" data-duration="1.044" data-track-index="2"><span>Y en CursorBench,</span></p>
+    <p id="cc-17" class="clip caption" data-start="29.727" data-duration="2" data-track-index="2"><span>que prueba cambios en varios archivos,</span></p>
+    <p id="cc-18" class="clip caption" data-start="31.727" data-duration="2.72" data-track-index="2"><span>Neon marcó 65,4 %</span></p>
+    <p id="cc-19" class="clip caption" data-start="34.447" data-duration="2.148" data-track-index="2"><span>con razonamiento extra alto.</span></p>
+    <p id="cc-20" class="clip caption" data-start="36.598" data-duration="1.129" data-track-index="2"><span>Yo probaría Hydrogen</span></p>
+    <p id="cc-21" class="clip caption" data-start="37.727" data-duration="1.44" data-track-index="2"><span>para un arreglo rápido,</span></p>
+    <p id="cc-22" class="clip caption" data-start="39.167" data-duration="1.348" data-track-index="2"><span>Neon para un refactor</span></p>
+    <p id="cc-23" class="clip caption" data-start="40.527" data-duration="1.44" data-track-index="2"><span>y Carbon para una migración</span></p>
+    <p id="cc-24" class="clip caption" data-start="41.967" data-duration="1.92" data-track-index="2"><span>que requiera planificar y verificar</span></p>
+    <p id="cc-25" class="clip caption" data-start="43.887" data-duration="0.993" data-track-index="2"><span>en varios pasos.</span></p>
+  </div>
+  <script>
+    const timeline = gsap.timeline({ paused: true });
+    timeline.fromTo(".reading-progress", { scaleX: 0 }, { scaleX: 1, duration: 46.2, ease: "none" }, 0);
+    window.__timelines.main = timeline;
+  </script>
+</body>
+</html>

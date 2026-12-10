@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s8 { position: absolute; inset: 0; background: #002323; }
+#s8 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #000000; transform: skewX(20deg); }
+#s8 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s8 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s8 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s8 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s8 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s8 .ln > span { display: block; }
+#s8 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s8 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s8 .chip .cbg { position: absolute; inset: 0; background: #000000; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s8 .chip .ctx { position: relative; display: block; }
+#s8 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s8 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s8 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #000000; }
+#s8 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s8 .def span { position: relative; }
+#s8 .ico { color: #ffffff; }
+/* indicador de fase */
+#s8 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s8 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s8 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s8 .st span { position: relative; }
+#s8 .st.done { color: #b98cff; }
+#s8 .st.done .sbg { border-color: #b98cff; }
+#s8 .st.on { color: #ffffff; }
+#s8 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #000000; }
+
+#s8 .ttl { font-size: 15cqw; }
+#s8 .an { position: absolute; top: 45cqh; width: 26cqw; height: 15cqh; padding: 3cqw; display: flex; flex-direction: column; gap: 1.2cqh; }
+#s8 .an .abg { position: absolute; inset: 0; background: #000000; border: 0.4cqw solid rgba(255,255,255,0.3); border-radius: 2cqw; }
+#s8 .an em { position: relative; font-style: normal; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 6cqw; line-height: 1; color: #ffffff; }
+#s8 .an b { position: relative; display: block; height: 1.2cqh; background: rgba(255,255,255,0.35); border-radius: 0.6cqw; }
+#s8 .rk { position: absolute; right: -2cqw; top: -2.4cqh; width: 10cqw; height: 10cqw; display: flex; align-items: center; justify-content: center;
+  background: #000000; border: 0.4cqw solid #b98cff; border-radius: 50%; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 4.4cqw; color: #ffffff; }
+#s8-rkB { background: #9641fa; border-color: #9641fa; }
+#s8-thumb { position: absolute; left: 43cqw; top: 60.5cqh; width: 14cqw; height: 14cqw; }
+#s8-thumb path { fill: #b98cff; }
+#s8-who { position: absolute; left: 6cqw; top: 37.4cqh; display: flex; align-items: center; gap: 2cqw; }
+#s8-who .ico { width: 7cqw; height: 7cqw; color: #b98cff; }
+#s8-who span { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #b98cff; }
+#s8-rw { position: absolute; left: 6cqw; right: 6cqw; top: 69.5cqh; display: flex; align-items: center; gap: 3cqw; }
+#s8-rw .tag { width: 30cqw; }
+#s8-track { position: relative; flex: 1; height: 3cqh; background: rgba(255,255,255,0.12); border-radius: 0.6cqw; }
+#s8-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #9641fa; border-radius: 0.6cqw; transform-origin: left; }
+
+      </style>
+      <div id="root" data-composition-id="s8" data-duration="8.76">
+        <div id="s8">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="stp"><div class="st done"><i class="sbg"></i><span>1 · Leer</span></div><div class="st done"><i class="sbg"></i><span>2 · Imitar</span></div><div class="st on"><i class="sbg"></i><span>3 · Feedback</span></div></div><div class="hd"><div class="lbl">Fase 3 · Feedback</div><h1 class="ttl"><span class="ln"><span>RLHF</span></span></h1><p class="sub"><span class="ln"><span>Refuerzo con feedback humano</span></span></p></div>
+<div id="s8-who"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9A3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42c-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3a3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3a3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9c-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65c2.56.34 4.45 1.51 4.45 2.9z"/></svg><span>Personas ordenan</span></div>
+<div class="an" id="s8-aA" style="left:7cqw"><i class="abg"></i><em>A</em><b style="width:80%"></b><b style="width:60%"></b><b style="width:70%"></b><span class="rk" id="s8-rkA">2º</span></div><div class="an" id="s8-aB" style="left:37cqw"><i class="abg"></i><em>B</em><b style="width:80%"></b><b style="width:60%"></b><b style="width:70%"></b><span class="rk" id="s8-rkB">1º</span></div><div class="an" id="s8-aC" style="left:67cqw"><i class="abg"></i><em>C</em><b style="width:80%"></b><b style="width:60%"></b><b style="width:70%"></b><span class="rk" id="s8-rkC">3º</span></div>
+<svg id="s8-thumb" viewBox="0 0 24 24"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 7.9 6 8.4 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z" /></svg>
+<div id="s8-rw"><span class="tag">Recompensa</span><div id="s8-track"><i id="s8-fill"></i></div></div>
+<div id="s8-def" class="def" style="top:74.5cqh"><i class="dbg"></i><b>Resultado</b><span>respuestas más útiles y seguras</span></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s8 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s8 .st", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.05);
+  tl.fromTo("#s8 .st.on", { scale: 1 }, { scale: 1.08, duration: 0.2, ease: "power3.out", yoyo: true, repeat: 1 }, 0.45);
+  tl.fromTo("#s8 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s8 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.85);
+  tl.fromTo("#s8 .sub .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.12 }, 1.5);
+  // "el modelo da varias respuestas" 2.76
+  tl.fromTo("#s8 .an", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "expo.out", stagger: 0.18 }, 2.8);
+  // "personas eligen la mejor" 4.89 → ranking + B se eleva
+  tl.fromTo("#s8-who", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, 4.8);
+  tl.fromTo("#s8 .rk", { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.15 }, 5.0);
+  tl.to("#s8-aB", { y: -30, scale: 1.08, duration: 0.4, ease: "back.out(1.7)" }, 5.5);
+  tl.to("#s8-aB .abg", { borderColor: "#9641fa", boxShadow: "12px 12px 0px #000000", duration: 0.2, ease: "power3.out" }, 5.5);
+  tl.to(["#s8-aA", "#s8-aC"], { opacity: 0.45, duration: 0.3, ease: "power3.out" }, 5.6);
+  tl.fromTo("#s8-thumb", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 5.8);
+  // "y se premia lo que más nos gusta" 6.52
+  tl.fromTo("#s8-rw", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, 6.4);
+  tl.fromTo("#s8-fill", { scaleX: 0 }, { scaleX: 0.92, duration: 1.0, ease: "power4.out" }, 6.6);
+  tl.fromTo("#s8-def", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.6, ease: "expo.out" }, 7.4);
+  window.__timelines["s8"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

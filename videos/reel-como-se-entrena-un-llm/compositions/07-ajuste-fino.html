@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s7 { position: absolute; inset: 0; background: #000000; }
+#s7 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s7 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s7 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s7 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s7 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s7 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s7 .ln > span { display: block; }
+#s7 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s7 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s7 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s7 .chip .ctx { position: relative; display: block; }
+#s7 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s7 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s7 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #002323; }
+#s7 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s7 .def span { position: relative; }
+#s7 .ico { color: #ffffff; }
+/* indicador de fase */
+#s7 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s7 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s7 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s7 .st span { position: relative; }
+#s7 .st.done { color: #b98cff; }
+#s7 .st.done .sbg { border-color: #b98cff; }
+#s7 .st.on { color: #ffffff; }
+#s7 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #002323; }
+
+#s7 .ttl { font-size: 12cqw; }
+#s7-person { position: absolute; left: 6cqw; top: 40cqh; width: 13cqw; display: flex; flex-direction: column; align-items: center; gap: 0.6cqh; }
+#s7-person .ico { width: 13cqw; height: 13cqw; color: #b98cff; }
+#s7-person span { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #b98cff; }
+#s7 .exc { position: absolute; left: 22cqw; right: 6cqw; height: 4.8cqh; padding: 0 3.4cqw; display: flex; align-items: center; gap: 2.4cqw; }
+#s7 .exc .ar { color: #b98cff; font-weight: 700; }
+#s7 .exc .ebg { position: absolute; inset: 0; background: #002323; border: 0.35cqw solid rgba(185,140,255,0.6); border-radius: 2cqw; }
+#s7 .exc p { position: relative; display: flex; gap: 2.4cqw; align-items: baseline; font-family: "Saira"; font-weight: 500; font-size: 4cqw; color: #ffffff; white-space: nowrap; }
+#s7 .exc b { font-family: "JetBrains Mono"; font-weight: 700; font-size: 4cqw; color: #8fa3a3; }
+#s7 .exc b.r { color: #b98cff; }
+#s7-ex { position: absolute; right: 6cqw; top: 35.6cqh; color: #b98cff; }
+#s7-chat { position: absolute; left: 6cqw; right: 6cqw; top: 57cqh; height: 14.5cqh; background: #002323; border-radius: 2.4cqw; }
+#s7-user { position: absolute; right: 4cqw; top: 1.6cqh; padding: 1.6cqw 3.4cqw; background: #9641fa; border-radius: 3cqw 3cqw 0.6cqw 3cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.4cqw; color: #ffffff; }
+#s7-bot { position: absolute; left: 4cqw; top: 7.6cqh; display: flex; align-items: center; gap: 2.4cqw; padding: 1.6cqw 3.4cqw; background: #000000; border-radius: 0.6cqw 3cqw 3cqw 3cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.4cqw; color: #ffffff; }
+#s7-bot i { width: 6.4cqw; height: 6.4cqw; display: flex; align-items: center; justify-content: center; background: #9641fa; border-radius: 1cqw; }
+#s7-bot svg { width: 4.4cqw; height: 4.4cqw; }
+
+      </style>
+      <div id="root" data-composition-id="s7" data-duration="9.09">
+        <div id="s7">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="stp"><div class="st done"><i class="sbg"></i><span>1 · Leer</span></div><div class="st on"><i class="sbg"></i><span>2 · Imitar</span></div><div class="st "><i class="sbg"></i><span>3 · Feedback</span></div></div><div class="hd"><div class="lbl">Fase 2 · Imitar</div><h1 class="ttl"><span class="ln"><span>Ajuste fino</span></span></h1><p class="sub"></p></div>
+<div id="s7-ex" class="tag">ejemplo</div>
+<div id="s7-person"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="m21.7 13.35l-1 1l-2.05-2.05l1-1a.55.55 0 0 1 .77 0l1.28 1.28c.21.21.21.56 0 .77M12 18.94l6.06-6.06l2.05 2.05L14.06 21H12zM12 14c-4.42 0-8 1.79-8 4v2h6v-1.89l4-4c-.66-.08-1.33-.11-2-.11m0-10a4 4 0 0 0-4 4a4 4 0 0 0 4 4a4 4 0 0 0 4-4a4 4 0 0 0-4-4"/></svg><span>Personas</span></div>
+<div class="exc" id="s7-e0" style="top:38.5cqh"><i class="ebg"></i><p><b>P</b>¿Capital de Francia?</p><p class="ar">→</p><p><b class="r">R</b>París.</p></div><div class="exc" id="s7-e1" style="top:44.3cqh"><i class="ebg"></i><p><b>P</b>Traduce «hola».</p><p class="ar">→</p><p><b class="r">R</b>Hello.</p></div><div class="exc" id="s7-e2" style="top:50.1cqh"><i class="ebg"></i><p><b>P</b>¿2 + 2?</p><p class="ar">→</p><p><b class="r">R</b>Son 4.</p></div>
+<div id="s7-chat">
+  <div id="s7-user">¿Cuál es la capital de Francia?</div>
+  <div id="s7-bot"><span>La capital de Francia es París.</span><i><svg viewBox="0 0 24 24"><path d="M4 12.5 L9.5 18 L20 6" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="square" /></svg></i></div>
+</div>
+<div id="s7-def" class="def" style="top:74.5cqh"><i class="dbg"></i><b>Aprende</b><span>a comportarse como un asistente</span></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s7 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s7 .st", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.05);
+  tl.fromTo("#s7 .st.on", { scale: 1 }, { scale: 1.08, duration: 0.2, ease: "power3.out", yoyo: true, repeat: 1 }, 0.45);
+  tl.fromTo("#s7 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s7 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.85);
+  // "personas escriben miles de ejemplos" 2.38
+  tl.fromTo("#s7-person", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 2.35);
+  tl.fromTo("#s7 .exc", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "expo.out", stagger: 0.5 }, 2.9);
+  tl.fromTo("#s7-ex", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power3.out" }, 3.4);
+  tl.to("#s7-person .ico", { rotation: -10, duration: 0.15, ease: "power3.out", yoyo: true, repeat: 7 }, 2.9);
+  // "Así aprende a comportarse como un asistente" 5.9
+  tl.fromTo("#s7-chat", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.5, ease: "expo.out" }, 5.8);
+  tl.fromTo("#s7-user", { opacity: 0, scale: 0.6, transformOrigin: "100% 100%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 6.0);
+  tl.fromTo("#s7-bot", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, 6.5);
+  tl.fromTo("#s7-bot i", { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 6.9);
+  tl.fromTo("#s7-def", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.6, ease: "expo.out" }, 7.1);
+  window.__timelines["s7"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,1318 @@
+[
+  {
+    "start": 0,
+    "end": 3.31,
+    "es": "Ya había ido a la edición\npasada de JSConf México.",
+    "en": "I'd already been to the\nprevious JSConf México.",
+    "sourceSegment": 0
+  },
+  {
+    "start": 3.31,
+    "end": 6.49,
+    "es": "Así que, cuando llegó\nel momento de volver,",
+    "en": "So when it was time to go back,",
+    "sourceSegment": 0
+  },
+  {
+    "start": 6.49,
+    "end": 9.56,
+    "es": "la pregunta no era qué me iba a encontrar.",
+    "en": "the question wasn't\nwhat I would find there.",
+    "sourceSegment": 0
+  },
+  {
+    "start": 9.56,
+    "end": 13.37,
+    "es": "Era si valía la pena pagar\notra vez un viaje así.",
+    "en": "It was whether the trip\nwas worth paying for again.",
+    "sourceSegment": 1
+  },
+  {
+    "start": 13.37,
+    "end": 15.47,
+    "es": "Spoiler: sí que valió la pena,",
+    "en": "Spoiler: it really was worth it,",
+    "sourceSegment": 1
+  },
+  {
+    "start": 15.47,
+    "end": 17.19,
+    "es": "pero no por lo que te imaginas.",
+    "en": "but not for the reason you might think.",
+    "sourceSegment": 1
+  },
+  {
+    "start": 17.89,
+    "end": 20.85,
+    "es": "Ya sabía lo que era estar\nen la JSConf de México:",
+    "en": "I already knew what being\nat JSConf México was like:",
+    "sourceSegment": 2
+  },
+  {
+    "start": 20.85,
+    "end": 24.32,
+    "es": "las charlas, los pasillos,\nla gente que conoces ahí.",
+    "en": "the talks, the hallways,\nthe people you meet.",
+    "sourceSegment": 2
+  },
+  {
+    "start": 24.32,
+    "end": 27.88,
+    "es": "La edición pasada ya me\nhabía dado esa experiencia.",
+    "en": "The previous edition had\ngiven me that experience.",
+    "sourceSegment": 2
+  },
+  {
+    "start": 27.88,
+    "end": 30.29,
+    "es": "Pero volver desde Cuba significaba",
+    "en": "But going back from Cuba meant",
+    "sourceSegment": 3
+  },
+  {
+    "start": 30.29,
+    "end": 32.64,
+    "es": "hacer otra vez un viaje que cuesta.",
+    "en": "paying for another expensive trip.",
+    "sourceSegment": 3
+  },
+  {
+    "start": 32.64,
+    "end": 34.79,
+    "es": "Y así, antes de salir de La Habana,",
+    "en": "So before leaving Havana,",
+    "sourceSegment": 4
+  },
+  {
+    "start": 34.79,
+    "end": 37.14,
+    "es": "tenía que decidir si valía la pena.",
+    "en": "I had to decide if it was worth it.",
+    "sourceSegment": 4
+  },
+  {
+    "start": 37.14,
+    "end": 39.24,
+    "es": "Esta vez decidí volver.",
+    "en": "This time, I decided to go back.",
+    "sourceSegment": 5
+  },
+  {
+    "start": 39.24,
+    "end": 41.257,
+    "es": "Y si iba a ir, lo iba a contar.",
+    "en": "And if I was going,\nI was going to document it.",
+    "sourceSegment": 5
+  },
+  {
+    "start": 41.957,
+    "end": 43.09,
+    "es": "27 de octubre.",
+    "en": "October 27.",
+    "sourceSegment": 6
+  },
+  {
+    "start": 43.09,
+    "end": 44.88,
+    "es": "Aeropuerto de La Habana.",
+    "en": "Havana Airport.",
+    "sourceSegment": 6
+  },
+  {
+    "start": 44.88,
+    "end": 47.52,
+    "es": "Grabé un par de videos en\nla terminal, por si acaso,",
+    "en": "I recorded a couple of videos\nin the terminal, just in case,",
+    "sourceSegment": 7
+  },
+  {
+    "start": 47.52,
+    "end": 50.88,
+    "es": "para tener la prueba de que\nesto estaba pasando de verdad.",
+    "en": "to have proof that this\nwas really happening.",
+    "sourceSegment": 7
+  },
+  {
+    "start": 50.88,
+    "end": 52.76,
+    "es": "A las cuatro y media despegamos.",
+    "en": "We took off at four thirty.",
+    "sourceSegment": 8
+  },
+  {
+    "start": 52.76,
+    "end": 56.36,
+    "es": "Ver la isla hacerse pequeña\npor la ventanilla es raro.",
+    "en": "Watching the island shrink\nthrough the window feels strange.",
+    "sourceSegment": 8
+  },
+  {
+    "start": 56.36,
+    "end": 58.35,
+    "es": "Es tu casa y, al mismo tiempo,",
+    "en": "It's your home, and at the same time,",
+    "sourceSegment": 9
+  },
+  {
+    "start": 58.35,
+    "end": 61.36,
+    "es": "es lo que dejas atrás\npara ir a buscar algo.",
+    "en": "it's what you leave behind\nto go looking for something.",
+    "sourceSegment": 9
+  },
+  {
+    "start": 61.36,
+    "end": 63.52,
+    "es": "Primera parada: Ciudad de México.",
+    "en": "First stop: Mexico City.",
+    "sourceSegment": 10
+  },
+  {
+    "start": 63.52,
+    "end": 66.88,
+    "es": "Desde arriba parece que la\nciudad no se acaba nunca.",
+    "en": "From above, the city\nseems to go on forever.",
+    "sourceSegment": 10
+  },
+  {
+    "start": 66.88,
+    "end": 69.74,
+    "es": "Hacemos una escala,\notra puerta de embarque",
+    "en": "A layover, another boarding gate,",
+    "sourceSegment": 11
+  },
+  {
+    "start": 69.74,
+    "end": 73.08,
+    "es": "y, ya de noche, el último\nvuelo hasta Guadalajara.",
+    "en": "and, after dark, the final\nflight to Guadalajara.",
+    "sourceSegment": 11
+  },
+  {
+    "start": 73.08,
+    "end": 75.65,
+    "es": "Llegué cansado, pero con esa energía",
+    "en": "I arrived tired, but with the energy",
+    "sourceSegment": 12
+  },
+  {
+    "start": 75.65,
+    "end": 77.894,
+    "es": "de quien sabe que mañana empieza algo.",
+    "en": "of someone who knows\nsomething starts tomorrow.",
+    "sourceSegment": 12
+  },
+  {
+    "start": 78.594,
+    "end": 81.24,
+    "es": "El 28, la conferencia todavía no empezaba,",
+    "en": "On the 28th, the conference\nhadn't started yet,",
+    "sourceSegment": 13
+  },
+  {
+    "start": 81.24,
+    "end": 84.44,
+    "es": "pero ya yo sabía que este\nviaje no era para descansar.",
+    "en": "but I already knew this\ntrip wasn't about resting.",
+    "sourceSegment": 13
+  },
+  {
+    "start": 84.44,
+    "end": 86.56,
+    "es": "Lo había planeado así desde Cuba:",
+    "en": "I'd planned it that way back in Cuba:",
+    "sourceSegment": 14
+  },
+  {
+    "start": 86.56,
+    "end": 88.12,
+    "es": "aprovechar cada hora.",
+    "en": "make the most of every hour.",
+    "sourceSegment": 14
+  },
+  {
+    "start": 88.12,
+    "end": 90.91,
+    "es": "Ese día tenía tres eventos en la agenda,",
+    "en": "I had three events on\nthe schedule that day,",
+    "sourceSegment": 15
+  },
+  {
+    "start": 90.91,
+    "end": 93.76,
+    "es": "y el primero empezaba antes\nde que saliera el sol.",
+    "en": "and the first started before sunrise.",
+    "sourceSegment": 15
+  },
+  {
+    "start": 93.76,
+    "end": 96.56,
+    "es": "El primero, a las siete de la mañana:",
+    "en": "First up, at seven in the morning:",
+    "sourceSegment": 16
+  },
+  {
+    "start": 96.56,
+    "end": 98.72,
+    "es": "el Tech Run de Notion y AWS.",
+    "en": "the Notion and AWS Tech Run.",
+    "sourceSegment": 16
+  },
+  {
+    "start": 98.72,
+    "end": 100.72,
+    "es": "Un parque, un cielo nublado",
+    "en": "A park, an overcast sky,",
+    "sourceSegment": 17
+  },
+  {
+    "start": 100.72,
+    "end": 103.16,
+    "es": "y un grupo de desarrolladores\ncon ropa deportiva,",
+    "en": "and a group of developers\nin workout clothes,",
+    "sourceSegment": 17
+  },
+  {
+    "start": 103.16,
+    "end": 107.24,
+    "es": "a una hora en la que\nnormalmente estaríamos dormidos.",
+    "en": "at a time when we'd\nnormally still be asleep.",
+    "sourceSegment": 18
+  },
+  {
+    "start": 107.24,
+    "end": 110.08,
+    "es": "Nunca pensé hacer networking sudando,",
+    "en": "I never imagined\nnetworking while sweating,",
+    "sourceSegment": 19
+  },
+  {
+    "start": 110.08,
+    "end": 111.2,
+    "es": "pero funciona.",
+    "en": "but it works.",
+    "sourceSegment": 19
+  },
+  {
+    "start": 111.2,
+    "end": 113.07,
+    "es": "Cuando corres al lado de alguien,",
+    "en": "When you run alongside someone,",
+    "sourceSegment": 20
+  },
+  {
+    "start": 113.07,
+    "end": 114.64,
+    "es": "la conversación sale sola.",
+    "en": "the conversation just flows.",
+    "sourceSegment": 20
+  },
+  {
+    "start": 114.64,
+    "end": 117.52,
+    "es": "Al final, medalla de Notion y stickers.",
+    "en": "At the finish line,\na Notion medal and stickers.",
+    "sourceSegment": 21
+  },
+  {
+    "start": 117.52,
+    "end": 119.07,
+    "es": "Mi primera medalla corriendo",
+    "en": "My first running medal,",
+    "sourceSegment": 22
+  },
+  {
+    "start": 119.07,
+    "end": 120.96,
+    "es": "en una conferencia de JavaScript.",
+    "en": "at a JavaScript conference.",
+    "sourceSegment": 22
+  },
+  {
+    "start": 120.96,
+    "end": 124.24,
+    "es": "Segundo evento, a las\ndiez: el Raycast Cafe.",
+    "en": "Second event, at ten: Raycast Cafe.",
+    "sourceSegment": 23
+  },
+  {
+    "start": 124.24,
+    "end": 125.45,
+    "es": "Metro hasta el centro",
+    "en": "The subway downtown,",
+    "sourceSegment": 24
+  },
+  {
+    "start": 125.45,
+    "end": 127.64,
+    "es": "y un café con la mesa llena de stickers.",
+    "en": "and a café with a table full of stickers.",
+    "sourceSegment": 24
+  },
+  {
+    "start": 127.64,
+    "end": 130.41,
+    "es": "Este es el tipo de lugar\ndonde te sientas solo",
+    "en": "It's the kind of place\nwhere you sit down alone,",
+    "sourceSegment": 25
+  },
+  {
+    "start": 130.41,
+    "end": 132.763,
+    "es": "y a los diez minutos\nestás hablando de tu stack",
+    "en": "and ten minutes later you're\ntalking about your stack",
+    "sourceSegment": 25
+  },
+  {
+    "start": 132.763,
+    "end": 133.8,
+    "es": "con el de al lado.",
+    "en": "with the person next to you.",
+    "sourceSegment": 25
+  },
+  {
+    "start": 133.8,
+    "end": 135.191,
+    "es": "Y de ahí, corriendo otra vez.",
+    "en": "And then I was rushing off again.",
+    "sourceSegment": 26
+  },
+  {
+    "start": 135.191,
+    "end": 137.08,
+    "es": "Guadalajara la vi así: de camino.",
+    "en": "That's how I saw Guadalajara:\non the way somewhere.",
+    "sourceSegment": 26
+  },
+  {
+    "start": 137.08,
+    "end": 139.87,
+    "es": "La Catedral, el Templo\nExpiatorio, el centro...",
+    "en": "The Cathedral, the Expiatory\nTemple, downtown...",
+    "sourceSegment": 27
+  },
+  {
+    "start": 139.87,
+    "end": 142.08,
+    "es": "Siempre de pasada, con\nel teléfono en una mano",
+    "en": "Always passing through, phone in one hand",
+    "sourceSegment": 27
+  },
+  {
+    "start": 142.08,
+    "end": 146.56,
+    "es": "y el mapa del siguiente evento en la otra.",
+    "en": "and the map to the next\nevent in the other.",
+    "sourceSegment": 27
+  },
+  {
+    "start": 146.56,
+    "end": 149.11,
+    "es": "A las cuatro, el tercero:",
+    "en": "At four, the third event:",
+    "sourceSegment": 28
+  },
+  {
+    "start": 149.11,
+    "end": 152.76,
+    "es": "el Build Day de OpenAI en HackerGarage.",
+    "en": "OpenAI's Build Day at HackerGarage.",
+    "sourceSegment": 28
+  },
+  {
+    "start": 152.76,
+    "end": 155.29,
+    "es": "Aquí ya no se venía a escuchar,\nse venía a construir.",
+    "en": "This wasn't about listening.\nIt was about building.",
+    "sourceSegment": 29
+  },
+  {
+    "start": 155.29,
+    "end": 157.72,
+    "es": "Tres horas para armar\nun proyecto con Codex",
+    "en": "Three hours to put together\na project with Codex",
+    "sourceSegment": 29
+  },
+  {
+    "start": 157.72,
+    "end": 159.72,
+    "es": "y preparar una primera demo.",
+    "en": "and prepare a first demo.",
+    "sourceSegment": 29
+  },
+  {
+    "start": 159.72,
+    "end": 161.71,
+    "es": "La sala llena, laptops abiertas,",
+    "en": "A packed room, laptops open,",
+    "sourceSegment": 30
+  },
+  {
+    "start": 161.71,
+    "end": 164.44,
+    "es": "gente picando código y\npensando en voz alta.",
+    "en": "people writing code and thinking out loud.",
+    "sourceSegment": 30
+  },
+  {
+    "start": 164.44,
+    "end": 166.72,
+    "es": "Y lo mejor: no terminaba ahí.",
+    "en": "And the best part: it didn't end there.",
+    "sourceSegment": 30
+  },
+  {
+    "start": 166.72,
+    "end": 170.08,
+    "es": "Durante la JSConf podías seguir\nmejorando el mismo proyecto,",
+    "en": "During JSConf, you could keep\nimproving the same project",
+    "sourceSegment": 31
+  },
+  {
+    "start": 170.08,
+    "end": 171.96,
+    "es": "hasta las votaciones del viernes.",
+    "en": "until Friday's voting.",
+    "sourceSegment": 31
+  },
+  {
+    "start": 171.96,
+    "end": 173.64,
+    "es": "Sí, me gané un premio.",
+    "en": "Yes, I won a prize.",
+    "sourceSegment": 32
+  },
+  {
+    "start": 173.64,
+    "end": 174.86,
+    "es": "Tres eventos en un día,",
+    "en": "Three events in one day,",
+    "sourceSegment": 33
+  },
+  {
+    "start": 174.86,
+    "end": 177.44,
+    "es": "y la conferencia ni\nsiquiera había empezado.",
+    "en": "and the conference hadn't even started.",
+    "sourceSegment": 33
+  },
+  {
+    "start": 177.44,
+    "end": 179.42,
+    "es": "Pero eso era justo lo\nque había venido a buscar",
+    "en": "But that was exactly\nwhat I'd come looking for",
+    "sourceSegment": 34
+  },
+  {
+    "start": 179.42,
+    "end": 180.48,
+    "es": "en una conferencia.",
+    "en": "at a conference.",
+    "sourceSegment": 34
+  },
+  {
+    "start": 180.48,
+    "end": 182.67,
+    "es": "La conferencia es solo una parte.",
+    "en": "The conference is only part of it.",
+    "sourceSegment": 35
+  },
+  {
+    "start": 182.67,
+    "end": 184.756,
+    "es": "Lo que pasa alrededor también cuenta.",
+    "en": "What happens around it matters too.",
+    "sourceSegment": 35
+  },
+  {
+    "start": 185.457,
+    "end": 186.62,
+    "es": "29 de octubre,",
+    "en": "October 29,",
+    "sourceSegment": 36
+  },
+  {
+    "start": 186.62,
+    "end": 189.16,
+    "es": "y arrancamos con el día uno de la JSConf.",
+    "en": "and day one of JSConf gets underway.",
+    "sourceSegment": 36
+  },
+  {
+    "start": 189.16,
+    "end": 190.4,
+    "es": "A las nueve ya había fila",
+    "en": "By nine, there was already a line",
+    "sourceSegment": 37
+  },
+  {
+    "start": 190.4,
+    "end": 192.44,
+    "es": "en la entrada del Jardín Americana.",
+    "en": "at the entrance to Jardín Americana.",
+    "sourceSegment": 37
+  },
+  {
+    "start": 192.44,
+    "end": 193.87,
+    "es": "Recogí el gafete y entré:",
+    "en": "I picked up my badge and went in:",
+    "sourceSegment": 38
+  },
+  {
+    "start": 193.87,
+    "end": 196.715,
+    "es": "papel picado colgando sobre todo el venue,",
+    "en": "papel picado banners\nhanging all over the venue,",
+    "sourceSegment": 38
+  },
+  {
+    "start": 196.715,
+    "end": 198.08,
+    "es": "stands por todos lados",
+    "en": "booths everywhere,",
+    "sourceSegment": 38
+  },
+  {
+    "start": 198.08,
+    "end": 200.24,
+    "es": "y una carpa enorme al fondo.",
+    "en": "and a huge tent at the back.",
+    "sourceSegment": 39
+  },
+  {
+    "start": 200.24,
+    "end": 203.67,
+    "es": "Pasadas las diez arrancó\nel keynote de apertura:",
+    "en": "Just after ten, the opening keynote began:",
+    "sourceSegment": 39
+  },
+  {
+    "start": 203.67,
+    "end": 207.47,
+    "es": "Daniel Roe presentando npmx.",
+    "en": "Daniel Roe presenting npmx.",
+    "sourceSegment": 39
+  },
+  {
+    "start": 207.47,
+    "end": 210.68,
+    "es": "La carpa estaba llena y ahí caí en cuenta:",
+    "en": "The tent was packed,\nand that's when it hit me:",
+    "sourceSegment": 40
+  },
+  {
+    "start": 210.68,
+    "end": 213.0,
+    "es": "ya no lo estaba viendo en una pantalla.",
+    "en": "I wasn't watching this\non a screen anymore.",
+    "sourceSegment": 41
+  },
+  {
+    "start": 213.0,
+    "end": 214.48,
+    "es": "Estaba sentado ahí.",
+    "en": "I was sitting right there.",
+    "sourceSegment": 41
+  },
+  {
+    "start": 214.48,
+    "end": 216.64,
+    "es": "La mañana fue charla tras charla.",
+    "en": "The morning was one talk after another.",
+    "sourceSegment": 41
+  },
+  {
+    "start": 216.64,
+    "end": 218.34,
+    "es": "Al mediodía me cambié a un taller,",
+    "en": "At noon, I switched to a workshop,",
+    "sourceSegment": 42
+  },
+  {
+    "start": 218.34,
+    "end": 221.08,
+    "es": "con la laptop abierta y las\nmanos en el teclado, porque",
+    "en": "laptop open and hands\non the keyboard, because",
+    "sourceSegment": 42
+  },
+  {
+    "start": 221.08,
+    "end": 222.39,
+    "es": "una cosa es escuchar",
+    "en": "listening is one thing,",
+    "sourceSegment": 43
+  },
+  {
+    "start": 222.39,
+    "end": 224.873,
+    "es": "y otra muy diferente es construir.",
+    "en": "but building is something very different.",
+    "sourceSegment": 43
+  },
+  {
+    "start": 224.873,
+    "end": 226.28,
+    "es": "Entre sesiones recorrí los stands",
+    "en": "Between sessions, I visited the booths",
+    "sourceSegment": 43
+  },
+  {
+    "start": 226.28,
+    "end": 228.63,
+    "es": "de AWS, Google Cloud, Capital One,",
+    "en": "for AWS, Google Cloud, and Capital One,",
+    "sourceSegment": 44
+  },
+  {
+    "start": 228.63,
+    "end": 230.97,
+    "es": "y recolecté un poco de café, stickers",
+    "en": "and picked up some coffee, stickers,",
+    "sourceSegment": 44
+  },
+  {
+    "start": 230.97,
+    "end": 232.24,
+    "es": "y conversaciones",
+    "en": "and conversations",
+    "sourceSegment": 44
+  },
+  {
+    "start": 232.24,
+    "end": 236.28,
+    "es": "de cinco minutos que\nterminaron durando media hora.",
+    "en": "that started as five minutes\nand turned into half an hour.",
+    "sourceSegment": 45
+  },
+  {
+    "start": 236.28,
+    "end": 238.52,
+    "es": "En la tarde entré a un workshop de Google,",
+    "en": "In the afternoon, I went\nto a Google workshop,",
+    "sourceSegment": 45
+  },
+  {
+    "start": 238.52,
+    "end": 239.83,
+    "es": "y cuando volví a la carpa",
+    "en": "and when I returned to the tent",
+    "sourceSegment": 46
+  },
+  {
+    "start": 239.83,
+    "end": 242.34,
+    "es": "para el keynote de\ncierre de Mark Thompson,",
+    "en": "for Mark Thompson's closing keynote,",
+    "sourceSegment": 46
+  },
+  {
+    "start": 242.34,
+    "end": 243.64,
+    "es": "ya no cabía nadie.",
+    "en": "there was no room left.",
+    "sourceSegment": 46
+  },
+  {
+    "start": 243.64,
+    "end": 245.68,
+    "es": "Había gente de pie en el fondo,",
+    "en": "People were standing at the back,",
+    "sourceSegment": 47
+  },
+  {
+    "start": 245.68,
+    "end": 248.12,
+    "es": "y en los laterales y en la entrada.",
+    "en": "along the sides, and at the entrance.",
+    "sourceSegment": 47
+  },
+  {
+    "start": 248.12,
+    "end": 249.99,
+    "es": "Y así cerró el día uno.",
+    "en": "And that was the end of day one.",
+    "sourceSegment": 48
+  },
+  {
+    "start": 249.99,
+    "end": 254.386,
+    "es": "Salí con la cabeza llena\ny los pies destrozados.",
+    "en": "I left with a full head and aching feet.",
+    "sourceSegment": 48
+  },
+  {
+    "start": 255.086,
+    "end": 256.234,
+    "es": "El día dos tuvo otro ritmo.",
+    "en": "Day two had a different rhythm.",
+    "sourceSegment": 49
+  },
+  {
+    "start": 256.234,
+    "end": 259.52,
+    "es": "Ya conocía el lugar,\nya reconocía las caras,",
+    "en": "I knew the place, recognized faces,",
+    "sourceSegment": 49
+  },
+  {
+    "start": 259.52,
+    "end": 261.28,
+    "es": "ya sabía dónde estaba el café.",
+    "en": "and knew where the coffee was.",
+    "sourceSegment": 49
+  },
+  {
+    "start": 261.28,
+    "end": 264.07,
+    "es": "Y abrió Estefany Aguilar, de NodeSource,",
+    "en": "Estefany Aguilar from\nNodeSource opened the day,",
+    "sourceSegment": 50
+  },
+  {
+    "start": 264.07,
+    "end": 267.44,
+    "es": "contando cómo cambia el\nmodelo de releases de Node.js.",
+    "en": "explaining how the Node.js\nrelease model is changing.",
+    "sourceSegment": 50
+  },
+  {
+    "start": 267.44,
+    "end": 269.89,
+    "es": "Al lado, Thor, de Google DeepMind,",
+    "en": "Nearby, Thor from Google DeepMind",
+    "sourceSegment": 51
+  },
+  {
+    "start": 269.89,
+    "end": 272.56,
+    "es": "preparaba su taller de Gemini Live.",
+    "en": "was preparing his Gemini Live workshop.",
+    "sourceSegment": 51
+  },
+  {
+    "start": 272.56,
+    "end": 275.7,
+    "es": "Y en el escenario, Hazel Saenz, de AWS,",
+    "en": "And on stage, Hazel Saenz from AWS",
+    "sourceSegment": 51
+  },
+  {
+    "start": 275.7,
+    "end": 279.12,
+    "es": "construyó un DJ con inteligencia\nartificial en JavaScript.",
+    "en": "built an AI-powered DJ in JavaScript.",
+    "sourceSegment": 52
+  },
+  {
+    "start": 280.64,
+    "end": 281.973,
+    "es": "En la tarde se juntaron tres charlas",
+    "en": "In the afternoon, three talks",
+    "sourceSegment": 53
+  },
+  {
+    "start": 281.973,
+    "end": 283.99,
+    "es": "que me dejaron pensando.",
+    "en": "gave me a lot to think about.",
+    "sourceSegment": 53
+  },
+  {
+    "start": 283.99,
+    "end": 285.32,
+    "es": "Eva Ferreira habló",
+    "en": "Eva Ferreira talked",
+    "sourceSegment": 53
+  },
+  {
+    "start": 285.32,
+    "end": 286.75,
+    "es": "de internacionalización",
+    "en": "about internationalization",
+    "sourceSegment": 54
+  },
+  {
+    "start": 286.75,
+    "end": 289.33,
+    "es": "y de lo fácil que es\nofender a un país entero.",
+    "en": "and how easy it is to\noffend an entire country.",
+    "sourceSegment": 54
+  },
+  {
+    "start": 289.33,
+    "end": 290.28,
+    "es": "Devlin Duldulao",
+    "en": "Devlin Duldulao",
+    "sourceSegment": 54
+  },
+  {
+    "start": 290.28,
+    "end": 293.2,
+    "es": "mostró microfrontends con React 19.",
+    "en": "showed microfrontends with React 19.",
+    "sourceSegment": 55
+  },
+  {
+    "start": 293.2,
+    "end": 295.01,
+    "es": "Y Alfredo Pérez, en el Stage B,",
+    "en": "And Alfredo Pérez, on Stage B,",
+    "sourceSegment": 55
+  },
+  {
+    "start": 295.01,
+    "end": 296.96,
+    "es": "dejó una frase que se me quedó:",
+    "en": "said something that stayed with me:",
+    "sourceSegment": 55
+  },
+  {
+    "start": 296.96,
+    "end": 299.76,
+    "es": "tu organigrama es tu arquitectura.",
+    "en": "your org chart is your architecture.",
+    "sourceSegment": 56
+  },
+  {
+    "start": 299.76,
+    "end": 301.88,
+    "es": "El código termina pareciéndose",
+    "en": "Your code ends up resembling",
+    "sourceSegment": 56
+  },
+  {
+    "start": 301.88,
+    "end": 303.44,
+    "es": "a cómo se organiza tu equipo,",
+    "en": "the way your team is organized,",
+    "sourceSegment": 56
+  },
+  {
+    "start": 303.44,
+    "end": 306.56,
+    "es": "lo quieras o no.",
+    "en": "whether you like it or not.",
+    "sourceSegment": 57
+  },
+  {
+    "start": 306.56,
+    "end": 310.12,
+    "es": "Después, Erik Porroa metió\nPostgres dentro del navegador.",
+    "en": "Then Erik Porroa put\nPostgres inside the browser.",
+    "sourceSegment": 57
+  },
+  {
+    "start": 310.12,
+    "end": 311.28,
+    "es": "Nicolas Schurmann",
+    "en": "Nicolas Schurmann",
+    "sourceSegment": 57
+  },
+  {
+    "start": 311.28,
+    "end": 314.0,
+    "es": "dio su taller de patrones\nde diseño y arquitectura,",
+    "en": "ran his design patterns\nand architecture workshop,",
+    "sourceSegment": 58
+  },
+  {
+    "start": 314.0,
+    "end": 315.74,
+    "es": "y Juan Pablo Flores, de CodeRabbit,",
+    "en": "and Juan Pablo Flores from CodeRabbit",
+    "sourceSegment": 58
+  },
+  {
+    "start": 315.74,
+    "end": 317.92,
+    "es": "contó el camino del prompt al merge.",
+    "en": "talked about the journey\nfrom prompt to merge.",
+    "sourceSegment": 59
+  },
+  {
+    "start": 317.92,
+    "end": 321.52,
+    "es": "Hubo preguntas, sorteos de\npullovers, libros y gorras,",
+    "en": "There were questions, T-shirt,\nbook, and cap giveaways,",
+    "sourceSegment": 59
+  },
+  {
+    "start": 321.52,
+    "end": 324.36,
+    "es": "y el cierre fue de Ana Cunha, de AWS,",
+    "en": "and Ana Cunha from AWS closed the day,",
+    "sourceSegment": 60
+  },
+  {
+    "start": 324.36,
+    "end": 326.49,
+    "es": "hablando de esos side projects",
+    "en": "talking about those side projects",
+    "sourceSegment": 60
+  },
+  {
+    "start": 326.49,
+    "end": 328.2,
+    "es": "que por fin llegan a producción.",
+    "en": "that finally make it to production.",
+    "sourceSegment": 60
+  },
+  {
+    "start": 329.96,
+    "end": 331.5,
+    "es": "Y creo que en esa carpa,",
+    "en": "And I think everyone in that tent",
+    "sourceSegment": 61
+  },
+  {
+    "start": 331.5,
+    "end": 333.978,
+    "es": "al menos todos teníamos uno pendiente.",
+    "en": "had at least one still waiting to launch.",
+    "sourceSegment": 61
+  },
+  {
+    "start": 334.678,
+    "end": 336.48,
+    "es": "Pero si me preguntas qué fue lo mejor,",
+    "en": "But if you ask me what the best part was,",
+    "sourceSegment": 62
+  },
+  {
+    "start": 336.48,
+    "end": 338.28,
+    "es": "no fue ninguna charla.",
+    "en": "it wasn't any of the talks.",
+    "sourceSegment": 62
+  },
+  {
+    "start": 338.28,
+    "end": 341.96,
+    "es": "Fue lo que pasó cuando se\napagaron los micrófonos.",
+    "en": "It was what happened when\nthe microphones went off.",
+    "sourceSegment": 63
+  },
+  {
+    "start": 341.96,
+    "end": 344.25,
+    "es": "En el happy hour terminé en una mesa",
+    "en": "At happy hour, I ended up at a table",
+    "sourceSegment": 64
+  },
+  {
+    "start": 344.25,
+    "end": 346.48,
+    "es": "con Aurora Scharff, Daniel Roe,",
+    "en": "with Aurora Scharff, Daniel Roe,",
+    "sourceSegment": 64
+  },
+  {
+    "start": 346.48,
+    "end": 348.96,
+    "es": "Devlin y Jan Peer Stöcklmair.",
+    "en": "Devlin, and Jan Peer Stöcklmair.",
+    "sourceSegment": 64
+  },
+  {
+    "start": 348.96,
+    "end": 352.76,
+    "es": "Gente cuyo código uso,\ncuyas charlas he visto,",
+    "en": "People whose code I use,\nwhose talks I've watched,",
+    "sourceSegment": 65
+  },
+  {
+    "start": 352.76,
+    "end": 354.96,
+    "es": "cuyos nombres leía en GitHub.",
+    "en": "whose names I'd read on GitHub.",
+    "sourceSegment": 65
+  },
+  {
+    "start": 354.96,
+    "end": 357.2,
+    "es": "Y ahí estaban, hablando de proyectos,",
+    "en": "And there they were,\ntalking about projects,",
+    "sourceSegment": 66
+  },
+  {
+    "start": 357.2,
+    "end": 358.96,
+    "es": "de viajes y cosas normales.",
+    "en": "travel, and everyday things.",
+    "sourceSegment": 66
+  },
+  {
+    "start": 359.96,
+    "end": 362.01,
+    "es": "Me tomé fotos con Nicolas Schurmann",
+    "en": "I took photos with Nicolas Schurmann",
+    "sourceSegment": 67
+  },
+  {
+    "start": 362.01,
+    "end": 363.45,
+    "es": "y con Erasmo Hernández,",
+    "en": "and Erasmo Hernández,",
+    "sourceSegment": 67
+  },
+  {
+    "start": 363.45,
+    "end": 365.15,
+    "es": "y conocí en persona a gente",
+    "en": "and met people in person",
+    "sourceSegment": 67
+  },
+  {
+    "start": 365.15,
+    "end": 368.96,
+    "es": "que hasta ese día solo\nera un avatar en redes.",
+    "en": "who, until then, had\nonly been avatars online.",
+    "sourceSegment": 67
+  },
+  {
+    "start": 368.96,
+    "end": 371.59,
+    "es": "Eso no te lo da un video en YouTube.",
+    "en": "You don't get that from a YouTube video.",
+    "sourceSegment": 68
+  },
+  {
+    "start": 371.59,
+    "end": 374.95,
+    "es": "Ahí entendí por qué\nvalió la pena el viaje.",
+    "en": "That's when I understood\nwhy the trip was worth it.",
+    "sourceSegment": 68
+  },
+  {
+    "start": 374.95,
+    "end": 377.93,
+    "es": "No era por el contenido:\nel contenido está en internet.",
+    "en": "It wasn't about the content.\nThat's already online.",
+    "sourceSegment": 68
+  },
+  {
+    "start": 377.93,
+    "end": 379.479,
+    "es": "Era por la gente.",
+    "en": "It was about the people.",
+    "sourceSegment": 68
+  },
+  {
+    "start": 380.179,
+    "end": 383.98,
+    "es": "31 de octubre. Aeropuerto de\nGuadalajara, bien temprano.",
+    "en": "October 31. Guadalajara\nAirport, bright and early.",
+    "sourceSegment": 69
+  },
+  {
+    "start": 383.98,
+    "end": 386.91,
+    "es": "Despegamos y otra vez\nlas nubes, las montañas,",
+    "en": "We took off: clouds and mountains again,",
+    "sourceSegment": 69
+  },
+  {
+    "start": 386.91,
+    "end": 390.96,
+    "es": "y la Ciudad de México\ndebajo, ahora de día.",
+    "en": "with Mexico City below,\nthis time in daylight.",
+    "sourceSegment": 69
+  },
+  {
+    "start": 390.96,
+    "end": 394.97,
+    "es": "Escala, terminal, otra\nespera y el último vuelo.",
+    "en": "A layover, a terminal, another\nwait, and the final flight.",
+    "sourceSegment": 70
+  },
+  {
+    "start": 394.97,
+    "end": 396.59,
+    "es": "En ese avión pensé mucho.",
+    "en": "I did a lot of thinking on that plane.",
+    "sourceSegment": 70
+  },
+  {
+    "start": 396.59,
+    "end": 399.96,
+    "es": "Me di cuenta de que no visité\nni un solo lugar de verdad.",
+    "en": "I realized I hadn't properly\nvisited a single place.",
+    "sourceSegment": 70
+  },
+  {
+    "start": 399.96,
+    "end": 403.08,
+    "es": "Apenas tuve tiempo de comprar unas cosas.",
+    "en": "I barely had time to buy a few things.",
+    "sourceSegment": 71
+  },
+  {
+    "start": 403.08,
+    "end": 406.24,
+    "es": "Guadalajara la vi entre evento y evento,",
+    "en": "I saw Guadalajara between events,",
+    "sourceSegment": 71
+  },
+  {
+    "start": 406.24,
+    "end": 407.36,
+    "es": "por la ventanilla de un taxi,",
+    "en": "through a taxi window,",
+    "sourceSegment": 71
+  },
+  {
+    "start": 407.36,
+    "end": 408.96,
+    "es": "de camino a la siguiente charla.",
+    "en": "on the way to the next talk.",
+    "sourceSegment": 71
+  },
+  {
+    "start": 408.96,
+    "end": 411.41,
+    "es": "Y aun así, no cambiaría nada.",
+    "en": "And still, I wouldn't change a thing.",
+    "sourceSegment": 72
+  },
+  {
+    "start": 411.41,
+    "end": 413.77,
+    "es": "Porque no vine a hacer turismo.",
+    "en": "Because I didn't come to be a tourist.",
+    "sourceSegment": 72
+  },
+  {
+    "start": 413.77,
+    "end": 414.96,
+    "es": "Vine a esto.",
+    "en": "I came for this.",
+    "sourceSegment": 72
+  },
+  {
+    "start": 414.96,
+    "end": 417.44,
+    "es": "Y me llevaba mucho: ideas para el canal,",
+    "en": "And I was taking a lot home:\nideas for the channel,",
+    "sourceSegment": 73
+  },
+  {
+    "start": 417.44,
+    "end": 420.96,
+    "es": "contactos nuevos y algo\nque no tenía cuando salí.",
+    "en": "new connections, and\nsomething I hadn't left with.",
+    "sourceSegment": 73
+  },
+  {
+    "start": 420.96,
+    "end": 423.54,
+    "es": "La sensación de que desde Cuba",
+    "en": "The feeling that even from Cuba,",
+    "sourceSegment": 74
+  },
+  {
+    "start": 423.54,
+    "end": 427.26,
+    "es": "también se puede estar en la conversación.",
+    "en": "you can be part of the conversation.",
+    "sourceSegment": 74
+  },
+  {
+    "start": 427.26,
+    "end": 428.96,
+    "es": "Que la distancia es real,\npero no es un muro.",
+    "en": "That distance is real,\nbut it isn't a wall.",
+    "sourceSegment": 74
+  },
+  {
+    "start": 430.96,
+    "end": 432.04,
+    "es": "Y en la pantalla del asiento,",
+    "en": "And on the seatback screen,",
+    "sourceSegment": 75
+  },
+  {
+    "start": 432.04,
+    "end": 434.96,
+    "es": "el avioncito llegó a la isla.",
+    "en": "the little plane reached the island.",
+    "sourceSegment": 75
+  },
+  {
+    "start": 435.96,
+    "end": 438.451,
+    "es": "Y de vuelta en La Habana.",
+    "en": "And back in Havana.",
+    "sourceSegment": 76
+  },
+  {
+    "start": 439.151,
+    "end": 440.53,
+    "es": "Gracias, JSConf México.",
+    "en": "Thank you, JSConf México.",
+    "sourceSegment": 77
+  },
+  {
+    "start": 440.53,
+    "end": 444.95,
+    "es": "A los organizadores, a los\nspeakers, a los voluntarios",
+    "en": "To the organizers, speakers, volunteers,",
+    "sourceSegment": 77
+  },
+  {
+    "start": 444.95,
+    "end": 446.96,
+    "es": "y a todos los que me\nsaludaron en los pasillos.",
+    "en": "and everyone who said\nhello in the hallways.",
+    "sourceSegment": 77
+  },
+  {
+    "start": 446.96,
+    "end": 449.28,
+    "es": "Si estás programando desde un lugar",
+    "en": "If you're coding somewhere",
+    "sourceSegment": 78
+  },
+  {
+    "start": 449.28,
+    "end": 450.82,
+    "es": "donde todo se ve lejos,",
+    "en": "where all of this feels far away,",
+    "sourceSegment": 78
+  },
+  {
+    "start": 450.82,
+    "end": 453.96,
+    "es": "te digo lo que me habría\ndicho a mí hace un año:",
+    "en": "here's what I would have\ntold myself a year ago:",
+    "sourceSegment": 78
+  },
+  {
+    "start": 453.96,
+    "end": 455.96,
+    "es": "no está tan lejos como parece.",
+    "en": "it's not as far away as it seems.",
+    "sourceSegment": 79
+  },
+  {
+    "start": 455.96,
+    "end": 457.52,
+    "es": "Si te gustó este viaje, suscríbete.",
+    "en": "If you enjoyed this trip, subscribe.",
+    "sourceSegment": 80
+  },
+  {
+    "start": 457.52,
+    "end": 459.11,
+    "es": "Y cuéntame en los comentarios:",
+    "en": "And tell me in the comments:",
+    "sourceSegment": 80
+  },
+  {
+    "start": 459.11,
+    "end": 462.281,
+    "es": "¿a qué conferencia\ndebería ir el próximo año?",
+    "en": "which conference should I go to next year?",
+    "sourceSegment": 80
+  }
+]

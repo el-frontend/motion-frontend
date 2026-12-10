@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "source": "assets/vo/originales/2026-11-06_09-56-26.mov",
+  "scope": "Sustituir gancho, por qué volver y la ida",
+  "date_confirmed": "27 de octubre",
+  "date_source": "Primeros 1.4s de assets/vo/aprobado/v2/vo-2.wav",
+  "tempo": 1,
+  "chapters_3_to_8": "Archivos V2 originales, sin cambios",
+  "files": [
+    {
+      "path": "assets/vo/versiones/v3/vo-0.wav",
+      "sha256": "7f3a27c2368720bc07dd7c911d94e1277640a2e6d162dedba3603e3226a9fc8f"
+    },
+    {
+      "path": "assets/vo/versiones/v3/vo-1.wav",
+      "sha256": "6774b36964688e11864d5059bf81b4348b998ac31929a65ef67cf5b4ca67cc67"
+    },
+    {
+      "path": "assets/vo/versiones/v3/vo-2.wav",
+      "sha256": "191f94b7d3c22111d2cf287785476099fdec9f02e412b1f6d5e60cd6c3979660"
+    },
+    {
+      "path": "assets/vo/versiones/v3/voz-completa-v3.wav",
+      "sha256": "9d627737144bfe63ef22357fff9e8ef3ca608bf0cbd450318dee58122dcda1b9"
+    }
+  ]
+}

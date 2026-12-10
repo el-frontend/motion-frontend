@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s8 { position: absolute; inset: 0; background: #002323; }
+#s8 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #000000; transform: skewX(20deg); }
+#s8 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 15cqh; }
+#s8 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s8 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 13cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s8 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.4cqw; line-height: 1.2; color: #ffffff; margin-top: 2.4cqw; }
+#s8 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s8 .ln > span { display: block; }
+#s8 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s8 .chip { position: relative; padding: 1.4cqw 3.2cqw; font-family: "JetBrains Mono"; font-size: 5.4cqw; color: #ffffff; white-space: nowrap; }
+#s8 .chip .cbg { position: absolute; inset: 0; background: #000000; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s8 .chip .ctx { position: relative; display: block; }
+#s8 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 2.8cqw; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa3a3; }
+
+#s8 .lbl { position: absolute; left: 6cqw; top: 15cqh; }
+#s8 .lk { position: absolute; left: 14cqw; right: 14cqw; height: 5.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 6cqw; color: #ffffff; }
+#s8 .lk .lbg { position: absolute; inset: 0; border: 0.4cqw solid rgba(255,255,255,0.4); border-radius: 1.2cqw; transform: skewX(20deg); }
+#s8 .lk span { position: relative; }
+#s8 .ar { position: absolute; left: 0; right: 0; height: 2.6cqh; text-align: center; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 5cqw; line-height: 2.6cqh; color: #b98cff; }
+#s8-np { position: absolute; left: 0; right: 0; top: 64cqh; text-align: center; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; color: #ffffff; }
+#s8-card { position: absolute; left: 18cqw; right: 18cqw; top: 72cqh; height: 9cqh; }
+#s8-card-face { position: absolute; inset: 0; background: #9641fa; border-radius: 2.4cqw; transform: skewX(20deg); box-shadow: 0 0 0 #000000; }
+#s8-card-txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 12cqw; color: #ffffff; }
+
+      </style>
+      <div id="root" data-composition-id="s8" data-duration="5.20">
+        <div id="s8">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          
+<div class="lbl">En resumen</div>
+<div class="lk" style="top:21.0cqh"><i class="lbg"></i><span>Tu texto</span></div><div class="ar" style="top:27.0cqh">↓</div><div class="lk" style="top:29.6cqh"><i class="lbg"></i><span>Tokens</span></div><div class="ar" style="top:35.6cqh">↓</div><div class="lk" style="top:38.2cqh"><i class="lbg"></i><span>Vectores</span></div><div class="ar" style="top:44.2cqh">↓</div><div class="lk" style="top:46.8cqh"><i class="lbg"></i><span>Atención</span></div><div class="ar" style="top:52.8cqh">↓</div><div class="lk last" style="top:55.4cqh"><i class="lbg"></i><span>Siguiente palabra</span></div>
+<div id="s8-np"><span class="ln"><span>No piensa.</span></span></div>
+<div id="s8-card"><div id="s8-card-face"></div><div id="s8-card-txt">Predice.</div></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s8 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s8 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s8 .lk", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.2 }, 0.3);
+  tl.fromTo("#s8 .ar", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power3.out", stagger: 0.2 }, 0.5);
+  // se encienden de arriba abajo
+  tl.to("#s8 .lk .lbg", { borderColor: "#b98cff", duration: 0.2, ease: "power3.out", stagger: 0.2 }, 0.6);
+  tl.to("#s8 .lk.last .lbg", { backgroundColor: "#9641fa", borderColor: "#9641fa", duration: 0.3, ease: "power3.out" }, 1.5);
+  // "un LLM no piensa" ≈ 1.85s
+  tl.fromTo("#s8-np .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 1.9);
+  // "Predice." ≈ 4.1s
+  tl.fromTo("#s8-card", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 4.0);
+  tl.fromTo("#s8-card-face", { boxShadow: "0px 0px 0px #000000" }, { boxShadow: "16px 16px 0px #000000", duration: 0.2, ease: "power3.out" }, 4.25);
+
+  window.__timelines["s8"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

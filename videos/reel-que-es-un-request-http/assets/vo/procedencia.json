@@ -1,0 +1,10 @@
+{
+  "provider": "ElevenLabs MCP",
+  "model": "eleven_v4",
+  "voice_id": "DSdlEedAFtYunEIv8tqh",
+  "voice_name": "Andrés - Warm, Natural and Rich",
+  "take": 2,
+  "generation_id": "RDKmBvivSjOqcB2hU7FO",
+  "flow_url": "https://elevenlabs.io/app/flows/2qwAiixh6RRga6bqShKA",
+  "audio_duration": 73.12
+}

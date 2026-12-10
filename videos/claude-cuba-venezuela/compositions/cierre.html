@@ -1,0 +1,22 @@
+<template>
+  <div id="escena-cierre" class="capa" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <p id="cc-41" class="clip caption subtitulo" data-start="0.1" data-duration="1.466667" data-track-index="2"><span>Que eso no te detenga.</span></p>
+    <p id="cc-42" class="clip caption subtitulo" data-start="1.766667" data-duration="1.733333" data-track-index="2"><span>Sigue utilizando herramientas</span></p>
+    <p id="cc-43" class="clip caption subtitulo" data-start="3.733333" data-duration="1.2" data-track-index="2"><span>de desarrollo con IA.</span></p>
+    <p id="cc-44" class="clip caption subtitulo" data-start="5.333333" data-duration="1.933333" data-track-index="2"><span>Puedes usar modelos locales</span></p>
+    <p id="cc-45" class="clip caption subtitulo" data-start="7.266667" data-duration="2.033333" data-track-index="2"><span>o modelos un poco más potentes</span></p>
+    <p id="cc-46" class="clip caption subtitulo" data-start="9.3" data-duration="2" data-track-index="2"><span>utilizando otras herramientas</span></p>
+    <p id="cc-47" class="clip caption subtitulo" data-start="11.3" data-duration="1.833333" data-track-index="2"><span>como las que ya hablamos acá.</span></p>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-cierre .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      window.__timelines["cierre"] = tl;
+    })();
+  </script>
+</template>

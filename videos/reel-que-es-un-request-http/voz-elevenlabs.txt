@@ -1,0 +1,23 @@
+Tu navegador envía un mensaje cada vez que pide una página. Se llama request hache te te pe.
+
+Es una petición al servidor, que contesta con una respuesta.
+
+Vamos por partes. El método dice qué quieres hacer: GET para pedir datos, POST para enviarlos, PUT para reemplazarlos y DELETE para borrarlos.
+
+La u erre ele indica a qué recurso le hablas, por ejemplo, la lista de usuarios.
+
+Los headers llevan información extra, como el formato que aceptas.
+
+Y el body contiene los datos que envías, como un formulario. No todas las peticiones lo necesitan.
+
+El servidor responde con un código: doscientos, todo bien; cuatrocientos cuatro, no encontrado; quinientos, error del servidor.
+
+También puede devolver contenido: hache te eme ele, yéison o imágenes.
+
+Con hache te te pe ese, el contenido viaja cifrado entre el cliente y el servidor.
+
+Una página puede necesitar muchos requests para cargar sus recursos.
+
+Petición y respuesta. Eso es hache te te pe.
+
+Sígueme para más.

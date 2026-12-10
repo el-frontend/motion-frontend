@@ -1,0 +1,89 @@
+{
+  "audio_version": 3,
+  "status": "Nueva grabación integrada; fecha 27 de octubre confirmada por el usuario",
+  "duration": 462.281438,
+  "chapters": [
+    {
+      "chapter": 0,
+      "title": "Gancho",
+      "start": 0,
+      "voice_end": 17.19,
+      "duration": 17.19,
+      "audio": "assets/vo/versiones/v3/vo-0.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 1,
+      "title": "Por qué volver",
+      "start": 17.89,
+      "voice_end": 41.257,
+      "duration": 23.367,
+      "audio": "assets/vo/versiones/v3/vo-1.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 2,
+      "title": "La ida · 27 oct",
+      "start": 41.957,
+      "voice_end": 77.894,
+      "duration": 35.937,
+      "audio": "assets/vo/versiones/v3/vo-2.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 3,
+      "title": "El día antes · 28 oct",
+      "start": 78.594,
+      "voice_end": 184.7565,
+      "duration": 106.1625,
+      "audio": "assets/vo/aprobado/v2/vo-3.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 4,
+      "title": "Día 1 · 29 oct",
+      "start": 185.4565,
+      "voice_end": 254.38575,
+      "duration": 68.92925,
+      "audio": "assets/vo/aprobado/v2/vo-4.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 5,
+      "title": "Día 2 · 30 oct",
+      "start": 255.08575,
+      "voice_end": 333.977792,
+      "duration": 78.892042,
+      "audio": "assets/vo/aprobado/v2/vo-5.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 6,
+      "title": "La gente",
+      "start": 334.677792,
+      "voice_end": 379.479084,
+      "duration": 44.801292,
+      "audio": "assets/vo/aprobado/v2/vo-6.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 7,
+      "title": "La vuelta · 31 oct",
+      "start": 380.179084,
+      "voice_end": 438.45073,
+      "duration": 58.271646,
+      "audio": "assets/vo/aprobado/v2/vo-7.wav",
+      "transition_after": 0.7
+    },
+    {
+      "chapter": 8,
+      "title": "Cierre",
+      "start": 439.15073,
+      "voice_end": 462.281438,
+      "duration": 23.130708,
+      "audio": "assets/vo/aprobado/v2/vo-8.wav",
+      "transition_after": 0
+    }
+  ],
+  "narration": "assets/vo/versiones/v3/voz-completa-v3.mp3"
+}

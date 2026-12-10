@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s7 { position: absolute; inset: 0; background: #000000; overflow: hidden; }
+#s7 .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#s7 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s7 .ln > span { display: block; }
+#s7 .panel { position: absolute; inset: 0; transform: skewX(20deg); }
+#s7 .txt { position: relative; }
+#s7 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s7 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; line-height: 0.95; color: #ffffff; white-space: nowrap; }
+#s7 .hook { position: absolute; left: 7cqw; right: 7cqw; top: 62cqh; padding: 3.2cqw 3cqw 4cqw; text-align: center; }
+#s7 .hook .panel, #s7 .hook .ln > span { background: #000000; }
+#s7 .hook .lbl { font-size: 4.2cqw; margin-bottom: 1.2cqw; }
+#s7 .hook .ttl { font-size: 10.4cqw; }
+#s7 .chap { position: absolute; left: 12cqw; top: 70.6cqh; padding: 2.2cqw 6cqw 2.6cqw 5cqw; }
+#s7 .chap .panel, #s7 .chap .ln > span { background: #002323; }
+#s7 .chap .ttl { font-size: 9.4cqw; text-transform: uppercase; }
+#s7 .chap .lbl { font-size: 3.3cqw; margin-top: 0.8cqw; }
+      </style>
+      <div id="root" data-composition-id="s7" data-duration="6.93">
+        <div id="s7">
+          <img id="s7-m0" class="clip shot" src="assets/fotos/f3462.jpg" data-start="0.00" data-duration="1.40" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="s7-m1" class="clip shot" src="assets/fotos/f3463.jpg" data-start="1.40" data-duration="1.37" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="s7-m2" class="clip shot" src="assets/fotos/f3466.jpg" data-start="2.77" data-duration="1.39" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="s7-m3" class="clip shot" src="assets/fotos/f3469.jpg" data-start="4.16" data-duration="1.38" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="s7-m4" class="clip shot" src="assets/fotos/f3480.jpg" data-start="5.54" data-duration="1.39" data-track-index="0" alt="" data-layout-allow-overflow />
+          
+<div id="s7-card" class="chap" data-layout-allow-occlusion data-layout-allow-overflow>
+  <div class="panel"></div>
+  <div class="txt">
+    <div class="ttl"><span class="ln"><span>Pausa</span></span></div>
+    <div class="lbl"><span class="ln"><span>café y stands</span></span></div>
+  </div>
+</div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s7-m0", { scale: 1.04 }, { scale: 1.12, duration: 1.40, ease: "none" }, 0.00);
+  tl.fromTo("#s7-m1", { objectPosition: "80% 50%", scale: 1.04 }, { objectPosition: "20% 50%", scale: 1.04, duration: 1.37, ease: "none" }, 1.40);
+  tl.fromTo("#s7-m2", { scale: 1.04 }, { scale: 1.12, duration: 1.39, ease: "none" }, 2.77);
+  tl.fromTo("#s7-m3", { scale: 1.04 }, { scale: 1.12, duration: 1.38, ease: "none" }, 4.16);
+  tl.fromTo("#s7-m4", { objectPosition: "20% 50%", scale: 1.04 }, { objectPosition: "80% 50%", scale: 1.04, duration: 1.39, ease: "none" }, 5.54);
+  tl.fromTo("#s7-card .panel", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.15);
+  tl.fromTo("#s7-card .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.25);
+  tl.fromTo("#s7-card .lbl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.4);
+  window.__timelines["s7"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

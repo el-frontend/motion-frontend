@@ -1,0 +1,25 @@
+<template>
+  <div id="escena-gancho" class="capa" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="titular-gancho" class="clip ventana-gancho" data-start="0" data-duration="5.833333" data-track-index="0"><div id="mapa-bloqueo" class="gancho"><div class="mapa-marco"><img src="assets/cuba.png" alt="Silueta de Cuba"><span id="onda-cuba" class="onda" aria-hidden="true"></span><span id="candado-cuba" class="candado" aria-hidden="true"><i></i></span></div><div id="texto-cuba" class="texto-mapa"><p>Claude</p><h1>Cuba · Acceso restringido</h1></div></div></div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-gancho .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      tl.fromTo("#mapa-bloqueo", { opacity: 0, y: -180, scale: 1.62, rotateX: 23 },
+        { opacity: 1, y: 0, scale: 1, rotateX: 0, duration: 0.82, ease: "power2.out" }, 0.05);
+      tl.fromTo("#candado-cuba", { opacity: 0, scale: 1.26, y: -18 },
+        { opacity: 1, scale: 1, y: 0, duration: 0.36, ease: "power2.out" }, 0.66);
+      tl.fromTo("#onda-cuba", { opacity: 0.8, scale: 0.56 },
+        { opacity: 0, scale: 1.24, duration: 0.72, ease: "power2.out" }, 0.72);
+      tl.fromTo("#texto-cuba", { opacity: 0, y: 22 },
+        { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, 0.76);
+
+      window.__timelines["gancho"] = tl;
+    })();
+  </script>
+</template>

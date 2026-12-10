@@ -1,0 +1,9 @@
+Abres una web… ¿y cómo llegan sus datos hasta ti? 🌐
+
+IP, DNS, paquetes, routers y TCP: seguimos el recorrido de la información con ejemplos visuales para entender qué ocurre detrás del navegador.
+
+Guárdalo para repasarlo y dime qué parte te gustaría que explique con más detalle 👇
+
+En el siguiente reel: qué es un request HTTP.
+
+#ElFrontend #DesarrolloWeb #Programacion #Internet #Redes

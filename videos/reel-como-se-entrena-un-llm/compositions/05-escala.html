@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s5 { position: absolute; inset: 0; background: #000000; }
+#s5 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s5 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s5 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s5 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s5 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s5 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s5 .ln > span { display: block; }
+#s5 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s5 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s5 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s5 .chip .ctx { position: relative; display: block; }
+#s5 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s5 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s5 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #002323; }
+#s5 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s5 .def span { position: relative; }
+#s5 .ico { color: #ffffff; }
+/* indicador de fase */
+#s5 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s5 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s5 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s5 .st span { position: relative; }
+#s5 .st.done { color: #b98cff; }
+#s5 .st.done .sbg { border-color: #b98cff; }
+#s5 .st.on { color: #ffffff; }
+#s5 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #002323; }
+
+#s5 .stat { position: absolute; left: 6cqw; right: 6cqw; height: 9.6cqh; display: flex; align-items: center; gap: 5cqw; }
+#s5 .sbg2 { position: absolute; inset: 0; background: #002323; border-radius: 2cqw; transform: skewX(20deg); }
+#s5 .sic { position: relative; width: 18cqw; height: 9.6cqh; display: flex; align-items: center; justify-content: center; }
+#s5 .sic .ico { width: 12cqw; height: 12cqw; color: #b98cff; }
+#s5 .stx { position: relative; display: flex; flex-direction: column; }
+#s5 .stx b { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 12cqw; line-height: 0.95; color: #ffffff; }
+#s5 .stx span { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 4cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #b98cff; }
+
+      </style>
+      <div id="root" data-composition-id="s5" data-duration="9.97">
+        <div id="s5">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="stp"><div class="st on"><i class="sbg"></i><span>1 · Leer</span></div><div class="st "><i class="sbg"></i><span>2 · Imitar</span></div><div class="st "><i class="sbg"></i><span>3 · Feedback</span></div></div><div class="hd"><div class="lbl">Un caso real</div><h1 class="ttl"><span class="ln"><span>DeepSeek-V3</span></span></h1><p class="sub"></p></div><div class="stat" style="top:36.5cqh"><i class="sbg2"></i><div class="sic"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M16 15H9v-2h7m3-2H9V9h10m0-2H9V5h10m2-4H7c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14c1.11 0 2-.89 2-2V3a2 2 0 0 0-2-2M3 5v16h16v2H3a2 2 0 0 1-2-2V5z"/></svg></div><div class="stx"><b id="s5-n0">0</b><span>billones de tokens</span></div></div><div class="stat" style="top:48.0cqh"><i class="sbg2"></i><div class="sic"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M2 7v1.5h1V17h1.5V7zm4 0v9h1v1h7v-1h8V7zm11.5 2a2.5 2.5 0 0 1 2.5 2.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5A2.5 2.5 0 0 1 17.5 9"/></svg></div><div class="stx"><b id="s5-n1">0</b><span>GPUs H800</span></div></div><div class="stat" style="top:59.5cqh"><i class="sbg2"></i><div class="sic"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M9 10v2H7v-2zm4 0v2h-2v-2zm4 0v2h-2v-2zm2-7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h1V1h2v2h8V1h2v2zm0 16V8H5v11zM9 14v2H7v-2zm4 0v2h-2v-2zm4 0v2h-2v-2z"/></svg></div><div class="stx"><b id="s5-n2">&lt; 2</b><span>meses entrenando</span></div></div><div id="s5-def" class="def" style="top:72cqh"><i class="dbg"></i><b>1 billón</b><span>= un millón de millones (10¹²)</span></div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s5 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s5 .st", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.05);
+  tl.fromTo("#s5 .st.on", { scale: 1 }, { scale: 1.08, duration: 0.2, ease: "power3.out", yoyo: true, repeat: 1 }, 0.45);
+  tl.fromTo("#s5 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s5 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 1.6);
+  tl.fromTo("#s5 .stat", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.6, ease: "expo.out", stagger: 2.1 }, 3.35);
+  const fmt0 = (v) => v.toFixed(1).replace(".", ",");
+  const fmt1 = (v) => { const n = Math.round(v); return n >= 1000 ? Math.floor(n / 1000) + "." + String(n % 1000).padStart(3, "0") : String(n); };
+  const n0 = document.getElementById("s5-n0"), n1 = document.getElementById("s5-n1");
+  const c0 = { v: 0 }, c1 = { v: 0 };
+  tl.fromTo(c0, { v: 0 }, { v: 14.8, duration: 1.2, ease: "power3.out", onUpdate: () => { n0.textContent = fmt0(c0.v); } }, 3.5);
+  tl.fromTo(c1, { v: 0 }, { v: 2048, duration: 1.0, ease: "power3.out", onUpdate: () => { n1.textContent = fmt1(c1.v); } }, 5.9);
+  tl.fromTo("#s5-n2", { scale: 1.4, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.4, ease: "back.out(1.7)" }, 7.7);
+  tl.fromTo("#s5-def", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.6, ease: "expo.out" }, 8.4);
+  window.__timelines["s5"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

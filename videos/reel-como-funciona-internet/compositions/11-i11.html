@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><body><template><style>
+@font-face{font-family:"Saira Semi Condensed";font-weight:700;src:url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2")}
+@font-face{font-family:"Saira Semi Condensed";font-weight:800;src:url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2")}
+@font-face{font-family:"Saira";font-weight:400 500;src:url("assets/brand/fonts/Saira-variable.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;src:url("assets/brand/fonts/JetBrainsMono-Regular.woff2") format("woff2")}
+
+*{box-sizing:border-box}
+#root{position:absolute;inset:0;container-type:size;overflow:hidden}
+#i11-content{position:absolute;inset:0;background:#000000;overflow:hidden;color:#FFFFFF;font-family:"Saira",sans-serif}
+#i11-content .slant{position:absolute;width:230px;height:2400px;top:-200px;left:780px;background:#002323;transform:skewX(20deg)}
+#i11-content .slant.second{left:-300px;width:300px;opacity:.65}
+#i11-content .eyebrow{position:absolute;left:90px;top:294px;font:700 32px "Saira Semi Condensed";letter-spacing:5px;color:#B98CFF}
+#i11-content .brand{position:absolute;right:90px;top:298px;font:700 28px "Saira Semi Condensed";letter-spacing:2px;color:#8FA3A3}
+#i11-content h1{position:absolute;left:90px;right:75px;top:363px;margin:0;font:800 124px/.98 "Saira Semi Condensed";letter-spacing:-1.2px}
+#i11-content .mask{display:block;overflow:hidden;padding-bottom:20px;margin-bottom:-20px}
+#i11-content .mask>span{display:block}
+#i11-content .subtitle{position:absolute;left:94px;right:90px;top:656px;margin:0;font-size:40px;line-height:1.25;color:#B98CFF}
+#i11-content .visual{position:absolute;left:90px;top:770px;width:900px;height:600px}
+#i11-content .diagram{display:block;width:900px;height:600px;font-family:"Saira",sans-serif}
+#i11-content .note{position:absolute;left:94px;right:90px;top:1396px;font-size:32px;line-height:1.3;color:#8FA3A3}
+#i11-content .steps{position:absolute;left:94px;right:90px;top:1480px;display:flex;gap:34px;font:700 26px "Saira Semi Condensed";letter-spacing:2px;color:#8FA3A3}
+#i11-content .steps .selected{color:#B98CFF;border-bottom:5px solid #9641FA;padding-bottom:10px}
+#i11-content .codebox{position:absolute;top:15px;left:0;width:900px;padding:32px 30px 42px;background:#002323;border:3px solid #B98CFF;border-radius:8px}
+#i11-content .code-label{font:700 27px "Saira Semi Condensed";letter-spacing:3px;color:#B98CFF;margin-bottom:34px}
+#i11-content .code-row{font:42px/1.75 "JetBrains Mono",monospace;white-space:pre;display:flex;gap:22px}
+#i11-content .code-row.active{color:#B98CFF;background:#000000}
+#i11-content .line-no{font-size:24px;color:#8FA3A3;width:38px;flex-shrink:0;line-height:3}
+#i11-content .code-type{display:block;overflow:hidden}
+</style>
+<div id="root" data-composition-id="i11" data-duration="5"><div id="i11-content"><div class="slant" data-layout-allow-overflow></div><div class="slant second" data-layout-allow-overflow></div><div class="eyebrow">PASO 5 · TCP</div><div class="brand">EL FRONTEND</div><h1><span class="mask"><span>Llegan fuera</span></span><span class="mask"><span>de orden.</span></span></h1><p class="subtitle">TCP mantiene los datos en orden.</p><div class="visual"><svg class="diagram" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><g class="packet order3"><rect x="60" y="130" width="96" height="80" rx="4" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="108" y="185" fill="#FFFFFF" font-size="46" font-weight="800" text-anchor="middle" class="">3</text></g><g class="packet order1"><rect x="215" y="130" width="96" height="80" rx="4" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="263" y="185" fill="#FFFFFF" font-size="46" font-weight="800" text-anchor="middle" class="">1</text></g><g class="packet order5"><rect x="370" y="130" width="96" height="80" rx="4" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="418" y="185" fill="#FFFFFF" font-size="46" font-weight="800" text-anchor="middle" class="">5</text></g><g class="packet order2"><rect x="525" y="130" width="96" height="80" rx="4" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="573" y="185" fill="#FFFFFF" font-size="46" font-weight="800" text-anchor="middle" class="">2</text></g><g class="packet order6"><rect x="680" y="130" width="96" height="80" rx="4" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="728" y="185" fill="#FFFFFF" font-size="46" font-weight="800" text-anchor="middle" class="">6</text></g><rect x="50" y="370" width="96" height="80" rx="4" fill="none" stroke="#B98CFF" stroke-width="3" class=""/><rect x="185" y="370" width="96" height="80" rx="4" fill="none" stroke="#B98CFF" stroke-width="3" class=""/><rect x="320" y="370" width="96" height="80" rx="4" fill="none" stroke="#B98CFF" stroke-width="3" class=""/><rect x="455" y="370" width="96" height="80" rx="4" fill="none" stroke="#B98CFF" stroke-width="3" class=""/><rect x="590" y="370" width="96" height="80" rx="4" fill="none" stroke="#B98CFF" stroke-width="3" class=""/><rect x="725" y="370" width="96" height="80" rx="4" fill="none" stroke="#B98CFF" stroke-width="3" class=""/><text x="450" y="550" fill="#B98CFF" font-size="48" font-weight="500" text-anchor="middle" class="">FALTA EL 4</text></svg></div><div class="note">Ejemplo de una comunicación que usa TCP.</div><div class="steps"><span class="">IP</span><span class="">DNS</span><span class="">PAQUETES</span><span class="">RUTAS</span><span class="selected">TCP</span></div></div></div>
+<script>{
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#i11-content .eyebrow",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.4,ease:"expo.out"},.06);
+tl.fromTo("#i11-content .mask>span",{yPercent:120},{yPercent:0,duration:.4,stagger:.05,ease:"expo.out"},.1);
+tl.fromTo("#i11-content .subtitle",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.4,ease:"expo.out"},.28);
+tl.fromTo("#i11-content .visual",{x:20,y:55,opacity:0},{x:0,y:0,opacity:1,duration:.6,ease:"expo.out"},.25);
+tl.fromTo("#i11-content .note",{opacity:0},{opacity:1,duration:.3,ease:"expo.out"},.7);
+tl.fromTo("#i11-content .slant",{x:24},{x:-8,duration:5,ease:"none"},0);
+document.querySelectorAll("#i11-content .draw").forEach((p,i)=>{const len=p.getTotalLength();tl.fromTo(p,{strokeDasharray:len,strokeDashoffset:len},{strokeDashoffset:0,duration:.65,ease:"expo.out"},.6+i*.08);});
+if(document.querySelector("#i11-content .code-type")){tl.fromTo("#i11-content .code-type",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:.6,stagger:.12,ease:"none"},.65);}
+tl.to("#i11-content .order3",{x:260,y:240,duration:.7,ease:"power4.inOut"},0.9);tl.to("#i11-content .order1",{x:-165,y:240,duration:.7,ease:"power4.inOut"},1.15);tl.to("#i11-content .order5",{x:220,y:240,duration:.7,ease:"power4.inOut"},1.4);tl.to("#i11-content .order2",{x:-340,y:240,duration:.7,ease:"power4.inOut"},1.65);tl.to("#i11-content .order6",{x:45,y:240,duration:.7,ease:"power4.inOut"},1.9);
+window.__timelines["i11"]=tl;}</script></template></body></html>

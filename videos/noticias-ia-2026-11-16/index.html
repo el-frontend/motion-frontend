@@ -1,0 +1,49 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080,height=1920"><title>IA AL DÍA</title><script src="assets/vendor/gsap.min.js"></script><style>
+@font-face {font-family:"Saira Semi Condensed";font-weight:700;src:url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2")}
+@font-face {font-family:"Saira Semi Condensed";font-weight:800;src:url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2")}
+@font-face {font-family:"Saira";font-weight:100 900;src:url("assets/brand/fonts/Saira-variable.woff2") format("woff2")}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000000;overflow:hidden}
+#root{position:relative;width:100%;height:100%;overflow:hidden;container-type:size;background:#000000;color:#FFFFFF;font-family:"Saira",sans-serif}
+.clip{position:absolute;inset:0}
+.news-scene{position:absolute;inset:0;overflow:hidden}
+.news-slant{position:absolute;top:-200px;height:2400px;width:600px;left:850px;transform:skewX(20deg);background:#002323}
+.news-slant-small{position:absolute;top:-200px;height:2400px;width:110px;left:-450px;transform:skewX(20deg);background:#002323}
+.news-edge{position:absolute;top:420px;right:0;width:16px;height:680px;background:#9641FA;transform:skewX(20deg)}
+.news-rail{position:absolute;left:80px;right:80px;top:288px;height:90px;z-index:20}
+.news-brand{font-family:"Saira Semi Condensed",sans-serif;font-size:34px;font-weight:700;letter-spacing:4px;color:#B98CFF}
+.news-date{position:absolute;right:0;top:2px;font-size:31px;font-weight:500;color:#FFFFFF}
+.news-rule{position:absolute;left:0;right:0;bottom:0;height:3px;background:#002323}
+.news-progress{height:3px;background:#B98CFF;transform-origin:left}
+.news-label{position:absolute;left:80px;right:80px;top:414px;display:flex;justify-content:space-between;font-size:31px;font-weight:500;letter-spacing:3px;color:#B98CFF}
+.news-title{position:absolute;top:478px;left:80px;right:80px;font-family:"Saira Semi Condensed",sans-serif;font-size:118px;line-height:.98;font-weight:800;letter-spacing:-2px}
+.line{display:block;overflow:hidden;padding-bottom:.15em;margin-bottom:-.15em}
+.line>span{display:block}
+.news-stage{position:absolute;left:80px;right:80px;top:790px;height:400px}
+.news-hero{font-family:"Saira Semi Condensed",sans-serif;font-size:294px;font-weight:800;line-height:.88;color:#9641FA;letter-spacing:-9px}
+.news-hero.medium{font-size:214px;letter-spacing:-4px}
+.news-hero-label{font-size:42px;line-height:1.2;margin-top:28px;color:#FFFFFF}
+.news-second-label{font-size:29px;letter-spacing:3px;font-weight:500;color:#B98CFF;margin-bottom:22px}
+.news-second{font-family:"Saira Semi Condensed",sans-serif;font-size:83px;line-height:1.03;font-weight:700}
+.news-detail{font-size:37px;line-height:1.25;margin-top:27px;color:#FFFFFF;max-width:880px}
+.news-source{position:absolute;left:80px;right:80px;top:1260px;height:58px;display:flex;align-items:center;gap:18px;font-size:27px;line-height:1.1;color:#8FA3A3}
+.news-source:before{content:"";width:22px;height:3px;background:#B98CFF;flex:none}
+.news-caption{position:absolute;inset:auto 80px auto 80px;top:1390px;min-height:132px;display:flex;justify-content:flex-start;align-items:center;z-index:40;opacity:0}
+.news-caption-text{font-size:47px;line-height:1.22;font-weight:500;color:#FFFFFF;background:#000000;max-width:920px;padding:4px 0}
+.news-wipe{position:absolute;top:-20%;left:-60%;width:220%;height:140%;background:#9641FA;transform:skewX(20deg);z-index:50}
+.news-intro-title{position:absolute;left:80px;top:490px;font-family:"Saira Semi Condensed",sans-serif;font-size:186px;line-height:.88;font-weight:800;letter-spacing:-4px}
+.news-intro-count{position:absolute;left:80px;top:910px;display:flex;gap:32px;align-items:flex-end}
+.news-intro-count strong{font-family:"Saira Semi Condensed",sans-serif;font-size:230px;line-height:.8;font-weight:800;color:#9641FA}
+.news-intro-count span{font-family:"Saira Semi Condensed",sans-serif;font-size:67px;line-height:1;font-weight:700;padding-bottom:5px}
+.news-intro-deck{position:absolute;left:80px;right:80px;top:1190px;font-size:38px;line-height:1.2;color:#B98CFF}
+.news-equation{font-size:59px;line-height:1.14;font-weight:700;font-family:"Saira Semi Condensed",sans-serif}
+.news-equation b{display:block;color:#B98CFF;font-size:101px;margin-top:20px;line-height:1}
+.news-node{height:112px;display:flex;align-items:center;padding:0 36px;background:#002323;border:3px solid #B98CFF;font-family:"Saira Semi Condensed",sans-serif;font-size:58px;font-weight:700}
+.news-connector{position:relative;height:82px;margin-left:68px}
+.news-connector:before{content:"";position:absolute;left:0;top:0;width:4px;height:82px;background:#B98CFF}
+.news-connector:after{content:"";position:absolute;left:-9px;bottom:0;width:22px;height:22px;border-bottom:4px solid #B98CFF;border-right:4px solid #B98CFF;transform:rotate(45deg)}
+.news-connector span{position:absolute;left:32px;top:19px;font-size:29px;color:#B98CFF}
+.news-outro-title{position:absolute;left:80px;top:460px;font-family:"Saira Semi Condensed",sans-serif;font-size:116px;line-height:1;font-weight:800}
+.news-outro-note{position:absolute;left:80px;right:80px;top:1315px;font-size:31px;letter-spacing:1px;color:#B98CFF}
+</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="55.0" data-width="1080" data-height="1920"><div id="host-news-01" class="clip" data-composition-id="news-01" data-composition-src="compositions/01-intro.html" data-start="0.000" data-duration="4.200" data-track-index="1" data-width="1080" data-height="1920"></div><div id="host-news-02" class="clip" data-composition-id="news-02" data-composition-src="compositions/02-metric.html" data-start="4.200" data-duration="12.400" data-track-index="1" data-width="1080" data-height="1920"></div><div id="host-news-03" class="clip" data-composition-id="news-03" data-composition-src="compositions/03-equation.html" data-start="16.600" data-duration="11.000" data-track-index="1" data-width="1080" data-height="1920"></div><div id="host-news-04" class="clip" data-composition-id="news-04" data-composition-src="compositions/04-diagram.html" data-start="27.600" data-duration="10.300" data-track-index="1" data-width="1080" data-height="1920"></div><div id="host-news-05" class="clip" data-composition-id="news-05" data-composition-src="compositions/05-alert.html" data-start="37.900" data-duration="12.100" data-track-index="1" data-width="1080" data-height="1920"></div><div id="host-news-06" class="clip" data-composition-id="news-06" data-composition-src="compositions/06-outro.html" data-start="50.000" data-duration="5.000" data-track-index="1" data-width="1080" data-height="1920"></div><div id="host-logo" class="clip" data-composition-id="ef-logo-sting" data-composition-src="assets/brand/blocks/logo-sting.html" data-start="50.350" data-duration="4.650" data-track-index="2" data-width="1080" data-height="1920"></div><div class="news-rail"><div class="news-brand">EL FRONTEND</div><div class="news-date">16 NOV 2026</div><div class="news-rule"><div id="news-progress" class="news-progress"></div></div></div><div id="news-wipe" class="news-wipe" data-layout-ignore></div><audio id="vo-master" src="assets/vo/narracion.wav" data-start="0" data-duration="55.0" data-track-index="10" data-volume="1"></audio></div><script>const tl=gsap.timeline({paused:true});gsap.set("#news-wipe",{xPercent:-110});tl.fromTo("#news-progress",{scaleX:0},{scaleX:1,duration:55.0,ease:"none"},0);tl.fromTo("#news-wipe",{xPercent:-110},{xPercent:110,duration:.9,ease:"power4.inOut",immediateRender:false},3.750);tl.fromTo("#news-wipe",{xPercent:-110},{xPercent:110,duration:.9,ease:"power4.inOut",immediateRender:false},16.150);tl.fromTo("#news-wipe",{xPercent:-110},{xPercent:110,duration:.9,ease:"power4.inOut",immediateRender:false},27.150);tl.fromTo("#news-wipe",{xPercent:-110},{xPercent:110,duration:.9,ease:"power4.inOut",immediateRender:false},37.450);tl.fromTo("#news-wipe",{xPercent:-110},{xPercent:110,duration:.9,ease:"power4.inOut",immediateRender:false},49.550);window.__timelines["main"]=tl;</script></body></html>

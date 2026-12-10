@@ -1,0 +1,965 @@
+{
+  "text": "Tu navegador envía un mensaje cada vez que pide una página. Se llama request hache te te pe.\n\nEs una petición al servidor, que contesta con una respuesta.\n\nVamos por partes. El método dice qué quieres hacer: GET para pedir datos, POST para enviarlos, PUT para reemplazarlos y DELETE para borrarlos.\n\nLa u erre ele indica a qué recurso le hablas, por ejemplo, la lista de usuarios.\n\nLos headers llevan información extra, como el formato que aceptas.\n\nY el body contiene los datos que envías, como un formulario. No todas las peticiones lo necesitan.\n\nEl servidor responde con un código: doscientos, todo bien; cuatrocientos cuatro, no encontrado; quinientos, error del servidor.\n\nTambién puede devolver contenido: hache te eme ele, yéison o imágenes.\n\nCon hache te te pe ese, el contenido viaja cifrado entre el cliente y el servidor.\n\nUna página puede necesitar muchos requests para cargar sus recursos.\n\nPetición y respuesta. Eso es hache te te pe.\n\nSígueme para más.\n",
+  "words": [
+    {
+      "text": "Tu",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "navegador",
+      "type": "word",
+      "start": 0.2,
+      "end": 0.72
+    },
+    {
+      "text": "envía",
+      "type": "word",
+      "start": 0.84,
+      "end": 1.12
+    },
+    {
+      "text": "un",
+      "type": "word",
+      "start": 1.16,
+      "end": 1.2
+    },
+    {
+      "text": "mensaje",
+      "type": "word",
+      "start": 1.28,
+      "end": 1.84
+    },
+    {
+      "text": "cada",
+      "type": "word",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "text": "vez",
+      "type": "word",
+      "start": 2.4,
+      "end": 2.56
+    },
+    {
+      "text": "que",
+      "type": "word",
+      "start": 2.64,
+      "end": 2.72
+    },
+    {
+      "text": "pide",
+      "type": "word",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 3.12,
+      "end": 3.2
+    },
+    {
+      "text": "página.",
+      "type": "word",
+      "start": 3.28,
+      "end": 3.84
+    },
+    {
+      "text": "Se",
+      "type": "word",
+      "start": 4.24,
+      "end": 4.32
+    },
+    {
+      "text": "llama",
+      "type": "word",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "text": "request",
+      "type": "word",
+      "start": 5.04,
+      "end": 5.6
+    },
+    {
+      "text": "hache",
+      "type": "word",
+      "start": 5.76,
+      "end": 6.08
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 6.16,
+      "end": 6.32
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "pe.",
+      "type": "word",
+      "start": 6.56,
+      "end": 6.8
+    },
+    {
+      "text": "Es",
+      "type": "word",
+      "start": 7.28,
+      "end": 7.44
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "text": "petición",
+      "type": "word",
+      "start": 7.68,
+      "end": 8.24
+    },
+    {
+      "text": "al",
+      "type": "word",
+      "start": 8.28,
+      "end": 8.32
+    },
+    {
+      "text": "servidor,",
+      "type": "word",
+      "start": 8.4,
+      "end": 9.28
+    },
+    {
+      "text": "que",
+      "type": "word",
+      "start": 9.32,
+      "end": 9.36
+    },
+    {
+      "text": "contesta",
+      "type": "word",
+      "start": 9.44,
+      "end": 10.0
+    },
+    {
+      "text": "con",
+      "type": "word",
+      "start": 10.08,
+      "end": 10.16
+    },
+    {
+      "text": "una",
+      "type": "word",
+      "start": 10.24,
+      "end": 10.4
+    },
+    {
+      "text": "respuesta.",
+      "type": "word",
+      "start": 10.72,
+      "end": 11.32
+    },
+    {
+      "text": "Vamos",
+      "type": "word",
+      "start": 11.6,
+      "end": 11.84
+    },
+    {
+      "text": "por",
+      "type": "word",
+      "start": 11.92,
+      "end": 12.0
+    },
+    {
+      "text": "partes.",
+      "type": "word",
+      "start": 12.08,
+      "end": 12.84
+    },
+    {
+      "text": "El",
+      "type": "word",
+      "start": 13.12,
+      "end": 13.2
+    },
+    {
+      "text": "método",
+      "type": "word",
+      "start": 13.28,
+      "end": 13.68
+    },
+    {
+      "text": "dice",
+      "type": "word",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "text": "qué",
+      "type": "word",
+      "start": 14.24,
+      "end": 14.4
+    },
+    {
+      "text": "quieres",
+      "type": "word",
+      "start": 14.48,
+      "end": 14.8
+    },
+    {
+      "text": "hacer:",
+      "type": "word",
+      "start": 14.88,
+      "end": 15.76
+    },
+    {
+      "text": "GET",
+      "type": "word",
+      "start": 15.92,
+      "end": 16.24
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 16.4,
+      "end": 16.56
+    },
+    {
+      "text": "pedir",
+      "type": "word",
+      "start": 16.64,
+      "end": 16.96
+    },
+    {
+      "text": "datos,",
+      "type": "word",
+      "start": 17.2,
+      "end": 17.84
+    },
+    {
+      "text": "POST",
+      "type": "word",
+      "start": 17.92,
+      "end": 18.32
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 18.48,
+      "end": 18.64
+    },
+    {
+      "text": "enviarlos,",
+      "type": "word",
+      "start": 18.72,
+      "end": 19.68
+    },
+    {
+      "text": "PUT",
+      "type": "word",
+      "start": 19.76,
+      "end": 20.08
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 20.24,
+      "end": 20.4
+    },
+    {
+      "text": "reemplazarlos",
+      "type": "word",
+      "start": 20.48,
+      "end": 21.36
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "text": "DELETE",
+      "type": "word",
+      "start": 21.84,
+      "end": 22.32
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 22.48,
+      "end": 22.64
+    },
+    {
+      "text": "borrarlos.",
+      "type": "word",
+      "start": 22.76,
+      "end": 23.44
+    },
+    {
+      "text": "La",
+      "type": "word",
+      "start": 24.0,
+      "end": 24.08
+    },
+    {
+      "text": "u",
+      "type": "word",
+      "start": 24.24,
+      "end": 24.4
+    },
+    {
+      "text": "erre",
+      "type": "word",
+      "start": 24.56,
+      "end": 24.72
+    },
+    {
+      "text": "ele",
+      "type": "word",
+      "start": 24.8,
+      "end": 25.12
+    },
+    {
+      "text": "indica",
+      "type": "word",
+      "start": 25.28,
+      "end": 25.76
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 25.92,
+      "end": 26.0
+    },
+    {
+      "text": "qué",
+      "type": "word",
+      "start": 26.16,
+      "end": 26.32
+    },
+    {
+      "text": "recurso",
+      "type": "word",
+      "start": 26.44,
+      "end": 26.88
+    },
+    {
+      "text": "le",
+      "type": "word",
+      "start": 26.96,
+      "end": 27.04
+    },
+    {
+      "text": "hablas,",
+      "type": "word",
+      "start": 27.12,
+      "end": 27.76
+    },
+    {
+      "text": "por",
+      "type": "word",
+      "start": 27.84,
+      "end": 27.92
+    },
+    {
+      "text": "ejemplo,",
+      "type": "word",
+      "start": 28.0,
+      "end": 28.56
+    },
+    {
+      "text": "la",
+      "type": "word",
+      "start": 28.64,
+      "end": 28.72
+    },
+    {
+      "text": "lista",
+      "type": "word",
+      "start": 28.8,
+      "end": 29.04
+    },
+    {
+      "text": "de",
+      "type": "word",
+      "start": 29.08,
+      "end": 29.12
+    },
+    {
+      "text": "usuarios.",
+      "type": "word",
+      "start": 29.44,
+      "end": 29.84
+    },
+    {
+      "text": "Los",
+      "type": "word",
+      "start": 30.32,
+      "end": 30.4
+    },
+    {
+      "text": "headers",
+      "type": "word",
+      "start": 30.56,
+      "end": 31.04
+    },
+    {
+      "text": "llevan",
+      "type": "word",
+      "start": 31.12,
+      "end": 31.36
+    },
+    {
+      "text": "información",
+      "type": "word",
+      "start": 31.44,
+      "end": 32.08
+    },
+    {
+      "text": "extra,",
+      "type": "word",
+      "start": 32.16,
+      "end": 32.8
+    },
+    {
+      "text": "como",
+      "type": "word",
+      "start": 32.88,
+      "end": 33.04
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 33.08,
+      "end": 33.12
+    },
+    {
+      "text": "formato",
+      "type": "word",
+      "start": 33.2,
+      "end": 33.6
+    },
+    {
+      "text": "que",
+      "type": "word",
+      "start": 33.64,
+      "end": 33.68
+    },
+    {
+      "text": "aceptas.",
+      "type": "word",
+      "start": 33.8,
+      "end": 34.4
+    },
+    {
+      "text": "Y",
+      "type": "word",
+      "start": 34.8,
+      "end": 34.88
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 34.96,
+      "end": 35.04
+    },
+    {
+      "text": "body",
+      "type": "word",
+      "start": 35.12,
+      "end": 35.52
+    },
+    {
+      "text": "contiene",
+      "type": "word",
+      "start": 35.6,
+      "end": 36.0
+    },
+    {
+      "text": "los",
+      "type": "word",
+      "start": 36.08,
+      "end": 36.16
+    },
+    {
+      "text": "datos",
+      "type": "word",
+      "start": 36.24,
+      "end": 36.56
+    },
+    {
+      "text": "que",
+      "type": "word",
+      "start": 36.64,
+      "end": 36.72
+    },
+    {
+      "text": "envías,",
+      "type": "word",
+      "start": 36.84,
+      "end": 37.44
+    },
+    {
+      "text": "como",
+      "type": "word",
+      "start": 37.56,
+      "end": 37.68
+    },
+    {
+      "text": "un",
+      "type": "word",
+      "start": 37.72,
+      "end": 37.76
+    },
+    {
+      "text": "formulario.",
+      "type": "word",
+      "start": 37.84,
+      "end": 38.56
+    },
+    {
+      "text": "No",
+      "type": "word",
+      "start": 38.96,
+      "end": 39.04
+    },
+    {
+      "text": "todas",
+      "type": "word",
+      "start": 39.2,
+      "end": 39.44
+    },
+    {
+      "text": "las",
+      "type": "word",
+      "start": 39.52,
+      "end": 39.6
+    },
+    {
+      "text": "peticiones",
+      "type": "word",
+      "start": 39.68,
+      "end": 40.24
+    },
+    {
+      "text": "lo",
+      "type": "word",
+      "start": 40.28,
+      "end": 40.32
+    },
+    {
+      "text": "necesitan.",
+      "type": "word",
+      "start": 40.4,
+      "end": 41.12
+    },
+    {
+      "text": "El",
+      "type": "word",
+      "start": 41.6,
+      "end": 41.76
+    },
+    {
+      "text": "servidor",
+      "type": "word",
+      "start": 41.88,
+      "end": 42.24
+    },
+    {
+      "text": "responde",
+      "type": "word",
+      "start": 42.36,
+      "end": 42.72
+    },
+    {
+      "text": "con",
+      "type": "word",
+      "start": 42.8,
+      "end": 42.96
+    },
+    {
+      "text": "un",
+      "type": "word",
+      "start": 43.0,
+      "end": 43.04
+    },
+    {
+      "text": "código:",
+      "type": "word",
+      "start": 43.2,
+      "end": 44.08
+    },
+    {
+      "text": "doscientos,",
+      "type": "word",
+      "start": 44.16,
+      "end": 45.04
+    },
+    {
+      "text": "todo",
+      "type": "word",
+      "start": 45.16,
+      "end": 45.28
+    },
+    {
+      "text": "bien;",
+      "type": "word",
+      "start": 45.36,
+      "end": 46.08
+    },
+    {
+      "text": "cuatrocientos",
+      "type": "word",
+      "start": 46.12,
+      "end": 46.72
+    },
+    {
+      "text": "cuatro,",
+      "type": "word",
+      "start": 46.76,
+      "end": 47.44
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 47.52,
+      "end": 47.6
+    },
+    {
+      "text": "encontrado;",
+      "type": "word",
+      "start": 47.68,
+      "end": 48.72
+    },
+    {
+      "text": "quinientos,",
+      "type": "word",
+      "start": 48.8,
+      "end": 49.68
+    },
+    {
+      "text": "error",
+      "type": "word",
+      "start": 49.88,
+      "end": 50.08
+    },
+    {
+      "text": "del",
+      "type": "word",
+      "start": 50.16,
+      "end": 50.24
+    },
+    {
+      "text": "servidor.",
+      "type": "word",
+      "start": 50.32,
+      "end": 50.88
+    },
+    {
+      "text": "También",
+      "type": "word",
+      "start": 51.36,
+      "end": 51.76
+    },
+    {
+      "text": "puede",
+      "type": "word",
+      "start": 51.8,
+      "end": 52.0
+    },
+    {
+      "text": "devolver",
+      "type": "word",
+      "start": 52.08,
+      "end": 52.48
+    },
+    {
+      "text": "contenido:",
+      "type": "word",
+      "start": 52.56,
+      "end": 53.52
+    },
+    {
+      "text": "hache",
+      "type": "word",
+      "start": 53.56,
+      "end": 53.84
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 53.92,
+      "end": 54.08
+    },
+    {
+      "text": "eme",
+      "type": "word",
+      "start": 54.16,
+      "end": 54.24
+    },
+    {
+      "text": "ele,",
+      "type": "word",
+      "start": 54.32,
+      "end": 54.84
+    },
+    {
+      "text": "yéison",
+      "type": "word",
+      "start": 55.04,
+      "end": 55.6
+    },
+    {
+      "text": "o",
+      "type": "word",
+      "start": 55.76,
+      "end": 55.84
+    },
+    {
+      "text": "imágenes.",
+      "type": "word",
+      "start": 55.92,
+      "end": 56.64
+    },
+    {
+      "text": "Con",
+      "type": "word",
+      "start": 57.04,
+      "end": 57.2
+    },
+    {
+      "text": "hache",
+      "type": "word",
+      "start": 57.36,
+      "end": 57.6
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 57.68,
+      "end": 57.84
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 57.92,
+      "end": 58.0
+    },
+    {
+      "text": "pe",
+      "type": "word",
+      "start": 58.08,
+      "end": 58.16
+    },
+    {
+      "text": "ese,",
+      "type": "word",
+      "start": 58.24,
+      "end": 58.64
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 58.88,
+      "end": 59.04
+    },
+    {
+      "text": "contenido",
+      "type": "word",
+      "start": 59.28,
+      "end": 59.52
+    },
+    {
+      "text": "viaja",
+      "type": "word",
+      "start": 59.6,
+      "end": 59.92
+    },
+    {
+      "text": "cifrado",
+      "type": "word",
+      "start": 60.0,
+      "end": 60.64
+    },
+    {
+      "text": "entre",
+      "type": "word",
+      "start": 60.72,
+      "end": 60.96
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 61.0,
+      "end": 61.04
+    },
+    {
+      "text": "cliente",
+      "type": "word",
+      "start": 61.12,
+      "end": 61.68
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 61.76,
+      "end": 61.8
+    },
+    {
+      "text": "el",
+      "type": "word",
+      "start": 61.84,
+      "end": 61.92
+    },
+    {
+      "text": "servidor.",
+      "type": "word",
+      "start": 62.0,
+      "end": 62.8
+    },
+    {
+      "text": "Una",
+      "type": "word",
+      "start": 63.04,
+      "end": 63.2
+    },
+    {
+      "text": "página",
+      "type": "word",
+      "start": 63.28,
+      "end": 63.68
+    },
+    {
+      "text": "puede",
+      "type": "word",
+      "start": 63.76,
+      "end": 64.0
+    },
+    {
+      "text": "necesitar",
+      "type": "word",
+      "start": 64.04,
+      "end": 64.64
+    },
+    {
+      "text": "muchos",
+      "type": "word",
+      "start": 64.8,
+      "end": 65.12
+    },
+    {
+      "text": "requests",
+      "type": "word",
+      "start": 65.2,
+      "end": 65.76
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 65.84,
+      "end": 66.0
+    },
+    {
+      "text": "cargar",
+      "type": "word",
+      "start": 66.08,
+      "end": 66.4
+    },
+    {
+      "text": "sus",
+      "type": "word",
+      "start": 66.48,
+      "end": 66.56
+    },
+    {
+      "text": "recursos.",
+      "type": "word",
+      "start": 66.64,
+      "end": 67.36
+    },
+    {
+      "text": "Petición",
+      "type": "word",
+      "start": 67.84,
+      "end": 68.48
+    },
+    {
+      "text": "y",
+      "type": "word",
+      "start": 68.64,
+      "end": 68.68
+    },
+    {
+      "text": "respuesta.",
+      "type": "word",
+      "start": 68.72,
+      "end": 69.44
+    },
+    {
+      "text": "Eso",
+      "type": "word",
+      "start": 69.84,
+      "end": 70.16
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 70.24,
+      "end": 70.4
+    },
+    {
+      "text": "hache",
+      "type": "word",
+      "start": 70.56,
+      "end": 70.88
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 70.96,
+      "end": 71.04
+    },
+    {
+      "text": "te",
+      "type": "word",
+      "start": 71.12,
+      "end": 71.2
+    },
+    {
+      "text": "pe.",
+      "type": "word",
+      "start": 71.28,
+      "end": 71.52
+    },
+    {
+      "text": "Sígueme",
+      "type": "word",
+      "start": 72.0,
+      "end": 72.32
+    },
+    {
+      "text": "para",
+      "type": "word",
+      "start": 72.4,
+      "end": 72.56
+    },
+    {
+      "text": "más.",
+      "type": "word",
+      "start": 72.6,
+      "end": 73.2
+    }
+  ]
+}

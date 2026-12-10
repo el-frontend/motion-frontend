@@ -1,0 +1,39 @@
+<template>
+  <div id="gancho" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <section class="launch opening">
+      <div class="art" aria-hidden="true"><div class="lower"></div><div class="angle"></div><div class="dot-grid"></div></div>
+      <div class="content">
+        <header class="intro-head">
+          <h1 class="launch-title intro-setup">Abres un PR.</h1>
+          <div class="intro-title">
+            <h1 class="launch-title">Claude Ship</h1>
+            <p class="label">Revisa · Corrige · Aplica tu política</p>
+          </div>
+        </header>
+        <section class="panel" aria-label="Pull request de ejemplo">
+          <header class="pr-meta">
+            <span class="branch-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div><h2 class="panel-title">Pull request</h2><p class="mono">main</p></div>
+          </header>
+          <div class="panel-rule" aria-hidden="true"></div>
+          <div class="pr-alerts">
+            <p class="label pr-alert test"><i aria-hidden="true"></i>Prueba fallida</p>
+            <p class="label pr-alert merge"><i aria-hidden="true"></i>Conflicto con main</p>
+            <p class="label pr-alert pending"><i aria-hidden="true"></i>Falta aprobación</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("gancho", ({ beat, timeline, find, reveal, draw }) => {
+      draw(".panel-rule", 0.07);
+      reveal(".pr-alert.test", beat.test, { x: -22, y: 0, duration: 0.23 });
+      reveal(".pr-alert.merge", beat.merge, { x: -22, y: 0, duration: 0.23 });
+      reveal(".pr-alert.pending", beat.pending, { x: -22, y: 0, duration: 0.23 });
+      timeline.to(find(".intro-setup"), { opacity: 0, y: -23, duration: 0.19, ease: "power2.in" }, beat.title);
+      reveal(".intro-title", beat.title + 0.19, { duration: 0.37 });
+      timeline.to(find(".angle"), { height: 608, duration: 0.37, ease: "power3.out" }, beat.title + 0.12);
+    });
+  </script>
+</template>

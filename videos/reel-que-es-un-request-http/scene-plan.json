@@ -1,0 +1,127 @@
+{
+  "total": 75.4,
+  "outro": 71.4,
+  "scenes": [
+    {
+      "id": "h01",
+      "file": "01-h01.html",
+      "start": 0,
+      "end": 7.18,
+      "label": "¿QUÉ ES HTTP?",
+      "title": "Tu navegador envía un mensaje."
+    },
+    {
+      "id": "h02",
+      "file": "02-h02.html",
+      "start": 7.18,
+      "end": 11.5,
+      "label": "PETICIÓN Y RESPUESTA",
+      "title": "Tú pides. El servidor responde."
+    },
+    {
+      "id": "h03",
+      "file": "03-h03.html",
+      "start": 11.5,
+      "end": 15.82,
+      "label": "1 · MÉTODO",
+      "title": "¿Qué quieres hacer?"
+    },
+    {
+      "id": "h04",
+      "file": "04-h04.html",
+      "start": 15.82,
+      "end": 19.66,
+      "label": "1 · MÉTODO",
+      "title": "Pedir. Enviar."
+    },
+    {
+      "id": "h05",
+      "file": "05-h05.html",
+      "start": 19.66,
+      "end": 23.9,
+      "label": "1 · MÉTODO",
+      "title": "Reemplazar. Borrar."
+    },
+    {
+      "id": "h06",
+      "file": "06-h06.html",
+      "start": 23.9,
+      "end": 30.22,
+      "label": "2 · URL",
+      "title": "¿A qué recurso le hablas?"
+    },
+    {
+      "id": "h07",
+      "file": "07-h07.html",
+      "start": 30.22,
+      "end": 34.7,
+      "label": "3 · HEADERS",
+      "title": "Información extra."
+    },
+    {
+      "id": "h08",
+      "file": "08-h08.html",
+      "start": 34.7,
+      "end": 38.86,
+      "label": "4 · BODY",
+      "title": "Los datos que envías."
+    },
+    {
+      "id": "h09",
+      "file": "09-h09.html",
+      "start": 38.86,
+      "end": 41.5,
+      "label": "LA PETICIÓN COMPLETA",
+      "title": "Un mensaje, varias partes."
+    },
+    {
+      "id": "h10",
+      "file": "10-h10.html",
+      "start": 41.5,
+      "end": 46.02,
+      "label": "LA RESPUESTA",
+      "title": "El servidor contesta."
+    },
+    {
+      "id": "h11",
+      "file": "11-h11.html",
+      "start": 46.02,
+      "end": 51.26,
+      "label": "CÓDIGOS DE ESTADO",
+      "title": "No siempre sale bien."
+    },
+    {
+      "id": "h12",
+      "file": "12-h12.html",
+      "start": 51.26,
+      "end": 56.94,
+      "label": "EL CONTENIDO",
+      "title": "Y también, los datos."
+    },
+    {
+      "id": "h13",
+      "file": "13-h13.html",
+      "start": 56.94,
+      "end": 62.94,
+      "label": "HTTPS",
+      "title": "Contenido cifrado en tránsito."
+    },
+    {
+      "id": "h14",
+      "file": "14-h14.html",
+      "start": 62.94,
+      "end": 67.74,
+      "label": "UNA PÁGINA · MUCHOS RECURSOS",
+      "title": "Una web. Muchos requests."
+    },
+    {
+      "id": "h15",
+      "file": "15-h15.html",
+      "start": 67.74,
+      "end": 71.4,
+      "label": "ASÍ FUNCIONA HTTP",
+      "title": "Petición. Respuesta."
+    }
+  ],
+  "audio": "assets/vo/narracion.mp3"
+}

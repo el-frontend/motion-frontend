@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Chango"; font-weight: 400; src: url("assets/brand/fonts/Chango-400.woff2") format("woff2"); }
+@font-face { font-family: "Righteous"; font-weight: 400; src: url("assets/brand/fonts/Righteous-400.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 500; src: url("assets/brand/fonts/Poppins-500.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 700; src: url("assets/brand/fonts/Poppins-700.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+.sc { position: absolute; inset: 0; background: #0B0F3A; overflow: hidden; }
+.shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.stk { position: absolute; left: 7cqw; right: 7cqw; top: 63cqh; }
+.stk .card { background: #FFFFFF; border: 0.5cqw solid #101452; border-radius: 3cqw; padding: 5.2cqw 5cqw 4cqw; }
+.stk .ttl { font-family: "Righteous"; font-size: 6.4cqw; line-height: 1.05; color: #101452; }
+.stk .ttl.sm { font-size: 5cqw; line-height: 1.15; }
+.stk .spk { font-family: "Poppins"; font-weight: 700; font-size: 3.6cqw; line-height: 1.25; color: #AC1C1C; margin-top: 1.6cqw; }
+.stk .chip { position: absolute; left: 5cqw; top: -4.4cqw; font-family: "Poppins"; font-weight: 700; font-size: 3.6cqw;
+  letter-spacing: 0.1em; padding: 1.2cqw 3.6cqw; border: 0.4cqw solid #101452; border-radius: 999px; white-space: nowrap; }
+.big { position: absolute; left: 6cqw; right: 6cqw; top: 58cqh; background: #F22727; border-radius: 4cqw; padding: 5cqw 4cqw;
+  text-align: center; font-family: "Chango"; font-size: 10.5cqw; line-height: 1.05; color: #FFFFFF; }
+.bands { position: absolute; left: -60cqw; top: -10cqh; width: 220cqw; transform: rotate(-8deg); }
+.band { font-family: "Chango"; font-size: 7cqw; letter-spacing: 0.18em; color: #F3BA20; opacity: 0.22; white-space: nowrap; line-height: 1; margin-bottom: 10cqh; }
+.conf { position: absolute; width: 2.6cqw; height: 2.6cqw; border-radius: 0.4cqw; }
+
+      </style>
+      <div id="root" data-composition-id="c08-tarde" data-duration="11.76">
+        <div id="c08-tarde" class="sc">
+          <video id="c08-tarde-m0" class="clip shot" src="assets/clips/c3597.mp4" data-start="0.00" data-duration="2.19" data-media-start="3.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <img id="c08-tarde-m1" class="clip shot" src="assets/fotos/f3598.jpg" data-start="2.19" data-duration="1.85" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="c08-tarde-m2" class="clip shot" src="assets/fotos/f3601.jpg" data-start="4.04" data-duration="1.85" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="c08-tarde-m3" class="clip shot" src="assets/fotos/f3602.jpg" data-start="5.89" data-duration="1.84" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="c08-tarde-m4" class="clip shot" src="assets/fotos/f3606.jpg" data-start="7.73" data-duration="1.83" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="c08-tarde-m5" class="clip shot" src="assets/fotos/f3608.jpg" data-start="9.56" data-duration="2.20" data-track-index="0" alt="" data-layout-allow-overflow />
+          <div id="c08-tarde-st0" class="stk" data-layout-allow-occlusion data-layout-allow-overflow><div class="card"><div class="ttl sm">Fun with Flags: el arte de enojar países con i18n</div><div class="spk">Eva Ferreira · Mabl</div></div><div class="chip" style="background:#FFFFFF; color:#101452">CHARLA</div></div>
+          <div id="c08-tarde-st1" class="stk" data-layout-allow-occlusion data-layout-allow-overflow><div class="card"><div class="ttl">Streaming Micro-Frontends con React 19</div><div class="spk">Devlin Duldulao · SoftwareOne</div></div><div class="chip" style="background:#FFFFFF; color:#101452">CHARLA</div></div>
+          <div id="c08-tarde-st2" class="stk" data-layout-allow-occlusion data-layout-allow-overflow><div class="card"><div class="ttl">Tu Organigrama es tu Arquitectura</div><div class="spk">Alfredo Perez · Aiwyn</div></div><div class="chip" style="background:#FFFFFF; color:#101452">STAGE B</div></div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#c08-tarde-m0", { scale: 1.0 }, { scale: 1.06, duration: 2.19, ease: "none" }, 0.00);
+  tl.fromTo("#c08-tarde-m1", { scale: 1.03 }, { scale: 1.1, duration: 1.85, ease: "none" }, 2.19);
+  tl.fromTo("#c08-tarde-m2", { objectPosition: "25% 50%", scale: 1.03 }, { objectPosition: "75% 50%", scale: 1.06, duration: 1.85, ease: "none" }, 4.04);
+  tl.fromTo("#c08-tarde-m3", { objectPosition: "75% 50%", scale: 1.03 }, { objectPosition: "25% 50%", scale: 1.06, duration: 1.84, ease: "none" }, 5.89);
+  tl.fromTo("#c08-tarde-m4", { objectPosition: "25% 50%", scale: 1.03 }, { objectPosition: "75% 50%", scale: 1.06, duration: 1.83, ease: "none" }, 7.73);
+  tl.fromTo("#c08-tarde-m5", { objectPosition: "75% 50%", scale: 1.03 }, { objectPosition: "25% 50%", scale: 1.06, duration: 2.20, ease: "none" }, 9.56);
+  tl.fromTo("#c08-tarde-st0", { scale: 1.35, rotation: -10.0, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.9, ease: "elastic.out(1, 0.55)" }, 0.65);
+  tl.fromTo("#c08-tarde-st0 .card", { boxShadow: "0px 0px 0px #AC1C1C" }, { boxShadow: "11px 11px 0px #AC1C1C", duration: 0.25, ease: "power2.out" }, 0.75);
+  tl.fromTo("#c08-tarde-st0 .chip", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, 0.80);
+  tl.to("#c08-tarde-st0", { scale: 0.85, rotation: 2, opacity: 0, duration: 0.3, ease: "power2.in" }, 3.84);
+  tl.fromTo("#c08-tarde-st1", { scale: 1.35, rotation: 7.5, opacity: 0 }, { scale: 1, rotation: 3, opacity: 1, duration: 0.9, ease: "elastic.out(1, 0.55)" }, 4.14);
+  tl.fromTo("#c08-tarde-st1 .card", { boxShadow: "0px 0px 0px #AC1C1C" }, { boxShadow: "11px 11px 0px #AC1C1C", duration: 0.25, ease: "power2.out" }, 4.24);
+  tl.fromTo("#c08-tarde-st1 .chip", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, 4.29);
+  tl.to("#c08-tarde-st1", { scale: 0.85, rotation: 9, opacity: 0, duration: 0.3, ease: "power2.in" }, 7.53);
+  tl.fromTo("#c08-tarde-st2", { scale: 1.35, rotation: -10.0, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.9, ease: "elastic.out(1, 0.55)" }, 7.83);
+  tl.fromTo("#c08-tarde-st2 .card", { boxShadow: "0px 0px 0px #AC1C1C" }, { boxShadow: "11px 11px 0px #AC1C1C", duration: 0.25, ease: "power2.out" }, 7.93);
+  tl.fromTo("#c08-tarde-st2 .chip", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, 7.98);
+  tl.to("#c08-tarde-st2", { scale: 0.85, rotation: 2, opacity: 0, duration: 0.3, ease: "power2.in" }, 11.06);
+  window.__timelines["c08-tarde"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

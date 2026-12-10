@@ -1,0 +1,548 @@
+[
+  {
+    "text": "Así",
+    "start": 0.03,
+    "end": 0.25,
+    "id": "w0"
+  },
+  {
+    "text": "se",
+    "start": 0.25,
+    "end": 0.42,
+    "id": "w1"
+  },
+  {
+    "text": "vivió",
+    "start": 0.42,
+    "end": 0.83,
+    "id": "w2"
+  },
+  {
+    "text": "el",
+    "start": 0.83,
+    "end": 0.99,
+    "id": "w3"
+  },
+  {
+    "text": "día",
+    "start": 0.99,
+    "end": 1.25,
+    "id": "w4"
+  },
+  {
+    "text": "uno",
+    "start": 1.25,
+    "end": 1.5,
+    "id": "w5"
+  },
+  {
+    "text": "de",
+    "start": 1.5,
+    "end": 1.67,
+    "id": "w6"
+  },
+  {
+    "text": "James",
+    "start": 1.67,
+    "end": 2.09,
+    "id": "w7"
+  },
+  {
+    "text": "Cove,",
+    "start": 2.09,
+    "end": 2.64,
+    "id": "w8"
+  },
+  {
+    "text": "México.",
+    "start": 2.64,
+    "end": 3.68,
+    "id": "w9"
+  },
+  {
+    "text": "Nueve",
+    "start": 3.71,
+    "end": 4.06,
+    "id": "w10"
+  },
+  {
+    "text": "de",
+    "start": 4.06,
+    "end": 4.22,
+    "id": "w11"
+  },
+  {
+    "text": "la",
+    "start": 4.22,
+    "end": 4.38,
+    "id": "w12"
+  },
+  {
+    "text": "mañana,",
+    "start": 4.38,
+    "end": 4.93,
+    "id": "w13"
+  },
+  {
+    "text": "fila",
+    "start": 5.07,
+    "end": 5.31,
+    "id": "w14"
+  },
+  {
+    "text": "en",
+    "start": 5.31,
+    "end": 5.47,
+    "id": "w15"
+  },
+  {
+    "text": "la",
+    "start": 5.47,
+    "end": 5.63,
+    "id": "w16"
+  },
+  {
+    "text": "calle",
+    "start": 5.63,
+    "end": 6.08,
+    "id": "w17"
+  },
+  {
+    "text": "y",
+    "start": 6.08,
+    "end": 6.17,
+    "id": "w18"
+  },
+  {
+    "text": "gafete",
+    "start": 6.17,
+    "end": 6.69,
+    "id": "w19"
+  },
+  {
+    "text": "en",
+    "start": 6.69,
+    "end": 6.78,
+    "id": "w20"
+  },
+  {
+    "text": "mano.",
+    "start": 6.78,
+    "end": 7.52,
+    "id": "w21"
+  },
+  {
+    "text": "Papel",
+    "start": 7.55,
+    "end": 7.9,
+    "id": "w22"
+  },
+  {
+    "text": "picado,",
+    "start": 7.9,
+    "end": 8.5,
+    "id": "w23"
+  },
+  {
+    "text": "los",
+    "start": 8.5,
+    "end": 8.74,
+    "id": "w24"
+  },
+  {
+    "text": "stands",
+    "start": 8.74,
+    "end": 9.2,
+    "id": "w25"
+  },
+  {
+    "text": "y",
+    "start": 9.2,
+    "end": 9.27,
+    "id": "w26"
+  },
+  {
+    "text": "la",
+    "start": 9.27,
+    "end": 9.38,
+    "id": "w27"
+  },
+  {
+    "text": "carpeta",
+    "start": 9.46,
+    "end": 9.95,
+    "id": "w28"
+  },
+  {
+    "text": "esperando.",
+    "start": 9.95,
+    "end": 10.67,
+    "id": "w29"
+  },
+  {
+    "text": "A",
+    "start": 10.95,
+    "end": 10.99,
+    "id": "w30"
+  },
+  {
+    "text": "las",
+    "start": 10.99,
+    "end": 11.17,
+    "id": "w31"
+  },
+  {
+    "text": "10,",
+    "start": 11.21,
+    "end": 11.76,
+    "id": "w32"
+  },
+  {
+    "text": "la",
+    "start": 11.76,
+    "end": 11.89,
+    "id": "w33"
+  },
+  {
+    "text": "carpeta",
+    "start": 11.89,
+    "end": 12.39,
+    "id": "w34"
+  },
+  {
+    "text": "se",
+    "start": 12.39,
+    "end": 12.53,
+    "id": "w35"
+  },
+  {
+    "text": "llena",
+    "start": 12.53,
+    "end": 12.88,
+    "id": "w36"
+  },
+  {
+    "text": "y",
+    "start": 12.88,
+    "end": 12.95,
+    "id": "w37"
+  },
+  {
+    "text": "arranca",
+    "start": 12.95,
+    "end": 13.43,
+    "id": "w38"
+  },
+  {
+    "text": "la",
+    "start": 13.51,
+    "end": 13.58,
+    "id": "w39"
+  },
+  {
+    "text": "conferencia.",
+    "start": 13.58,
+    "end": 14.64,
+    "id": "w40"
+  },
+  {
+    "text": "Charla,",
+    "start": 14.67,
+    "end": 15.2,
+    "id": "w41"
+  },
+  {
+    "text": "trascharla,",
+    "start": 15.2,
+    "end": 16.04,
+    "id": "w42"
+  },
+  {
+    "text": "todo",
+    "start": 16.04,
+    "end": 16.32,
+    "id": "w43"
+  },
+  {
+    "text": "sobre",
+    "start": 16.32,
+    "end": 16.68,
+    "id": "w44"
+  },
+  {
+    "text": "JavaScript.",
+    "start": 16.68,
+    "end": 17.66,
+    "id": "w45"
+  },
+  {
+    "text": "Al",
+    "start": 17.71,
+    "end": 17.82,
+    "id": "w46"
+  },
+  {
+    "text": "medio",
+    "start": 17.82,
+    "end": 18.19,
+    "id": "w47"
+  },
+  {
+    "text": "día,",
+    "start": 18.19,
+    "end": 18.55,
+    "id": "w48"
+  },
+  {
+    "text": "workshops,",
+    "start": 18.55,
+    "end": 19.35,
+    "id": "w49"
+  },
+  {
+    "text": "laptop",
+    "start": 19.35,
+    "end": 19.79,
+    "id": "w50"
+  },
+  {
+    "text": "abierta",
+    "start": 19.79,
+    "end": 20.36,
+    "id": "w51"
+  },
+  {
+    "text": "y",
+    "start": 20.36,
+    "end": 20.43,
+    "id": "w52"
+  },
+  {
+    "text": "a",
+    "start": 20.51,
+    "end": 20.54,
+    "id": "w53"
+  },
+  {
+    "text": "programar.",
+    "start": 20.54,
+    "end": 21.64,
+    "id": "w54"
+  },
+  {
+    "text": "Café,",
+    "start": 21.67,
+    "end": 22.21,
+    "id": "w55"
+  },
+  {
+    "text": "stands",
+    "start": 22.21,
+    "end": 22.8,
+    "id": "w56"
+  },
+  {
+    "text": "de",
+    "start": 22.8,
+    "end": 22.89,
+    "id": "w57"
+  },
+  {
+    "text": "AWS,",
+    "start": 23.03,
+    "end": 23.45,
+    "id": "w58"
+  },
+  {
+    "text": "Google",
+    "start": 23.47,
+    "end": 24.06,
+    "id": "w59"
+  },
+  {
+    "text": "Cloud",
+    "start": 24.06,
+    "end": 24.6,
+    "id": "w60"
+  },
+  {
+    "text": "y",
+    "start": 24.6,
+    "end": 24.69,
+    "id": "w61"
+  },
+  {
+    "text": "Capro",
+    "start": 24.69,
+    "end": 25.35,
+    "id": "w62"
+  },
+  {
+    "text": "One.",
+    "start": 25.36,
+    "end": 25.76,
+    "id": "w63"
+  },
+  {
+    "text": "Yfotos",
+    "start": 25.79,
+    "end": 26.36,
+    "id": "w64"
+  },
+  {
+    "text": "con",
+    "start": 26.36,
+    "end": 26.66,
+    "id": "w65"
+  },
+  {
+    "text": "todo",
+    "start": 26.66,
+    "end": 27.01,
+    "id": "w66"
+  },
+  {
+    "text": "el",
+    "start": 27.15,
+    "end": 27.26,
+    "id": "w67"
+  },
+  {
+    "text": "mundo.",
+    "start": 27.26,
+    "end": 28.01,
+    "id": "w68"
+  },
+  {
+    "text": "En",
+    "start": 28.11,
+    "end": 28.26,
+    "id": "w69"
+  },
+  {
+    "text": "la",
+    "start": 28.31,
+    "end": 28.48,
+    "id": "w70"
+  },
+  {
+    "text": "tarde",
+    "start": 28.48,
+    "end": 29,
+    "id": "w71"
+  },
+  {
+    "text": "ya",
+    "start": 29,
+    "end": 29.2,
+    "id": "w72"
+  },
+  {
+    "text": "no",
+    "start": 29.2,
+    "end": 29.33,
+    "id": "w73"
+  },
+  {
+    "text": "cabía",
+    "start": 29.47,
+    "end": 29.89,
+    "id": "w74"
+  },
+  {
+    "text": "nadie",
+    "start": 29.91,
+    "end": 30.43,
+    "id": "w75"
+  },
+  {
+    "text": "y",
+    "start": 30.43,
+    "end": 30.53,
+    "id": "w76"
+  },
+  {
+    "text": "así",
+    "start": 30.53,
+    "end": 30.83,
+    "id": "w77"
+  },
+  {
+    "text": "se",
+    "start": 30.91,
+    "end": 31.04,
+    "id": "w78"
+  },
+  {
+    "text": "roe",
+    "start": 31.04,
+    "end": 31.34,
+    "id": "w79"
+  },
+  {
+    "text": "el",
+    "start": 31.34,
+    "end": 31.78,
+    "id": "w80"
+  },
+  {
+    "text": "día",
+    "start": 31.78,
+    "end": 31.85,
+    "id": "w81"
+  },
+  {
+    "text": "uno.",
+    "start": 31.85,
+    "end": 32.55,
+    "id": "w82"
+  },
+  {
+    "text": "Mañana",
+    "start": 32.59,
+    "end": 33.03,
+    "id": "w83"
+  },
+  {
+    "text": "más,",
+    "start": 33.05,
+    "end": 33.46,
+    "id": "w84"
+  },
+  {
+    "text": "sígueme",
+    "start": 33.46,
+    "end": 34.02,
+    "id": "w85"
+  },
+  {
+    "text": "para",
+    "start": 34.02,
+    "end": 34.35,
+    "id": "w86"
+  },
+  {
+    "text": "ver",
+    "start": 34.35,
+    "end": 34.6,
+    "id": "w87"
+  },
+  {
+    "text": "el",
+    "start": 34.6,
+    "end": 34.76,
+    "id": "w88"
+  },
+  {
+    "text": "día",
+    "start": 34.76,
+    "end": 35.01,
+    "id": "w89"
+  },
+  {
+    "text": "dos.",
+    "start": 35.01,
+    "end": 35.56,
+    "id": "w90"
+  }
+]

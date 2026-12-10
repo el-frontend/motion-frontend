@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s4 { position: absolute; inset: 0; background: #002323; }
+#s4 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #000000; transform: skewX(20deg); }
+#s4 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 15cqh; }
+#s4 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s4 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 13cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s4 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.4cqw; line-height: 1.2; color: #ffffff; margin-top: 2.4cqw; }
+#s4 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s4 .ln > span { display: block; }
+#s4 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s4 .chip { position: relative; padding: 1.4cqw 3.2cqw; font-family: "JetBrains Mono"; font-size: 5.4cqw; color: #ffffff; white-space: nowrap; }
+#s4 .chip .cbg { position: absolute; inset: 0; background: #000000; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s4 .chip .ctx { position: relative; display: block; }
+#s4 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 2.8cqw; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa3a3; }
+
+#s4-map { position: absolute; left: 6cqw; right: 6cqw; top: 45cqh; height: 31cqh; border: 0.3cqw solid rgba(185,140,255,0.35);
+  background-image: linear-gradient(rgba(143,163,163,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(143,163,163,0.12) 1px, transparent 1px);
+  background-size: 8cqw 8cqw; }
+#s4 .dot { position: absolute; width: 0; height: 0; }
+#s4 .dot i { position: absolute; left: -1.6cqw; top: -1.6cqw; width: 3.2cqw; height: 3.2cqw; border-radius: 50%; background: #ffffff; }
+#s4 .dot span { position: absolute; left: 2.6cqw; top: -2.6cqw; font-family: "JetBrains Mono"; font-size: 4.4cqw; color: #ffffff; white-space: nowrap; }
+#s4 .dec { position: absolute; width: 1.6cqw; height: 1.6cqw; margin: -0.8cqw; border-radius: 50%; background: #8fa3a3; opacity: 0.5; }
+#s4 .halo { position: absolute; border: 0.5cqw solid #9641fa; border-radius: 2cqw; transform: skewX(20deg); }
+#s4-h1 { left: 18cqw; top: 61.5cqh; width: 36cqw; height: 11.5cqh; }
+#s4-h2 { left: 55cqw; top: 49.5cqh; width: 38cqw; height: 10cqh; }
+#s4-note { position: absolute; left: 6cqw; right: 6cqw; top: 78cqh; text-align: center; }
+
+      </style>
+      <div id="root" data-composition-id="s4" data-duration="5.95">
+        <div id="s4">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="hd"><div class="lbl">Paso 2 · 5</div><h1 class="ttl"><span class="ln"><span>Embeddings</span></span></h1><p class="sub"><span class="ln"><span>Un punto en un mapa</span></span><span class="ln"><span>de significados</span></span></p></div>
+<div id="s4-map"></div>
+<i class="dec" style="left:14cqw; top:52cqh"></i><i class="dec" style="left:30cqw; top:58cqh"></i><i class="dec" style="left:66cqw; top:72cqh"></i><i class="dec" style="left:86cqw; top:71cqh"></i><i class="dec" style="left:40cqw; top:62cqh"></i><i class="dec" style="left:58cqw; top:66cqh"></i><i class="dec" style="left:88cqw; top:49cqh"></i>
+<div id="s4-h1" class="halo"></div><div id="s4-h2" class="halo"></div>
+<div class="dot" id="s4-d0" style="left:16cqw; top:70cqh"><i></i><span>perro</span></div><div class="dot" id="s4-d1" style="left:46cqw; top:73cqh"><i></i><span>gato</span></div><div class="dot" id="s4-d2" style="left:50cqw; top:50cqh"><i></i><span>rey</span></div><div class="dot" id="s4-d3" style="left:84cqw; top:60cqh"><i></i><span>reina</span></div>
+<div id="s4-note" class="tag">vectores de cientos o miles de dimensiones</div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s4 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s4 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s4 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.20);
+  tl.fromTo("#s4 .sub .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.50);
+  tl.fromTo("#s4-map", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.8, ease: "expo.out" }, 0.7);
+  tl.fromTo("#s4 .dec", { opacity: 0, scale: 0 }, { opacity: 0.5, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.05 }, 1.2);
+  // "cada token es un vector" ≈ 1.8s → los puntos caen
+  tl.fromTo("#s4 .dot", { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.12 }, 1.85);
+  // "mapa de significados" ≈ 3.6s → los pares se atraen
+  tl.to("#s4-d0", { x: 108, y: -96, duration: 0.8, ease: "power4.inOut" }, 3.0);tl.to("#s4-d1", { x: -108, y: -58, duration: 0.8, ease: "power4.inOut" }, 3.0);tl.to("#s4-d2", { x: 130, y: 58, duration: 0.8, ease: "power4.inOut" }, 3.0);tl.to("#s4-d3", { x: -108, y: -58, duration: 0.8, ease: "power4.inOut" }, 3.0);
+  tl.fromTo("#s4 .halo", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.15 }, 3.8);
+  tl.fromTo("#s4-note", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 4.3);
+
+  window.__timelines["s4"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

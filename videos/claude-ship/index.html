@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080, height=1920">
+  <title>Claude Ship · El Frontend</title>
+  <link rel="stylesheet" href="assets/short.css">
+  <style>
+    @font-face { font-family: Poppins; font-weight: 700; src: url("assets/fonts/Poppins-700.woff2") format("woff2"); }
+    @font-face { font-family: Lora; font-weight: 400; src: url("assets/fonts/Lora-400.woff2") format("woff2"); }
+    @font-face { font-family: "IBM Plex Mono"; font-weight: 600; src: url("assets/fonts/IBMPlexMono-600.woff2") format("woff2"); }
+  </style>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/beats.js"></script>
+  <script src="assets/motion.js"></script>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="61.533333" data-width="1080" data-height="1920">
+    <div id="slot-release" class="clip scene-host" data-composition-id="release"
+      data-composition-src="compositions/00-release.html" data-width="1080" data-height="1920"
+      data-start="0" data-duration="2.6" data-track-index="1"></div>
+    <div id="slot-gancho" class="clip scene-host" data-composition-id="gancho"
+      data-composition-src="compositions/01-gancho.html" data-width="1080" data-height="1920"
+      data-start="2.6" data-duration="7.3" data-track-index="1"></div>
+    <div id="slot-review" class="clip scene-host" data-composition-id="review"
+      data-composition-src="compositions/02-review.html" data-width="1080" data-height="1920"
+      data-start="9.9" data-duration="7.6" data-track-index="1"></div>
+    <div id="slot-steward" class="clip scene-host" data-composition-id="steward"
+      data-composition-src="compositions/03-steward.html" data-width="1080" data-height="1920"
+      data-start="17.5" data-duration="11.066666" data-track-index="1"></div>
+    <div id="slot-approvals" class="clip scene-host" data-composition-id="approvals"
+      data-composition-src="compositions/04-approvals.html" data-width="1080" data-height="1920"
+      data-start="28.566666" data-duration="10.866667" data-track-index="1"></div>
+    <div id="slot-analytics" class="clip scene-host" data-composition-id="analytics"
+      data-composition-src="compositions/05-analytics.html" data-width="1080" data-height="1920"
+      data-start="39.433333" data-duration="7.933333" data-track-index="1"></div>
+    <div id="slot-ship" class="clip scene-host" data-composition-id="ship"
+      data-composition-src="compositions/06-ship.html" data-width="1080" data-height="1920"
+      data-start="47.366666" data-duration="6.866667" data-track-index="1"></div>
+    <div id="slot-observacion" class="clip scene-host" data-composition-id="observacion"
+      data-composition-src="compositions/07-observacion.html" data-width="1080" data-height="1920"
+      data-start="54.233333" data-duration="7.3" data-track-index="1"></div>
+
+    <audio id="locucion-release" src="assets/vo/release.wav"
+      data-start="0" data-duration="2.6" data-track-index="3" data-volume="1"></audio>
+    <audio id="locucion-carlos-chao" src="assets/vo/narracion.wav"
+      data-start="2.6" data-duration="57.6" data-track-index="3" data-volume="1"></audio>
+
+    <p id="cc-release" class="clip caption" data-start="0.08" data-duration="2.34" data-track-index="2"><span>Anthropic le hizo release a Claude Ship.</span></p>
+    <p id="cc-01" class="clip caption" data-start="2.633" data-duration="1.24" data-track-index="2"><span>Abres un PR.</span></p>
+    <p id="cc-02" class="clip caption" data-start="3.913" data-duration="1.04" data-track-index="2"><span>Falla una prueba,</span></p>
+    <p id="cc-03" class="clip caption" data-start="4.953" data-duration="1.6" data-track-index="2"><span>hay un conflicto entre ramas</span></p>
+    <p id="cc-04" class="clip caption" data-start="6.553" data-duration="1.52" data-track-index="2"><span>y falta un visto bueno.</span></p>
+    <p id="cc-05" class="clip caption" data-start="8.073" data-duration="1.68" data-track-index="2"><span>Ahí entra Claude Ship.</span></p>
+    <p id="cc-06" class="clip caption" data-start="9.979" data-duration="1.054" data-track-index="2"><span>Code Review te señala</span></p>
+    <p id="cc-07" class="clip caption" data-start="11.033" data-duration="1.16" data-track-index="2"><span>la línea del bug.</span></p>
+    <p id="cc-08" class="clip caption" data-start="12.193" data-duration="1.28" data-track-index="2"><span>En la demo de Anthropic,</span></p>
+    <p id="cc-09" class="clip caption" data-start="13.473" data-duration="1.8" data-track-index="2"><span>la API pide que esperes.</span></p>
+    <p id="cc-10" class="clip caption" data-start="15.273" data-duration="1.32" data-track-index="2"><span>El cliente vuelve a llamar</span></p>
+    <p id="cc-11" class="clip caption" data-start="16.593" data-duration="1" data-track-index="2"><span>de inmediato.</span></p>
+    <p id="cc-12" class="clip caption" data-start="17.593" data-duration="2.244" data-track-index="2"><span>PR Steward hace que el cliente espere</span></p>
+    <p id="cc-13" class="clip caption" data-start="19.837" data-duration="1.28" data-track-index="2"><span>antes de reintentar,</span></p>
+    <p id="cc-14" class="clip caption" data-start="21.117" data-duration="2.293" data-track-index="2"><span>actualiza la prueba y sube un commit.</span></p>
+    <p id="cc-15" class="clip caption" data-start="23.41" data-duration="1.107" data-track-index="2"><span>También intenta arreglar</span></p>
+    <p id="cc-16" class="clip caption" data-start="24.517" data-duration="0.96" data-track-index="2"><span>checks fallidos,</span></p>
+    <p id="cc-17" class="clip caption" data-start="25.477" data-duration="1.24" data-track-index="2"><span>conflictos entre ramas</span></p>
+    <p id="cc-18" class="clip caption" data-start="26.717" data-duration="1.911" data-track-index="2"><span>y cambios que pide un revisor.</span></p>
+    <p id="cc-19" class="clip caption" data-start="28.628" data-duration="1.569" data-track-index="2"><span>Claude Approvals sigue las reglas</span></p>
+    <p id="cc-20" class="clip caption" data-start="30.197" data-duration="1.2" data-track-index="2"><span>de tu repositorio.</span></p>
+    <p id="cc-21" class="clip caption" data-start="31.397" data-duration="1.4" data-track-index="2"><span>En el ejemplo de Anthropic,</span></p>
+    <p id="cc-22" class="clip caption" data-start="32.797" data-duration="1.36" data-track-index="2"><span>Claude puede aprobar un cambio</span></p>
+    <p id="cc-23" class="clip caption" data-start="34.157" data-duration="1.04" data-track-index="2"><span>de documentación</span></p>
+    <p id="cc-24" class="clip caption" data-start="35.197" data-duration="1.48" data-track-index="2"><span>si pasa la revisión.</span></p>
+    <p id="cc-25" class="clip caption" data-start="36.677" data-duration="0.96" data-track-index="2"><span>En facturación,</span></p>
+    <p id="cc-26" class="clip caption" data-start="37.637" data-duration="1.84" data-track-index="2"><span>hacen falta dos personas.</span></p>
+    <p id="cc-27" class="clip caption" data-start="39.515" data-duration="1.685" data-track-index="2"><span>El equipo de Claude Code lo usó</span></p>
+    <p id="cc-28" class="clip caption" data-start="41.2" data-duration="1.44" data-track-index="2"><span>para aclarar la documentación</span></p>
+    <p id="cc-29" class="clip caption" data-start="42.64" data-duration="1.52" data-track-index="2"><span>de Analytics API.</span></p>
+    <p id="cc-30" class="clip caption" data-start="44.16" data-duration="1.44" data-track-index="2"><span>Una persona dio el visto bueno</span></p>
+    <p id="cc-31" class="clip caption" data-start="45.6" data-duration="1.843" data-track-index="2"><span>y el cambio entró esa noche.</span></p>
+    <p id="cc-32" class="clip caption" data-start="47.443" data-duration="1.28" data-track-index="2"><span>Si usas Claude Code,</span></p>
+    <p id="cc-33" class="clip caption" data-start="48.723" data-duration="1.6" data-track-index="2"><span>escribe /ship.</span></p>
+    <p id="cc-34" class="clip caption" data-start="50.323" data-duration="1.36" data-track-index="2"><span>Claude abre tu PR,</span></p>
+    <p id="cc-35" class="clip caption" data-start="51.683" data-duration="1.12" data-track-index="2"><span>revisa tus cambios</span></p>
+    <p id="cc-36" class="clip caption" data-start="52.803" data-duration="1.52" data-track-index="2"><span>y trabaja en los fallos.</span></p>
+    <p id="cc-37" class="clip caption" data-start="54.323" data-duration="1.324" data-track-index="2"><span>Yo empezaría en un repo,</span></p>
+    <p id="cc-38" class="clip caption" data-start="55.647" data-duration="1.28" data-track-index="2"><span>en modo observación.</span></p>
+    <p id="cc-39" class="clip caption" data-start="56.927" data-duration="1.36" data-track-index="2"><span>Ves qué decidiría Claude</span></p>
+    <p id="cc-40" class="clip caption" data-start="58.287" data-duration="1.913" data-track-index="2"><span>mientras tu equipo sigue revisando.</span></p>
+  </div>
+  <script>
+    window.__timelines.main = gsap.timeline({ paused: true });
+  </script>
+</body>
+</html>

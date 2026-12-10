@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s1 { position: absolute; inset: 0; background: #000000; }
+#s1 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s1 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s1 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s1 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s1 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s1 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s1 .ln > span { display: block; }
+#s1 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s1 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s1 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s1 .chip .ctx { position: relative; display: block; }
+#s1 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s1 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s1 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #002323; }
+#s1 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s1 .def span { position: relative; }
+#s1 .ico { color: #ffffff; }
+/* indicador de fase */
+#s1 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s1 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s1 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s1 .st span { position: relative; }
+#s1 .st.done { color: #b98cff; }
+#s1 .st.done .sbg { border-color: #b98cff; }
+#s1 .st.on { color: #ffffff; }
+#s1 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #002323; }
+
+#s1 .hd { top: 16cqh; }
+#s1 .q1 { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 10.4cqw; line-height: 0.95; color: #ffffff; }
+#s1 .q1 .acc { color: #b98cff; }
+#s1-type { position: absolute; left: 6cqw; right: 6cqw; top: 44cqh; padding: 4cqw 5cqw; background: #002323; border-radius: 2cqw;
+  font-family: "JetBrains Mono"; font-size: 6.4cqw; line-height: 1.4; color: #ffffff; white-space: nowrap; }
+#s1-blank { position: relative; display: inline-block; min-width: 2.2em; text-align: center; color: #b98cff; }
+#s1-blank .q { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; border-bottom: 0.6cqw solid #b98cff; color: #ffffff; }
+#s1-card { position: absolute; left: 14cqw; right: 14cqw; top: 58cqh; height: 15cqh; }
+#s1-card-face { position: absolute; inset: 0; background: #9641fa; border-radius: 3cqw; transform: skewX(20deg); box-shadow: 0 0 0 #002323; }
+#s1-card-txt { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 800; color: #ffffff; line-height: 0.95; }
+#s1-card-txt small { font-size: 6cqw; letter-spacing: 0.08em; text-transform: uppercase; }
+#s1-card-txt span { font-size: 15cqw; }
+
+      </style>
+      <div id="root" data-composition-id="s1" data-duration="6.70">
+        <div id="s1">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          
+<div class="hd"><div class="q1">
+  <span class="ln"><span>¿Cómo aprende</span></span>
+  <span class="ln"><span>una IA a escribir</span></span>
+  <span class="ln"><span class="acc">como un humano?</span></span>
+</div></div>
+<div id="s1-type">Érase una <span id="s1-blank"><span id="s1-word">vez</span><span class="q">?</span></span></div>
+<div id="s1-card"><div id="s1-card-face"></div><div id="s1-card-txt"><small>Jugando a</small><span>ADIVINAR</span></div></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s1 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s1 .q1 .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.35 }, 0.1);
+  tl.fromTo("#s1-type", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.8, ease: "expo.out" }, 1.4);
+  tl.fromTo("#s1-word", { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+  tl.fromTo("#s1-blank .q", { scale: 1 }, { scale: 1.25, duration: 0.3, ease: "power3.out", yoyo: true, repeat: 3 }, 2.4);
+  // "Jugando a adivinar" (4.75)
+  tl.fromTo("#s1-card", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 4.65);
+  tl.fromTo("#s1-card-face", { boxShadow: "0px 0px 0px #002323" }, { boxShadow: "18px 18px 0px #002323", duration: 0.2, ease: "power3.out" }, 4.95);
+  // la IA adivina: el hueco se llena con "vez"
+  tl.to("#s1-blank .q", { opacity: 0, duration: 0.15, ease: "power3.in" }, 5.6);
+  tl.fromTo("#s1-word", { opacity: 0, yPercent: 60 }, { opacity: 1, yPercent: 0, duration: 0.4, ease: "back.out(1.7)" }, 5.7);
+
+  window.__timelines["s1"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

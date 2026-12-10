@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s2 { position: absolute; inset: 0; background: #000000; overflow: hidden; }
+#s2 .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#s2 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s2 .ln > span { display: block; }
+#s2 .panel { position: absolute; inset: 0; transform: skewX(20deg); }
+#s2 .txt { position: relative; }
+#s2 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s2 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; line-height: 0.95; color: #ffffff; white-space: nowrap; }
+#s2 .hook { position: absolute; left: 7cqw; right: 7cqw; top: 62cqh; padding: 3.2cqw 3cqw 4cqw; text-align: center; }
+#s2 .hook .panel, #s2 .hook .ln > span { background: #000000; }
+#s2 .hook .lbl { font-size: 4.2cqw; margin-bottom: 1.2cqw; }
+#s2 .hook .ttl { font-size: 10.4cqw; }
+#s2 .chap { position: absolute; left: 12cqw; top: 70.6cqh; padding: 2.2cqw 6cqw 2.6cqw 5cqw; }
+#s2 .chap .panel, #s2 .chap .ln > span { background: #002323; }
+#s2 .chap .ttl { font-size: 9.4cqw; text-transform: uppercase; }
+#s2 .chap .lbl { font-size: 3.3cqw; margin-top: 0.8cqw; }
+      </style>
+      <div id="root" data-composition-id="s2" data-duration="5.54">
+        <div id="s2">
+          <video id="s2-m0" class="clip shot" src="assets/clips/c3357.mp4" data-start="0.00" data-duration="1.39" data-media-start="7.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s2-m1" class="clip shot" src="assets/clips/c3350.mp4" data-start="1.39" data-duration="1.38" data-media-start="9.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s2-m2" class="clip shot" src="assets/clips/c3363.mp4" data-start="2.77" data-duration="1.38" data-media-start="2.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s2-m3" class="clip shot" src="assets/clips/c3365.mp4" data-start="4.15" data-duration="1.39" data-media-start="1.50" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          
+<div id="s2-card" class="chap" data-layout-allow-occlusion data-layout-allow-overflow>
+  <div class="panel"></div>
+  <div class="txt">
+    <div class="ttl"><span class="ln"><span>Llegada</span></span></div>
+    <div class="lbl"><span class="ln"><span>la fila</span></span></div>
+  </div>
+</div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s2-m0", { scale: 1.0 }, { scale: 1.07, duration: 1.39, ease: "none" }, 0.00);
+  tl.fromTo("#s2-m1", { scale: 1.0 }, { scale: 1.07, duration: 1.38, ease: "none" }, 1.39);
+  tl.fromTo("#s2-m2", { scale: 1.0 }, { scale: 1.07, duration: 1.38, ease: "none" }, 2.77);
+  tl.fromTo("#s2-m3", { scale: 1.0 }, { scale: 1.07, duration: 1.39, ease: "none" }, 4.15);
+  tl.fromTo("#s2-card .panel", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.15);
+  tl.fromTo("#s2-card .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.25);
+  tl.fromTo("#s2-card .lbl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.4);
+  window.__timelines["s2"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

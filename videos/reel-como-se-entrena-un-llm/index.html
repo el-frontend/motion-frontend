@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: #000000; }
+      #root { width: 100%; height: 100%; position: relative; background: #000000; container-type: size; overflow: hidden; }
+      /* slant wipe: cubre el frame entero en su punto medio (x=0) */
+      #wipe { position: absolute; top: -5cqh; height: 110cqh; left: -50cqw; width: 200cqw; background: #9641fa; transform: skewX(20deg); z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="74.7" data-width="1080" data-height="1920">
+      <div id="h-s1" class="clip" data-composition-id="s1" data-composition-src="compositions/01-hook.html" data-start="0.0" data-duration="6.70" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s2" class="clip" data-composition-id="s2" data-composition-src="compositions/02-tres-fases.html" data-start="6.7" data-duration="3.50" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s3" class="clip" data-composition-id="s3" data-composition-src="compositions/03-preentrenamiento.html" data-start="10.2" data-duration="6.43" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s4" class="clip" data-composition-id="s4" data-composition-src="compositions/04-el-juego.html" data-start="16.63" data-duration="11.15" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s5" class="clip" data-composition-id="s5" data-composition-src="compositions/05-escala.html" data-start="27.78" data-duration="9.97" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s6" class="clip" data-composition-id="s6" data-composition-src="compositions/06-modelo-base.html" data-start="37.75" data-duration="9.93" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s7" class="clip" data-composition-id="s7" data-composition-src="compositions/07-ajuste-fino.html" data-start="47.68" data-duration="9.09" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s8" class="clip" data-composition-id="s8" data-composition-src="compositions/08-rlhf.html" data-start="56.77" data-duration="8.76" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s9" class="clip" data-composition-id="s9" data-composition-src="compositions/09-resumen.html" data-start="65.53" data-duration="5.17" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-bg-out" class="clip" data-composition-id="ef-bg-slants" data-composition-src="assets/brand/blocks/bg-slants.html"
+           data-start="70.7" data-duration="4.00" data-track-index="2" data-width="1080" data-height="1920"></div>
+      <div id="h-logo" class="clip" data-composition-id="ef-logo-sting" data-composition-src="assets/brand/blocks/logo-sting.html"
+           data-start="70.7" data-duration="4.00" data-track-index="3" data-width="1080" data-height="1920"></div>
+      <div id="h-cta" class="clip" data-composition-id="ef-cta-subscribe" data-composition-src="assets/brand/blocks/cta-subscribe.html"
+           data-variable-values='{"label":"Sígueme","done":"Siguiendo"}'
+           data-start="71.30" data-duration="3.40" data-track-index="4" data-width="1080" data-height="1920"></div>
+      <div id="wipe" class="clip" data-start="0" data-duration="74.7" data-track-index="9" data-layout-allow-overflow></div>
+      <audio id="vo" src="audio.mp3" data-start="0" data-duration="71.97" data-track-index="10" data-volume="1"></audio>
+    </div>
+    <script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set("#wipe", { xPercent: -100 });
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 6.25);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 9.75);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 16.18);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 27.33);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 37.30);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 47.23);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 56.32);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 65.08);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 70.25);
+  window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

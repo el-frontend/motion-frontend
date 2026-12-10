@@ -1,0 +1,242 @@
+Ya había ido a la edición pasada de JSConf México.|Así que, cuando llegó el momento de volver,|la pregunta no era qué me iba a encontrar.
+I'd already been to the previous JSConf México.|So when it was time to go back,|the question wasn't what I would find there.
+
+Era si valía la pena pagar otra vez un viaje así.|Spoiler: sí que valió la pena,|pero no por lo que te imaginas.
+It was whether the trip was worth paying for again.|Spoiler: it really was worth it,|but not for the reason you might think.
+
+Ya sabía lo que era estar en la JSConf de México:|las charlas, los pasillos, la gente que conoces ahí.|La edición pasada ya me había dado esa experiencia.
+I already knew what being at JSConf México was like:|the talks, the hallways, the people you meet.|The previous edition had given me that experience.
+
+Pero volver desde Cuba significaba|hacer otra vez un viaje que cuesta.
+But going back from Cuba meant|paying for another expensive trip.
+
+Y así, antes de salir de La Habana,|tenía que decidir si valía la pena.
+So before leaving Havana,|I had to decide if it was worth it.
+
+Esta vez decidí volver.|Y si iba a ir, lo iba a contar.
+This time, I decided to go back.|And if I was going, I was going to document it.
+
+27 de octubre.|Aeropuerto de La Habana.
+October 27.|Havana Airport.
+
+Grabé un par de videos en la terminal, por si acaso,|para tener la prueba de que esto estaba pasando de verdad.
+I recorded a couple of videos in the terminal, just in case,|to have proof that this was really happening.
+
+A las cuatro y media despegamos.|Ver la isla hacerse pequeña por la ventanilla es raro.
+We took off at four thirty.|Watching the island shrink through the window feels strange.
+
+Es tu casa y, al mismo tiempo,|es lo que dejas atrás para ir a buscar algo.
+It's your home, and at the same time,|it's what you leave behind to go looking for something.
+
+Primera parada: Ciudad de México.|Desde arriba parece que la ciudad no se acaba nunca.
+First stop: Mexico City.|From above, the city seems to go on forever.
+
+Hacemos una escala, otra puerta de embarque|y, ya de noche, el último vuelo hasta Guadalajara.
+A layover, another boarding gate,|and, after dark, the final flight to Guadalajara.
+
+Llegué cansado, pero con esa energía|de quien sabe que mañana empieza algo.
+I arrived tired, but with the energy|of someone who knows something starts tomorrow.
+
+El 28, la conferencia todavía no empezaba,|pero ya yo sabía que este viaje no era para descansar.
+On the 28th, the conference hadn't started yet,|but I already knew this trip wasn't about resting.
+
+Lo había planeado así desde Cuba:|aprovechar cada hora.
+I'd planned it that way back in Cuba:|make the most of every hour.
+
+Ese día tenía tres eventos en la agenda,|y el primero empezaba antes de que saliera el sol.
+I had three events on the schedule that day,|and the first started before sunrise.
+
+El primero, a las siete de la mañana:|el Tech Run de Notion y AWS.
+First up, at seven in the morning:|the Notion and AWS Tech Run.
+
+Un parque, un cielo nublado|y un grupo de desarrolladores con ropa deportiva,
+A park, an overcast sky,|and a group of developers in workout clothes,
+
+a una hora en la que normalmente estaríamos dormidos.
+at a time when we'd normally still be asleep.
+
+Nunca pensé hacer networking sudando,|pero funciona.
+I never imagined networking while sweating,|but it works.
+
+Cuando corres al lado de alguien,|la conversación sale sola.
+When you run alongside someone,|the conversation just flows.
+
+Al final, medalla de Notion y stickers.
+At the finish line, a Notion medal and stickers.
+
+Mi primera medalla corriendo|en una conferencia de JavaScript.
+My first running medal,|at a JavaScript conference.
+
+Segundo evento, a las diez: el Raycast Cafe.
+Second event, at ten: Raycast Cafe.
+
+Metro hasta el centro|y un café con la mesa llena de stickers.
+The subway downtown,|and a café with a table full of stickers.
+
+Este es el tipo de lugar donde te sientas solo|y a los diez minutos estás hablando de tu stack|con el de al lado.
+It's the kind of place where you sit down alone,|and ten minutes later you're talking about your stack|with the person next to you.
+
+Y de ahí, corriendo otra vez.|Guadalajara la vi así: de camino.
+And then I was rushing off again.|That's how I saw Guadalajara: on the way somewhere.
+
+La Catedral, el Templo Expiatorio, el centro...|Siempre de pasada, con el teléfono en una mano|y el mapa del siguiente evento en la otra.
+The Cathedral, the Expiatory Temple, downtown...|Always passing through, phone in one hand|and the map to the next event in the other.
+
+A las cuatro, el tercero:|el Build Day de OpenAI en HackerGarage.
+At four, the third event:|OpenAI's Build Day at HackerGarage.
+
+Aquí ya no se venía a escuchar, se venía a construir.|Tres horas para armar un proyecto con Codex|y preparar una primera demo.
+This wasn't about listening. It was about building.|Three hours to put together a project with Codex|and prepare a first demo.
+
+La sala llena, laptops abiertas,|gente picando código y pensando en voz alta.|Y lo mejor: no terminaba ahí.
+A packed room, laptops open,|people writing code and thinking out loud.|And the best part: it didn't end there.
+
+Durante la JSConf podías seguir mejorando el mismo proyecto,|hasta las votaciones del viernes.
+During JSConf, you could keep improving the same project|until Friday's voting.
+
+Sí, me gané un premio.
+Yes, I won a prize.
+
+Tres eventos en un día,|y la conferencia ni siquiera había empezado.
+Three events in one day,|and the conference hadn't even started.
+
+Pero eso era justo lo que había venido a buscar|en una conferencia.
+But that was exactly what I'd come looking for|at a conference.
+
+La conferencia es solo una parte.|Lo que pasa alrededor también cuenta.
+The conference is only part of it.|What happens around it matters too.
+
+29 de octubre,|y arrancamos con el día uno de la JSConf.
+October 29,|and day one of JSConf gets underway.
+
+A las nueve ya había fila|en la entrada del Jardín Americana.
+By nine, there was already a line|at the entrance to Jardín Americana.
+
+Recogí el gafete y entré:|papel picado colgando sobre todo el venue,|stands por todos lados
+I picked up my badge and went in:|papel picado banners hanging all over the venue,|booths everywhere,
+
+y una carpa enorme al fondo.|Pasadas las diez arrancó el keynote de apertura:|Daniel Roe presentando
+and a huge tent at the back.|Just after ten, the opening keynote began:|Daniel Roe presenting
+
+npmx.|La carpa estaba llena y ahí caí en cuenta:
+npmx.|The tent was packed, and that's when it hit me:
+
+ya no lo estaba viendo en una pantalla.|Estaba sentado ahí.|La mañana fue charla tras charla.
+I wasn't watching this on a screen anymore.|I was sitting right there.|The morning was one talk after another.
+
+Al mediodía me cambié a un taller,|con la laptop abierta y las manos en el teclado, porque
+At noon, I switched to a workshop,|laptop open and hands on the keyboard, because
+
+una cosa es escuchar|y otra muy diferente es construir.|Entre sesiones recorrí los stands
+listening is one thing,|but building is something very different.|Between sessions, I visited the booths
+
+de AWS, Google Cloud, Capital One,|y recolecté un poco de café, stickers|y conversaciones
+for AWS, Google Cloud, and Capital One,|and picked up some coffee, stickers,|and conversations
+
+de cinco minutos que terminaron durando media hora.|En la tarde entré a un workshop de Google,
+that started as five minutes and turned into half an hour.|In the afternoon, I went to a Google workshop,
+
+y cuando volví a la carpa|para el keynote de cierre de Mark Thompson,|ya no cabía nadie.
+and when I returned to the tent|for Mark Thompson's closing keynote,|there was no room left.
+
+Había gente de pie en el fondo,|y en los laterales y en la entrada.
+People were standing at the back,|along the sides, and at the entrance.
+
+Y así cerró el día uno.|Salí con la cabeza llena y los pies destrozados.
+And that was the end of day one.|I left with a full head and aching feet.
+
+El día dos tuvo otro ritmo.|Ya conocía el lugar, ya reconocía las caras,|ya sabía dónde estaba el café.
+Day two had a different rhythm.|I knew the place, recognized faces,|and knew where the coffee was.
+
+Y abrió Estefany Aguilar, de NodeSource,|contando cómo cambia el modelo de releases de Node.js.
+Estefany Aguilar from NodeSource opened the day,|explaining how the Node.js release model is changing.
+
+Al lado, Thor, de Google DeepMind,|preparaba su taller de Gemini Live.|Y en el escenario, Hazel Saenz, de AWS,
+Nearby, Thor from Google DeepMind|was preparing his Gemini Live workshop.|And on stage, Hazel Saenz from AWS
+
+construyó un DJ con inteligencia artificial en JavaScript.
+built an AI-powered DJ in JavaScript.
+
+En la tarde se juntaron tres charlas|que me dejaron pensando.|Eva Ferreira habló
+In the afternoon, three talks|gave me a lot to think about.|Eva Ferreira talked
+
+de internacionalización|y de lo fácil que es ofender a un país entero.|Devlin Duldulao
+about internationalization|and how easy it is to offend an entire country.|Devlin Duldulao
+
+mostró microfrontends con React 19.|Y Alfredo Pérez, en el Stage B,|dejó una frase que se me quedó:
+showed microfrontends with React 19.|And Alfredo Pérez, on Stage B,|said something that stayed with me:
+
+tu organigrama es tu arquitectura.|El código termina pareciéndose|a cómo se organiza tu equipo,
+your org chart is your architecture.|Your code ends up resembling|the way your team is organized,
+
+lo quieras o no.|Después, Erik Porroa metió Postgres dentro del navegador.|Nicolas Schurmann
+whether you like it or not.|Then Erik Porroa put Postgres inside the browser.|Nicolas Schurmann
+
+dio su taller de patrones de diseño y arquitectura,|y Juan Pablo Flores, de CodeRabbit,
+ran his design patterns and architecture workshop,|and Juan Pablo Flores from CodeRabbit
+
+contó el camino del prompt al merge.|Hubo preguntas, sorteos de pullovers, libros y gorras,
+talked about the journey from prompt to merge.|There were questions, T-shirt, book, and cap giveaways,
+
+y el cierre fue de Ana Cunha, de AWS,|hablando de esos side projects|que por fin llegan a producción.
+and Ana Cunha from AWS closed the day,|talking about those side projects|that finally make it to production.
+
+Y creo que en esa carpa,|al menos todos teníamos uno pendiente.
+And I think everyone in that tent|had at least one still waiting to launch.
+
+Pero si me preguntas qué fue lo mejor,|no fue ninguna charla.
+But if you ask me what the best part was,|it wasn't any of the talks.
+
+Fue lo que pasó cuando se apagaron los micrófonos.
+It was what happened when the microphones went off.
+
+En el happy hour terminé en una mesa|con Aurora Scharff, Daniel Roe,|Devlin y Jan Peer Stöcklmair.
+At happy hour, I ended up at a table|with Aurora Scharff, Daniel Roe,|Devlin, and Jan Peer Stöcklmair.
+
+Gente cuyo código uso, cuyas charlas he visto,|cuyos nombres leía en GitHub.
+People whose code I use, whose talks I've watched,|whose names I'd read on GitHub.
+
+Y ahí estaban, hablando de proyectos,|de viajes y cosas normales.
+And there they were, talking about projects,|travel, and everyday things.
+
+Me tomé fotos con Nicolas Schurmann|y con Erasmo Hernández,|y conocí en persona a gente|que hasta ese día solo era un avatar en redes.
+I took photos with Nicolas Schurmann|and Erasmo Hernández,|and met people in person|who, until then, had only been avatars online.
+
+Eso no te lo da un video en YouTube.|Ahí entendí por qué valió la pena el viaje.|No era por el contenido: el contenido está en internet.|Era por la gente.
+You don't get that from a YouTube video.|That's when I understood why the trip was worth it.|It wasn't about the content. That's already online.|It was about the people.
+
+31 de octubre. Aeropuerto de Guadalajara, bien temprano.|Despegamos y otra vez las nubes, las montañas,|y la Ciudad de México debajo, ahora de día.
+October 31. Guadalajara Airport, bright and early.|We took off: clouds and mountains again,|with Mexico City below, this time in daylight.
+
+Escala, terminal, otra espera y el último vuelo.|En ese avión pensé mucho.|Me di cuenta de que no visité ni un solo lugar de verdad.
+A layover, a terminal, another wait, and the final flight.|I did a lot of thinking on that plane.|I realized I hadn't properly visited a single place.
+
+Apenas tuve tiempo de comprar unas cosas.|Guadalajara la vi entre evento y evento,|por la ventanilla de un taxi,|de camino a la siguiente charla.
+I barely had time to buy a few things.|I saw Guadalajara between events,|through a taxi window,|on the way to the next talk.
+
+Y aun así, no cambiaría nada.|Porque no vine a hacer turismo.|Vine a esto.
+And still, I wouldn't change a thing.|Because I didn't come to be a tourist.|I came for this.
+
+Y me llevaba mucho: ideas para el canal,|contactos nuevos y algo que no tenía cuando salí.
+And I was taking a lot home: ideas for the channel,|new connections, and something I hadn't left with.
+
+La sensación de que desde Cuba|también se puede estar en la conversación.|Que la distancia es real, pero no es un muro.
+The feeling that even from Cuba,|you can be part of the conversation.|That distance is real, but it isn't a wall.
+
+Y en la pantalla del asiento,|el avioncito llegó a la isla.
+And on the seatback screen,|the little plane reached the island.
+
+Y de vuelta en La Habana.
+And back in Havana.
+
+Gracias, JSConf México.|A los organizadores, a los speakers, a los voluntarios|y a todos los que me saludaron en los pasillos.
+Thank you, JSConf México.|To the organizers, speakers, volunteers,|and everyone who said hello in the hallways.
+
+Si estás programando desde un lugar|donde todo se ve lejos,|te digo lo que me habría dicho a mí hace un año:
+If you're coding somewhere|where all of this feels far away,|here's what I would have told myself a year ago:
+
+no está tan lejos como parece.
+it's not as far away as it seems.
+
+Si te gustó este viaje, suscríbete.|Y cuéntame en los comentarios:|¿a qué conferencia debería ir el próximo año?
+If you enjoyed this trip, subscribe.|And tell me in the comments:|which conference should I go to next year?

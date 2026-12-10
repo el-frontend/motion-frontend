@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Chango"; font-weight: 400; src: url("assets/brand/fonts/Chango-400.woff2") format("woff2"); }
+@font-face { font-family: "Righteous"; font-weight: 400; src: url("assets/brand/fonts/Righteous-400.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 500; src: url("assets/brand/fonts/Poppins-500.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 700; src: url("assets/brand/fonts/Poppins-700.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+.sc { position: absolute; inset: 0; background: #0B0F3A; overflow: hidden; }
+.shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.stk { position: absolute; left: 7cqw; right: 7cqw; top: 63cqh; }
+.stk .card { background: #FFFFFF; border: 0.5cqw solid #101452; border-radius: 3cqw; padding: 5.2cqw 5cqw 4cqw; }
+.stk .ttl { font-family: "Righteous"; font-size: 6.4cqw; line-height: 1.05; color: #101452; }
+.stk .ttl.sm { font-size: 5cqw; line-height: 1.15; }
+.stk .spk { font-family: "Poppins"; font-weight: 700; font-size: 3.6cqw; line-height: 1.25; color: #AC1C1C; margin-top: 1.6cqw; }
+.stk .chip { position: absolute; left: 5cqw; top: -4.4cqw; font-family: "Poppins"; font-weight: 700; font-size: 3.6cqw;
+  letter-spacing: 0.1em; padding: 1.2cqw 3.6cqw; border: 0.4cqw solid #101452; border-radius: 999px; white-space: nowrap; }
+.big { position: absolute; left: 6cqw; right: 6cqw; top: 58cqh; background: #F22727; border-radius: 4cqw; padding: 5cqw 4cqw;
+  text-align: center; font-family: "Chango"; font-size: 10.5cqw; line-height: 1.05; color: #FFFFFF; }
+.bands { position: absolute; left: -60cqw; top: -10cqh; width: 220cqw; transform: rotate(-8deg); }
+.band { font-family: "Chango"; font-size: 7cqw; letter-spacing: 0.18em; color: #F3BA20; opacity: 0.22; white-space: nowrap; line-height: 1; margin-bottom: 10cqh; }
+.conf { position: absolute; width: 2.6cqw; height: 2.6cqw; border-radius: 0.4cqw; }
+
+#c00-hook .hook { position: absolute; left: 8cqw; right: 8cqw; top: 46cqh; background: #0B0F3A; border: 0.6cqw solid #FF2D95;
+  border-radius: 4cqw; padding: 5cqw 4cqw 5.5cqw; text-align: center; }
+#c00-hook .hook img { width: 58cqw; display: block; margin: 0 auto; }
+#c00-hook .dia { font-family: "Chango"; font-size: 16cqw; line-height: 1; color: #FFFFFF; white-space: nowrap; margin-top: 2cqw; }
+#c00-hook .dia .ch { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.02em 0.08em; }
+#c00-hook .dia .ch > span { display: inline-block; }
+#c00-hook .dia .two { color: #F3BA20; }
+#c00-hook .pill { display: inline-block; margin-top: 2.4cqw; padding: 2cqw 4.4cqw; background: #101452; border: 0.5cqw solid #FF2D95;
+  border-radius: 999px; font-family: "Chango"; font-size: 3.6cqw; color: #F3BA20; white-space: nowrap; }
+
+      </style>
+      <div id="root" data-composition-id="c00-hook" data-duration="6.39">
+        <div id="c00-hook" class="sc">
+          <video id="c00-hook-m0" class="clip shot" src="assets/clips/c3628.mp4" data-start="0.00" data-duration="1.43" data-media-start="3.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="c00-hook-m1" class="clip shot" src="assets/clips/c3611.mp4" data-start="1.43" data-duration="1.38" data-media-start="3.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <img id="c00-hook-m2" class="clip shot" src="assets/fotos/f3657.jpg" data-start="2.81" data-duration="1.85" data-track-index="0" alt="" data-layout-allow-overflow />
+          <img id="c00-hook-m3" class="clip shot" src="assets/fotos/f3663.jpg" data-start="4.66" data-duration="1.74" data-track-index="0" alt="" data-layout-allow-overflow />
+          <div id="c00-hook-hook" class="hook" data-layout-allow-occlusion data-layout-allow-overflow>
+            <img src="assets/brand/logo/logo-white.svg" alt="JSConf México" />
+            <div class="dia"><span class="ch"><span>D</span></span><span class="ch"><span>Í</span></span><span class="ch"><span>A</span></span> <span class="ch two"><span>2</span></span></div>
+            <div class="pill">30 OCT · JARDÍN AMERICANA</div>
+          </div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#c00-hook-m0", { scale: 1.0 }, { scale: 1.06, duration: 1.43, ease: "none" }, 0.00);
+  tl.fromTo("#c00-hook-m1", { scale: 1.0 }, { scale: 1.06, duration: 1.38, ease: "none" }, 1.43);
+  tl.fromTo("#c00-hook-m2", { scale: 1.03 }, { scale: 1.1, duration: 1.85, ease: "none" }, 2.81);
+  tl.fromTo("#c00-hook-m3", { objectPosition: "75% 50%", scale: 1.03 }, { objectPosition: "25% 50%", scale: 1.06, duration: 1.74, ease: "none" }, 4.66);
+  tl.fromTo("#c00-hook-hook", { scale: 1.35, rotation: -10, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.9, ease: "elastic.out(1, 0.55)" }, 0.1);
+  tl.fromTo("#c00-hook-hook", { boxShadow: "0px 0px 0px #2630C3" }, { boxShadow: "14px 14px 0px #2630C3", duration: 0.25, ease: "power2.out" }, 0.2);
+  tl.fromTo("#c00-hook .dia .ch > span", { yPercent: 100 }, { yPercent: 0, duration: 0.5, ease: "back.out(1.8)", stagger: 0.07 }, 0.35);
+  tl.fromTo("#c00-hook .pill", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, 0.75);
+  tl.to("#c00-hook-hook", { scale: 0.85, rotation: 2, opacity: 0, duration: 0.3, ease: "power2.in" }, 5.70);
+  window.__timelines["c00-hook"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

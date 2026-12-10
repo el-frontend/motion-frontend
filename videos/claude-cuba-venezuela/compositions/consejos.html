@@ -1,0 +1,26 @@
+<template>
+  <div id="escena-consejos" class="capa" data-composition-id="consejos" data-width="1080" data-height="1920">
+    <p id="cc-24" class="clip caption subtitulo" data-start="0.066667" data-duration="1.733333" data-track-index="2"><span>Te sugiero entrar con VPN,</span></p>
+    <p id="cc-25" class="clip caption subtitulo" data-start="1.8" data-duration="1.5" data-track-index="2"><span>que ya debes estar usando.</span></p>
+    <p id="cc-26" class="clip caption subtitulo" data-start="3.4" data-duration="1.7" data-track-index="2"><span>Evita buscar sobre Cuba</span></p>
+    <p id="cc-27" class="clip caption subtitulo" data-start="5.1" data-duration="2.233333" data-track-index="2"><span>o te identifiques como que estás en Cuba.</span></p>
+    <p id="cc-28" class="clip caption subtitulo" data-start="7.466667" data-duration="1.8" data-track-index="2"><span>Tratar de tener la cuenta</span></p>
+    <p id="cc-29" class="clip caption subtitulo" data-start="9.266667" data-duration="3.333333" data-track-index="2"><span>a nombre de un familiar en el exterior,</span></p>
+    <p id="cc-30" class="clip caption subtitulo" data-start="12.6" data-duration="3.1" data-track-index="2"><span>con el que puedas hacer la verificación.</span></p>
+    <p id="cc-31" class="clip caption subtitulo" data-start="15.966667" data-duration="2.6" data-track-index="2"><span>Siempre tratar de hacer una copia local</span></p>
+    <p id="cc-32" class="clip caption subtitulo" data-start="18.566667" data-duration="2.133333" data-track-index="2"><span>de toda la información tuya</span></p>
+    <p id="cc-33" class="clip caption subtitulo" data-start="21" data-duration="2.033333" data-track-index="2"><span>que quieras estar salvando en Claude.</span></p>
+    <div id="rotulo-consejos" class="clip" data-start="0" data-duration="15.933333" data-track-index="0"><p class="rotulo entrada">Consejos</p></div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-consejos .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      window.__timelines["consejos"] = tl;
+    })();
+  </script>
+</template>

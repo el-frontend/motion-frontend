@@ -1,0 +1,931 @@
+[
+  {
+    "id": "v000",
+    "path": "assets/media-viaje/v000.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271240_C004.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 3.2,
+    "chapter": 2,
+    "description": "Pasillo de aeropuerto de salida, viajeros y señalización",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      0,
+      1,
+      2
+    ],
+    "note": "Original breve: se conserva duración real, sin ralentizar ni repetir."
+  },
+  {
+    "id": "v001",
+    "path": "assets/media-viaje/v001.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271631_C005.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Ventanilla durante el despegue de ida; pista y ala",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "v002",
+    "path": "assets/media-viaje/v002.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271631_C006.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Ventanilla del avión en carrera por la pista",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v004",
+    "path": "assets/media-viaje/v004.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271632_C008.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Ala y motor ascendiendo entre nubes",
+    "source_start": 2,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v005",
+    "path": "assets/media-viaje/v005.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271633_C009.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Ascenso del vuelo de ida visto por la ventanilla",
+    "source_start": 1,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v006",
+    "path": "assets/media-viaje/v006.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271700_C013.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Ciudad de México desde el avión durante la escala",
+    "source_start": 7,
+    "has_audio": true,
+    "recommended_chapters": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "v007",
+    "path": "assets/media-viaje/v007.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271701_C014.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Segunda vista aérea de Ciudad de México",
+    "source_start": 12,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v009",
+    "path": "assets/media-viaje/v009.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271855_C011.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.012,
+    "chapter": 2,
+    "description": "Ala del avión durante el segundo vuelo de ida",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v010",
+    "path": "assets/media-viaje/v010.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271858_C012.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 7.233333,
+    "chapter": 2,
+    "description": "Ciudad y horizonte bajo el ala del avión",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v011",
+    "path": "assets/media-viaje/v011.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271922_C015.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 4.166667,
+    "chapter": 2,
+    "description": "Aterrizaje nocturno: luces de ciudad por la ventanilla",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ],
+    "note": "Original breve: se conserva duración real, sin ralentizar ni repetir."
+  },
+  {
+    "id": "v012",
+    "path": "assets/media-viaje/v012.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271923_C016.mov",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 2,
+    "description": "Pista de noche durante llegada a Guadalajara",
+    "source_start": 25,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ]
+  },
+  {
+    "id": "v013",
+    "path": "assets/media-viaje/v013.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/Aeropuerto Cuba/A999_10271408_C005.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 5.933333,
+    "chapter": 1,
+    "description": "Autor hablando a cámara en el aeropuerto de Cuba, toma breve",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "v014",
+    "path": "assets/media-viaje/v014.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/Aeropuerto Cuba/A999_10271409_C006.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 1,
+    "description": "Autor hablando a cámara en la terminal de Cuba",
+    "source_start": 20,
+    "has_audio": true,
+    "recommended_chapters": [
+      1
+    ]
+  },
+  {
+    "id": "v016",
+    "path": "assets/media-viaje/v016.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3266.MOV",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.9,
+    "chapter": 2,
+    "description": "Aeropuerto nocturno al llegar, plano horizontal",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      2
+    ],
+    "note": "Original breve: se conserva duración real, sin ralentizar ni repetir."
+  },
+  {
+    "id": "v017",
+    "path": "assets/media-viaje/v017.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/68A6242A-138D-41E6-BF22-0534DB76AB5F.JPG",
+    "kind": "image",
+    "width": 1920,
+    "height": 1080,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Parque al amanecer antes de TechRun, monumento y explanada",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v018",
+    "path": "assets/media-viaje/v018.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/AD81EA98-90C7-4B63-A27B-E68AF9E863EA.JPG",
+    "kind": "image",
+    "width": 1920,
+    "height": 1080,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Senderos y árboles del parque antes de correr",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v019",
+    "path": "assets/media-viaje/v019.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/DJI_20261028_173009_862_video 2.MP4",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Entrada de HackerGarage y su letrero",
+    "source_start": 1,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v020",
+    "path": "assets/media-viaje/v020.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/DJI_20261028_173044_113_video 2.MP4",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Participantes del BuildDay trabajando con portátiles",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v021",
+    "path": "assets/media-viaje/v021.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3273.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Parque al amanecer y monumento rojo, vista vertical",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v022",
+    "path": "assets/media-viaje/v022.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3274.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Recorrido y explanada del parque antes de TechRun",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v024",
+    "path": "assets/media-viaje/v024.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3282.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Selfie del autor mostrando medalla de Notion México tras TechRun",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "v025",
+    "path": "assets/media-viaje/v025.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3284.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Medalla, cinta y stickers de TechRun sobre la cama",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v026",
+    "path": "assets/media-viaje/v026.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3293.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Edificio y calle durante el recorrido por Guadalajara",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v027",
+    "path": "assets/media-viaje/v027.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3299.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Quiosco y palmeras de la ciudad",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v028",
+    "path": "assets/media-viaje/v028.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3301.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Templo Expiatorio y plaza, arquitectura exterior",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v029",
+    "path": "assets/media-viaje/v029.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3308.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Café y stickers de herramientas de desarrollo en la mesa",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v031",
+    "path": "assets/media-viaje/v031.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3321.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Patio del café durante el encuentro de Raycast",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v032",
+    "path": "assets/media-viaje/v032.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3323.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Catedral de Guadalajara desde la plaza",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v034",
+    "path": "assets/media-viaje/v034.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3329.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Edificio público y plaza en recorrido por la ciudad",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v035",
+    "path": "assets/media-viaje/v035.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3335.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Presentación del BuildDay en HackerGarage, ponente y pantalla",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v036",
+    "path": "assets/media-viaje/v036.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3336.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Ponente del BuildDay explicando la presentación",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v037",
+    "path": "assets/media-viaje/v037.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3342.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Público del BuildDay en mesas de trabajo",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v039",
+    "path": "assets/media-viaje/v039.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3344.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Participantes y ambiente de HackerGarage",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v040",
+    "path": "assets/media-viaje/v040.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3345.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Vista en movimiento del salón del BuildDay",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v041",
+    "path": "assets/media-viaje/v041.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3278.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 6.168,
+    "chapter": 3,
+    "description": "POV de las piernas corriendo durante TechRun",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v043",
+    "path": "assets/media-viaje/v043.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3280.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 6.033333,
+    "chapter": 3,
+    "description": "Selfie en movimiento del autor corriendo en el parque",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v044",
+    "path": "assets/media-viaje/v044.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3281.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 4.467,
+    "chapter": 3,
+    "description": "Sendero del parque durante TechRun",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ],
+    "note": "Original breve: se conserva duración real, sin ralentizar ni repetir."
+  },
+  {
+    "id": "v045",
+    "path": "assets/media-viaje/v045.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3286.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Acceso al metro Washington con señalización",
+    "source_start": 1,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v046",
+    "path": "assets/media-viaje/v046.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3287.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 6.9,
+    "chapter": 3,
+    "description": "Andén del metro camino al encuentro",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v048",
+    "path": "assets/media-viaje/v048.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3289.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Puerta e interior del metro durante el traslado",
+    "source_start": 6,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v049",
+    "path": "assets/media-viaje/v049.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/b56872dc-3018-42ac-8d56-5e0e42b89d33.JPG",
+    "kind": "image",
+    "width": 900,
+    "height": 1600,
+    "duration": 0,
+    "chapter": 3,
+    "description": "Foto de grupo de corredores de TechRun",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "v050",
+    "path": "assets/media-viaje/v050.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dfda1eeb-53ed-4148-a522-7f7b45d4875d.MP4",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 3,
+    "description": "Grupo de TechRun corriendo por el parque",
+    "source_start": 1,
+    "has_audio": true,
+    "recommended_chapters": [
+      3
+    ]
+  },
+  {
+    "id": "v051",
+    "path": "assets/media-viaje/v051.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3673.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 4.533333,
+    "chapter": 7,
+    "description": "Interior del aeropuerto de Guadalajara al regresar",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      7
+    ],
+    "note": "Original breve: se conserva duración real, sin ralentizar ni repetir."
+  },
+  {
+    "id": "v052",
+    "path": "assets/media-viaje/v052.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3674.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Pasillo y señalización de puertas del aeropuerto de regreso",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v054",
+    "path": "assets/media-viaje/v054.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3678.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 7,
+    "description": "Ala y nubes durante el primer vuelo de regreso",
+    "source_start": 0.5,
+    "has_audio": true,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v056",
+    "path": "assets/media-viaje/v056.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3682.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Pantalla del asiento indicando Mexico City",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v058",
+    "path": "assets/media-viaje/v058.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3684.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 7,
+    "description": "Motor y cielo azul desde la ventanilla del vuelo de regreso",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v059",
+    "path": "assets/media-viaje/v059.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3688.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Nubes y horizonte durante el regreso",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v061",
+    "path": "assets/media-viaje/v061.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3694.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 5.667,
+    "chapter": 7,
+    "description": "Ciudad de México vista desde el avión antes de aterrizar",
+    "source_start": 0,
+    "has_audio": true,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v062",
+    "path": "assets/media-viaje/v062.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3696.MOV",
+    "kind": "video",
+    "width": 608,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 7,
+    "description": "Pista del aeropuerto en la escala de Ciudad de México",
+    "source_start": 3,
+    "has_audio": true,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v063",
+    "path": "assets/media-viaje/v063.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3699.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Terminal y locales del aeropuerto durante la escala",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v064",
+    "path": "assets/media-viaje/v064.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3706.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Selfie del autor sentado junto a la ventanilla durante el regreso",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v065",
+    "path": "assets/media-viaje/v065.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3710.HEIC",
+    "kind": "image",
+    "width": 1920,
+    "height": 1440,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Mapa de ruta hacia Cuba en la pantalla del asiento",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v068",
+    "path": "assets/media-viaje/v068.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3713.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Mar y nubes junto al motor en vuelo hacia Cuba",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v070",
+    "path": "assets/media-viaje/v070.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3721.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Terreno verde y nubes durante aproximación a Cuba",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v071",
+    "path": "assets/media-viaje/v071.mp4",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3723.MOV",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "duration": 8.0,
+    "chapter": 7,
+    "description": "Ala y paisaje verde en aproximación final a Cuba, horizontal",
+    "source_start": 2,
+    "has_audio": true,
+    "recommended_chapters": [
+      7
+    ]
+  },
+  {
+    "id": "v073",
+    "path": "assets/media-viaje/v073.jpg",
+    "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3725.HEIC",
+    "kind": "image",
+    "width": 1440,
+    "height": 1920,
+    "duration": 0,
+    "chapter": 7,
+    "description": "Pista tras aterrizar en Cuba vista por la ventanilla",
+    "source_start": 0,
+    "has_audio": false,
+    "recommended_chapters": [
+      7
+    ]
+  }
+]

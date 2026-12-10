@@ -1,0 +1,37 @@
+<template>
+  <div id="tiempo" data-composition-id="tiempo" data-width="1080" data-height="1920">
+    <section class="scene">
+      <div class="content">
+        <p class="eyebrow">Razonamiento alto</p>
+        <h2 class="title">Tiempo <span class="line">por tarea</span></h2>
+        <figure class="panel chart" aria-label="Minutos y puntajes por modelo">
+          <div class="chart-row h-row">
+            <div class="row-labels"><h3>Hydrogen</h3><p class="micro points">51 pts</p><p class="value">8,4 min</p></div>
+            <div class="bar-track" aria-hidden="true"><i class="bar hydrogen" style="--fraction: 0.237960"></i></div>
+          </div>
+          <div class="chart-row n-row">
+            <div class="row-labels"><h3>Neon</h3><p class="micro points">60 pts</p><p class="value accent">15,2 min</p></div>
+            <div class="bar-track" aria-hidden="true"><i class="bar neon" style="--fraction: 0.430595"></i></div>
+          </div>
+          <div class="chart-row c-row">
+            <div class="row-labels"><h3>Carbon</h3><p class="micro points">60 pts</p><p class="value">35,3 min</p></div>
+            <div class="bar-track" aria-hidden="true"><i class="bar carbon" style="--fraction: 1"></i></div>
+          </div>
+        </figure>
+        <p class="source micro">Artificial Analysis · 24 nov 2026</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountGeminiScene("tiempo", ({ beat, reveal, grow }) => {
+      reveal(".chart", 0.04);
+      reveal(".h-row", 0.17);
+      reveal(".n-row", 0.23);
+      reveal(".c-row", 0.29);
+      reveal(".source", 0.42);
+      grow(".bar.hydrogen", 0.47, 0.39);
+      grow(".bar.neon", beat.neon, 0.56);
+      grow(".bar.carbon", beat.carbon, 0.8);
+    });
+  </script>
+</template>

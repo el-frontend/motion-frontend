@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s7 { position: absolute; inset: 0; background: #000000; }
+#s7 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s7 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 15cqh; }
+#s7 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s7 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 13cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s7 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.4cqw; line-height: 1.2; color: #ffffff; margin-top: 2.4cqw; }
+#s7 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s7 .ln > span { display: block; }
+#s7 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s7 .chip { position: relative; padding: 1.4cqw 3.2cqw; font-family: "JetBrains Mono"; font-size: 5.4cqw; color: #ffffff; white-space: nowrap; }
+#s7 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s7 .chip .ctx { position: relative; display: block; }
+#s7 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 2.8cqw; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa3a3; }
+
+#s7 .card { position: absolute; top: 44cqh; width: 40cqw; height: 18cqh; padding: 4cqw 5cqw; display: flex; flex-direction: column; gap: 1.6cqh; }
+#s7 .card .cbg2 { position: absolute; inset: 0; background: #002323; border-radius: 2cqw; transform: skewX(20deg); }
+#s7 .card b { position: relative; display: block; height: 1.6cqh; background: rgba(255,255,255,0.35); border-radius: 0.6cqw; }
+#s7 .th { position: absolute; right: -2cqw; bottom: -3cqh; width: 16cqw; height: 16cqw; }
+#s7 .th.up path { fill: #b98cff; }
+#s7 .th.down path { fill: #8fa3a3; }
+#s7 .ok .ctx { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 5.6cqw; }
+
+      </style>
+      <div id="root" data-composition-id="s7" data-duration="4.80">
+        <div id="s7">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="hd"><div class="lbl">Paso 5 · 5</div><h1 class="ttl"><span class="ln"><span>RLHF</span></span></h1><p class="sub"><span class="ln"><span>Personas puntúan</span></span><span class="ln"><span>sus respuestas</span></span></p></div><div class="card" style="left:9cqw"><i class="cbg2"></i><b style="width:80%"></b><b style="width:62%"></b><b style="width:72%"></b><svg class="th up" viewBox="0 0 24 24"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 7.9 6 8.4 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z" /></svg></div><div class="card" style="left:53cqw"><i class="cbg2"></i><b style="width:80%"></b><b style="width:62%"></b><b style="width:72%"></b><svg class="th down" viewBox="0 0 24 24"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 7.9 6 8.4 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z" /></svg></div><div class="pos" style="left:20cqw; top:68.5cqh"><div class="chip ok"><i class="cbg"></i><span class="ctx">útil</span></div></div><div class="pos" style="left:76cqw; top:68.5cqh"><div class="chip ok"><i class="cbg"></i><span class="ctx">seguro</span></div></div><div class="pos" style="left:50cqw; top:77cqh"><div class="chip ok"><i class="cbg"></i><span class="ctx">sigue instrucciones</span></div></div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s7 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s7 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s7 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.20);
+  tl.fromTo("#s7 .sub .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.50);
+  tl.fromTo("#s7 .card", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.1 }, 0.9);
+  // "personas puntúan" ≈ 1.1s → los pulgares estampan
+  tl.fromTo("#s7 .th.up", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 1.5);
+  tl.fromTo("#s7 .th.down", { scale: 1.8, opacity: 0, rotation: 180 }, { scale: 1, opacity: 1, rotation: 180, duration: 0.4, ease: "back.out(1.7)" }, 1.8);
+  // "útil y seguro" ≈ 3.3s
+  tl.fromTo("#s7 .ok", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.18 }, 2.7);
+
+  window.__timelines["s7"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

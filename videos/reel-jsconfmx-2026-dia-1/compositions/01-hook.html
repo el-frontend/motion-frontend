@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s1 { position: absolute; inset: 0; background: #000000; overflow: hidden; }
+#s1 .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#s1 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s1 .ln > span { display: block; }
+#s1 .panel { position: absolute; inset: 0; transform: skewX(20deg); }
+#s1 .txt { position: relative; }
+#s1 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s1 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; line-height: 0.95; color: #ffffff; white-space: nowrap; }
+#s1 .hook { position: absolute; left: 7cqw; right: 7cqw; top: 62cqh; padding: 3.2cqw 3cqw 4cqw; text-align: center; }
+#s1 .hook .panel, #s1 .hook .ln > span { background: #000000; }
+#s1 .hook .lbl { font-size: 4.2cqw; margin-bottom: 1.2cqw; }
+#s1 .hook .ttl { font-size: 10.4cqw; }
+#s1 .chap { position: absolute; left: 12cqw; top: 70.6cqh; padding: 2.2cqw 6cqw 2.6cqw 5cqw; }
+#s1 .chap .panel, #s1 .chap .ln > span { background: #002323; }
+#s1 .chap .ttl { font-size: 9.4cqw; text-transform: uppercase; }
+#s1 .chap .lbl { font-size: 3.3cqw; margin-top: 0.8cqw; }
+      </style>
+      <div id="root" data-composition-id="s1" data-duration="3.74">
+        <div id="s1">
+          <video id="s1-m0" class="clip shot" src="assets/clips/c3497.mp4" data-start="0.00" data-duration="0.96" data-media-start="10.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <img id="s1-m1" class="clip shot" src="assets/fotos/f3381.jpg" data-start="0.96" data-duration="0.92" data-track-index="0" alt="" data-layout-allow-overflow />
+          <video id="s1-m2" class="clip shot" src="assets/clips/c3491.mp4" data-start="1.89" data-duration="0.93" data-media-start="12.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s1-m3" class="clip shot" src="assets/clips/c3512.mp4" data-start="2.81" data-duration="0.92" data-media-start="3.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          
+<div id="s1-card" class="hook" data-layout-allow-occlusion data-layout-allow-overflow>
+  <div class="panel"></div>
+  <div class="txt">
+    <div class="lbl"><span class="ln"><span>Día 1 · 29 oct</span></span></div>
+    <div class="ttl"><span class="ln"><span>JSConf MX 2026</span></span></div>
+  </div>
+</div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s1-m0", { scale: 1.0 }, { scale: 1.07, duration: 0.96, ease: "none" }, 0.00);
+  tl.fromTo("#s1-m1", { objectPosition: "80% 50%", scale: 1.04 }, { objectPosition: "20% 50%", scale: 1.04, duration: 0.92, ease: "none" }, 0.96);
+  tl.fromTo("#s1-m2", { scale: 1.0 }, { scale: 1.07, duration: 0.93, ease: "none" }, 1.89);
+  tl.fromTo("#s1-m3", { scale: 1.0 }, { scale: 1.07, duration: 0.92, ease: "none" }, 2.81);
+  tl.fromTo("#s1-card .panel", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.05);
+  tl.fromTo("#s1-card .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.12);
+  tl.fromTo("#s1-card .lbl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.3);
+  window.__timelines["s1"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s6 { position: absolute; inset: 0; background: #000000; overflow: hidden; }
+#s6 .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#s6 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s6 .ln > span { display: block; }
+#s6 .panel { position: absolute; inset: 0; transform: skewX(20deg); }
+#s6 .txt { position: relative; }
+#s6 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s6 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; line-height: 0.95; color: #ffffff; white-space: nowrap; }
+#s6 .hook { position: absolute; left: 7cqw; right: 7cqw; top: 62cqh; padding: 3.2cqw 3cqw 4cqw; text-align: center; }
+#s6 .hook .panel, #s6 .hook .ln > span { background: #000000; }
+#s6 .hook .lbl { font-size: 4.2cqw; margin-bottom: 1.2cqw; }
+#s6 .hook .ttl { font-size: 10.4cqw; }
+#s6 .chap { position: absolute; left: 12cqw; top: 70.6cqh; padding: 2.2cqw 6cqw 2.6cqw 5cqw; }
+#s6 .chap .panel, #s6 .chap .ln > span { background: #002323; }
+#s6 .chap .ttl { font-size: 9.4cqw; text-transform: uppercase; }
+#s6 .chap .lbl { font-size: 3.3cqw; margin-top: 0.8cqw; }
+      </style>
+      <div id="root" data-composition-id="s6" data-duration="6.91">
+        <div id="s6">
+          <video id="s6-m0" class="clip shot" src="assets/clips/c3455.mp4" data-start="0.00" data-duration="1.37" data-media-start="2.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s6-m1" class="clip shot" src="assets/clips/c3457.mp4" data-start="1.37" data-duration="1.39" data-media-start="1.00" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s6-m2" class="clip shot" src="assets/clips/c3455.mp4" data-start="2.76" data-duration="1.39" data-media-start="5.50" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <video id="s6-m3" class="clip shot" src="assets/clips/c3457.mp4" data-start="4.15" data-duration="1.39" data-media-start="5.50" data-track-index="0" muted playsinline data-layout-allow-overflow></video>
+          <img id="s6-m4" class="clip shot" src="assets/fotos/f3453.jpg" data-start="5.54" data-duration="1.37" data-track-index="0" alt="" data-layout-allow-overflow />
+          
+<div id="s6-card" class="chap" data-layout-allow-occlusion data-layout-allow-overflow>
+  <div class="panel"></div>
+  <div class="txt">
+    <div class="ttl"><span class="ln"><span>Workshops</span></span></div>
+    <div class="lbl"><span class="ln"><span>manos al teclado</span></span></div>
+  </div>
+</div>
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s6-m0", { scale: 1.0 }, { scale: 1.07, duration: 1.37, ease: "none" }, 0.00);
+  tl.fromTo("#s6-m1", { scale: 1.0 }, { scale: 1.07, duration: 1.39, ease: "none" }, 1.37);
+  tl.fromTo("#s6-m2", { scale: 1.0 }, { scale: 1.07, duration: 1.39, ease: "none" }, 2.76);
+  tl.fromTo("#s6-m3", { scale: 1.0 }, { scale: 1.07, duration: 1.39, ease: "none" }, 4.15);
+  tl.fromTo("#s6-m4", { objectPosition: "20% 50%", scale: 1.04 }, { objectPosition: "80% 50%", scale: 1.04, duration: 1.37, ease: "none" }, 5.54);
+  tl.fromTo("#s6-card .panel", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.15);
+  tl.fromTo("#s6-card .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.25);
+  tl.fromTo("#s6-card .lbl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out" }, 0.4);
+  window.__timelines["s6"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

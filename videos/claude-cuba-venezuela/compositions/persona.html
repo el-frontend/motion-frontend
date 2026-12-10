@@ -1,0 +1,26 @@
+<template>
+  <div id="escena-persona" class="capa" data-composition-id="persona" data-width="1080" data-height="1920">
+    <p id="cc-11" class="clip caption subtitulo" data-start="0.1" data-duration="2.2" data-track-index="2"><span>Anthropic explica cómo</span></p>
+    <p id="cc-12" class="clip caption subtitulo" data-start="2.3" data-duration="1.6" data-track-index="2"><span>verificar la identidad.</span></p>
+    <p id="cc-13" class="clip caption subtitulo" data-start="4" data-duration="2.766667" data-track-index="2"><span>Para eso utilizan el servicio de Persona.</span></p>
+    <p id="cc-14" class="clip caption subtitulo" data-start="6.9" data-duration="1.6" data-track-index="2"><span>Persona puede pedirte</span></p>
+    <p id="cc-15" class="clip caption subtitulo" data-start="8.5" data-duration="1.6" data-track-index="2"><span>un documento físico con foto,</span></p>
+    <p id="cc-16" class="clip caption subtitulo" data-start="10.3" data-duration="1.566667" data-track-index="2"><span>una selfie en vivo.</span></p>
+    <p id="cc-17" class="clip caption subtitulo" data-start="11.966667" data-duration="2.633333" data-track-index="2"><span>Y su política de este 12 de noviembre</span></p>
+    <p id="cc-18" class="clip caption subtitulo" data-start="14.6" data-duration="2.866667" data-track-index="2"><span>deja fuera a Cuba y a Venezuela.</span></p>
+    <section id="persona-paso-1" class="clip evidencia" data-start="4.4" data-duration="2.433333" data-track-index="1"><p class="fuente">Persona · Ejemplo de verificación</p><h2>Verificación de identidad</h2><img class="persona-pantallas" src="assets/persona/seleccion.png" alt="Selección de un documento de identidad"><p class="fuente-pie">Centro de ayuda de Persona · Microsoft Entra ID</p></section>
+    <section id="persona-paso-2" class="clip evidencia" data-start="6.833333" data-duration="3.433333" data-track-index="1"><p class="fuente">Persona · Ejemplo de verificación</p><h2>Documento con foto</h2><img class="persona-pantallas" src="assets/persona/captura.png" alt="Ejemplo de captura del documento"><p class="fuente-pie">Centro de ayuda de Persona · Microsoft Entra ID</p></section>
+    <section id="persona-paso-3" class="clip evidencia" data-start="10.266667" data-duration="1.633333" data-track-index="1"><p class="fuente">Persona · Ejemplo de verificación</p><h2>Selfie en vivo</h2><img class="persona-pantallas" src="assets/persona/selfie.png" alt="Instrucciones y pantalla de captura de selfie"><p class="fuente-pie">Centro de ayuda de Persona · Microsoft Entra ID</p></section>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-persona .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      window.__timelines["persona"] = tl;
+    })();
+  </script>
+</template>

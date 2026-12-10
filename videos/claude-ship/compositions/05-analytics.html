@@ -1,0 +1,30 @@
+<template>
+  <div id="analytics" data-composition-id="analytics" data-width="1080" data-height="1920">
+    <section class="launch case">
+      <div class="art case-field" aria-hidden="true"><div class="lower"></div><div class="angle"></div></div>
+      <div class="content">
+        <header class="heading">
+          <p class="micro eyebrow">Caso de Anthropic</p>
+          <h2 class="launch-title">Analytics API</h2>
+          <p class="launch-subtitle">Una aclaración en la documentación</p>
+        </header>
+        <section class="panel">
+          <ol class="case-steps">
+            <li class="case-step opened"><span class="rail-dot" aria-hidden="true"></span><p class="label">PR abierto por Claude Tag</p></li>
+            <li class="case-step human"><span class="rail-dot" aria-hidden="true"></span><p class="label">Visto bueno humano</p></li>
+            <li class="case-step merged"><i class="check-icon" aria-hidden="true"></i><p class="label">Integrado esa noche</p></li>
+          </ol>
+        </section>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("analytics", ({ beat, reveal }) => {
+      reveal(".heading", 0.06);
+      reveal(".panel", 0.31, { y: 40, duration: 0.43 });
+      reveal(".case-step.opened", beat.opened, { x: -24, y: 0 });
+      reveal(".case-step.human", beat.human, { x: -24, y: 0 });
+      reveal(".case-step.merged", beat.merged, { x: -24, y: 0 });
+    });
+  </script>
+</template>

@@ -1,0 +1,40 @@
+{
+  "scene_starts": [
+    0,
+    3.9,
+    5.98,
+    9.58,
+    14.62,
+    24.38,
+    28.86,
+    31.58,
+    35.1,
+    38.22,
+    43.5,
+    47.46,
+    50.18
+  ],
+  "outro_start": 59.84,
+  "total_duration": 63.866667,
+  "audio_duration": 61.6,
+  "method": "ElevenLabs Scribe word timestamps; cuts 0.10 seconds before phrase starts",
+  "phrases": [
+    "inicio",
+    "Internet es",
+    "conectadas por cables",
+    "Para encontrar",
+    "Tú escribes",
+    "Los datos no",
+    "con información de origen",
+    "Los routers",
+    "Los paquetes pueden",
+    "Parte de ese recorrido",
+    "Cuando se usa",
+    "y permite recuperar",
+    "Tu dispositivo recibe"
+  ],
+  "voice": "Andrés - Warm, Natural and Rich",
+  "voice_id": "DSdlEedAFtYunEIv8tqh",
+  "model": "eleven_v4",
+  "take": 2
+}

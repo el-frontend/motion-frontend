@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><body><template><style>
+@font-face{font-family:"Saira Semi Condensed";font-weight:700;src:url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2")}
+@font-face{font-family:"Saira Semi Condensed";font-weight:800;src:url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2")}
+@font-face{font-family:"Saira";font-weight:400 500;src:url("assets/brand/fonts/Saira-variable.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;src:url("assets/brand/fonts/JetBrainsMono-Regular.woff2") format("woff2")}
+
+*{box-sizing:border-box}
+#root{position:absolute;inset:0;container-type:size;overflow:hidden}
+#i08-content{position:absolute;inset:0;background:#002323;overflow:hidden;color:#FFFFFF;font-family:"Saira",sans-serif}
+#i08-content .slant{position:absolute;width:230px;height:2400px;top:-200px;left:780px;background:#000000;transform:skewX(20deg)}
+#i08-content .slant.second{left:-300px;width:300px;opacity:.65}
+#i08-content .eyebrow{position:absolute;left:90px;top:294px;font:700 32px "Saira Semi Condensed";letter-spacing:5px;color:#B98CFF}
+#i08-content .brand{position:absolute;right:90px;top:298px;font:700 28px "Saira Semi Condensed";letter-spacing:2px;color:#8FA3A3}
+#i08-content h1{position:absolute;left:90px;right:75px;top:363px;margin:0;font:800 124px/.98 "Saira Semi Condensed";letter-spacing:-1.2px}
+#i08-content .mask{display:block;overflow:hidden;padding-bottom:20px;margin-bottom:-20px}
+#i08-content .mask>span{display:block}
+#i08-content .subtitle{position:absolute;left:94px;right:90px;top:656px;margin:0;font-size:40px;line-height:1.25;color:#B98CFF}
+#i08-content .visual{position:absolute;left:90px;top:770px;width:900px;height:600px}
+#i08-content .diagram{display:block;width:900px;height:600px;font-family:"Saira",sans-serif}
+#i08-content .note{position:absolute;left:94px;right:90px;top:1396px;font-size:32px;line-height:1.3;color:#8FA3A3}
+#i08-content .steps{position:absolute;left:94px;right:90px;top:1480px;display:flex;gap:34px;font:700 26px "Saira Semi Condensed";letter-spacing:2px;color:#8FA3A3}
+#i08-content .steps .selected{color:#B98CFF;border-bottom:5px solid #9641FA;padding-bottom:10px}
+#i08-content .codebox{position:absolute;top:15px;left:0;width:900px;padding:32px 30px 42px;background:#000000;border:3px solid #B98CFF;border-radius:8px}
+#i08-content .code-label{font:700 27px "Saira Semi Condensed";letter-spacing:3px;color:#B98CFF;margin-bottom:34px}
+#i08-content .code-row{font:42px/1.75 "JetBrains Mono",monospace;white-space:pre;display:flex;gap:22px}
+#i08-content .code-row.active{color:#B98CFF;background:#002323}
+#i08-content .line-no{font-size:24px;color:#8FA3A3;width:38px;flex-shrink:0;line-height:3}
+#i08-content .code-type{display:block;overflow:hidden}
+</style>
+<div id="root" data-composition-id="i08" data-duration="5"><div id="i08-content"><div class="slant" data-layout-allow-overflow></div><div class="slant second" data-layout-allow-overflow></div><div class="eyebrow">PASO 4 · RUTAS</div><div class="brand">EL FRONTEND</div><h1><span class="mask"><span>De red</span></span><span class="mask"><span>en red.</span></span></h1><p class="subtitle">Los routers pasan el paquete al siguiente salto.</p><div class="visual"><svg class="diagram" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><path d="M90 300L300 100" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M90 300L300 475" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M300 100L570 130" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M300 475L570 460" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M300 100L570 460" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M570 130L810 300" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M570 460L810 300" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><path d="M570 130L570 460" stroke="#8FA3A3" stroke-width="4" fill="none" class="netline"/><g class="node"><rect x="20" y="130" width="140" height="340" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="90" y="80" fill="#B98CFF" font-size="34" font-weight="500" text-anchor="middle" class="">TÚ</text></g><g class="node"><rect x="265" y="72" width="70" height="56" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><path d="M280 92L320 92" stroke="#B98CFF" stroke-width="3" fill="none" class=""/><path d="M280 108L320 108" stroke="#B98CFF" stroke-width="3" fill="none" class=""/></g><g class="node"><rect x="265" y="447" width="70" height="56" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><path d="M280 467L320 467" stroke="#B98CFF" stroke-width="3" fill="none" class=""/><path d="M280 483L320 483" stroke="#B98CFF" stroke-width="3" fill="none" class=""/></g><g class="node"><rect x="535" y="102" width="70" height="56" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><path d="M550 122L590 122" stroke="#B98CFF" stroke-width="3" fill="none" class=""/><path d="M550 138L590 138" stroke="#B98CFF" stroke-width="3" fill="none" class=""/></g><g class="node"><rect x="535" y="432" width="70" height="56" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><path d="M550 452L590 452" stroke="#B98CFF" stroke-width="3" fill="none" class=""/><path d="M550 468L590 468" stroke="#B98CFF" stroke-width="3" fill="none" class=""/></g><g class="node"><rect x="740" y="130" width="140" height="340" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="810" y="80" fill="#B98CFF" font-size="34" font-weight="500" text-anchor="middle" class="">WEB</text></g><g class="packet route-p1"><rect x="42" y="260" width="96" height="80" rx="4" fill="#9641FA" stroke="#B98CFF" stroke-width="3" class=""/><text x="90" y="315" fill="#FFFFFF" font-size="46" font-weight="800" text-anchor="middle" class="">1</text></g></svg></div><div class="note">Routers y distancias ilustrativos.</div><div class="steps"><span class="">IP</span><span class="">DNS</span><span class="">PAQUETES</span><span class="selected">RUTAS</span><span class="">TCP</span></div></div></div>
+<script>{
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#i08-content .eyebrow",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.4,ease:"expo.out"},.06);
+tl.fromTo("#i08-content .mask>span",{yPercent:120},{yPercent:0,duration:.4,stagger:.05,ease:"expo.out"},.1);
+tl.fromTo("#i08-content .subtitle",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.4,ease:"expo.out"},.28);
+tl.fromTo("#i08-content .visual",{x:20,y:55,opacity:0},{x:0,y:0,opacity:1,duration:.6,ease:"expo.out"},.25);
+tl.fromTo("#i08-content .note",{opacity:0},{opacity:1,duration:.3,ease:"expo.out"},.7);
+tl.fromTo("#i08-content .slant",{x:24},{x:-8,duration:5,ease:"none"},0);
+document.querySelectorAll("#i08-content .draw").forEach((p,i)=>{const len=p.getTotalLength();tl.fromTo(p,{strokeDasharray:len,strokeDashoffset:len},{strokeDashoffset:0,duration:.65,ease:"expo.out"},.6+i*.08);});
+if(document.querySelector("#i08-content .code-type")){tl.fromTo("#i08-content .code-type",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:.6,stagger:.12,ease:"none"},.65);}
+tl.fromTo("#i08-content .route-p1",{x:0,y:0},{x:210,y:-200,duration:.6,ease:"power4.inOut"},1);tl.to("#i08-content .route-p1",{x:480,y:-170,duration:.7,ease:"power4.inOut"},1.8);tl.to("#i08-content .route-p1",{x:720,y:-90,duration:.6,ease:"power4.inOut"},2.7);
+window.__timelines["i08"]=tl;}</script></template></body></html>

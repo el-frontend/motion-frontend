@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s3 { position: absolute; inset: 0; background: #000000; }
+#s3 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s3 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 15cqh; }
+#s3 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s3 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 13cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s3 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.4cqw; line-height: 1.2; color: #ffffff; margin-top: 2.4cqw; }
+#s3 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s3 .ln > span { display: block; }
+#s3 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s3 .chip { position: relative; padding: 1.4cqw 3.2cqw; font-family: "JetBrains Mono"; font-size: 5.4cqw; color: #ffffff; white-space: nowrap; }
+#s3 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s3 .chip .ctx { position: relative; display: block; }
+#s3 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 2.8cqw; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa3a3; }
+
+#s3 .tk { min-width: 22cqw; text-align: center; }
+#s3 .tk .fb { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #b98cff; }
+#s3-sent { position: absolute; left: 0; right: 0; top: 58cqh; text-align: center; font-family: "Saira"; font-weight: 500; font-size: 8cqw; color: #ffffff; }
+#s3-note { position: absolute; left: 6cqw; right: 6cqw; top: 73cqh; text-align: center; }
+#s3-ex { position: absolute; right: 6cqw; top: 49cqh; color: #b98cff; }
+
+      </style>
+      <div id="root" data-composition-id="s3" data-duration="6.50">
+        <div id="s3">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="hd"><div class="lbl">Paso 1 · 5</div><h1 class="ttl"><span class="ln"><span>Tokenización</span></span></h1><p class="sub"><span class="ln"><span>No lee palabras.</span></span><span class="ln"><span>Lee números.</span></span></p></div>
+<div id="s3-sent">“Hola, ¿cómo estás?”</div>
+<div class="pos" style="left:22cqw; top:56cqh"><div class="chip tk"><i class="cbg"></i><span class="ctx fa">Hola</span><span class="ctx fb">15496</span></div></div><div class="pos" style="left:50cqw; top:56cqh"><div class="chip tk"><i class="cbg"></i><span class="ctx fa">,</span><span class="ctx fb">11</span></div></div><div class="pos" style="left:78cqw; top:56cqh"><div class="chip tk"><i class="cbg"></i><span class="ctx fa">¿</span><span class="ctx fb">1222</span></div></div><div class="pos" style="left:22cqw; top:66cqh"><div class="chip tk"><i class="cbg"></i><span class="ctx fa">cómo</span><span class="ctx fb">41233</span></div></div><div class="pos" style="left:50cqw; top:66cqh"><div class="chip tk"><i class="cbg"></i><span class="ctx fa">estás</span><span class="ctx fb">30422</span></div></div><div class="pos" style="left:78cqw; top:66cqh"><div class="chip tk"><i class="cbg"></i><span class="ctx fa">?</span><span class="ctx fb">30</span></div></div>
+<div id="s3-note" class="tag">token = palabra, trozo o signo</div>
+<div id="s3-ex" class="tag">ejemplo</div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s3 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s3 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s3 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.20);
+  tl.fromTo("#s3 .sub .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.05 }, 0.50);
+  tl.fromTo("#s3-sent", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.5);
+  // "tu texto se parte en tokens" ≈ 0.9s
+  tl.to("#s3-sent", { opacity: 0, scale: 0.9, duration: 0.25, ease: "power3.in" }, 1.0);
+  tl.fromTo("#s3 .tk", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.08 }, 1.15);
+  tl.fromTo("#s3-note", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 1.8);
+  // "cada token se convierte en un número" ≈ 2.2s → cada chip se voltea
+  tl.fromTo("#s3 .tk .fb", { rotationX: -90, opacity: 0 }, { rotationX: -90, opacity: 0, duration: 0.01 }, 0);
+  tl.to("#s3 .tk .fa", { rotationX: 90, opacity: 0, duration: 0.15, ease: "power3.in", stagger: 0.22 }, 2.6);
+  tl.to("#s3 .tk .fb", { rotationX: 0, opacity: 1, duration: 0.3, ease: "expo.out", stagger: 0.22 }, 2.75);
+  tl.fromTo("#s3-ex", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power3.out" }, 3.2);
+
+  window.__timelines["s3"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

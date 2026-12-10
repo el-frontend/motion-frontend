@@ -1,0 +1,52 @@
+{
+  "provider": "ElevenLabs",
+  "model_id": "eleven_v4",
+  "voice_id": "LqnEYgJLHSN1Z5tioaXr",
+  "voice_name": "Carlos Chao · clonada",
+  "direction_tags": [
+    "strong Cuban accent",
+    "conversational"
+  ],
+  "direction_approved": true,
+  "flow_id": "9FXdekDwheOlk0Fi8PgD",
+  "takes_policy": "Primera toma completa de cada escena; sin cambios de velocidad",
+  "assets": [
+    {
+      "slug": "01-hook",
+      "id": "cnKZ2u1Rbc95KY2ZLpWj",
+      "duration": 3.76,
+      "audio": "assets/vo/01-hook.mp3"
+    },
+    {
+      "slug": "02-qwen",
+      "id": "IWCZzWITX6nGn88nQWqu",
+      "duration": 10.48,
+      "audio": "assets/vo/02-qwen.mp3"
+    },
+    {
+      "slug": "03-llama",
+      "id": "VZGi4EJ7nSkN5gQTyBdT",
+      "duration": 9.04,
+      "audio": "assets/vo/03-llama.mp3"
+    },
+    {
+      "slug": "04-datasette",
+      "id": "EfdDaK6ZO9HVdG4LFxBT",
+      "duration": 8.64,
+      "audio": "assets/vo/04-datasette.mp3"
+    },
+    {
+      "slug": "05-cloudflare",
+      "id": "rI5ERY9L8LsaAf8yzwud",
+      "duration": 9.68,
+      "audio": "assets/vo/05-cloudflare.mp3"
+    },
+    {
+      "slug": "06-cierre",
+      "id": "0QVjuWTXkPjmb461dukO",
+      "duration": 3.44,
+      "audio": "assets/vo/06-cierre.mp3"
+    }
+  ],
+  "pronunciation": "Inteligencia artificial al día; no pronunciar IA junto a al día."
+}

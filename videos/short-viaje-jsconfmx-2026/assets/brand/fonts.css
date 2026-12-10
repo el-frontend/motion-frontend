@@ -1,0 +1,5 @@
+/* El Frontend — fuentes locales (OFL). Rutas relativas a assets/brand/. */
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 500; font-style: normal; src: url("./fonts/SairaSemiCondensed-500.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; font-style: normal; src: url("./fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; font-style: normal; src: url("./fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; font-style: normal; src: url("./fonts/Saira-variable.woff2") format("woff2"); }

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000000; }
+      #root { width: 100%; height: 100%; position: relative; background: #000000; container-type: size; overflow: hidden; }
+      /* reloj: play-card morada con sombra dura petróleo, sobre el panel de capítulo */
+      #clock { position: absolute; left: 6cqw; top: 61.6cqh; width: 40cqw; height: 9cqh; z-index: 20; transform-origin: 30% 60%; }
+      #clock-face { position: absolute; inset: 0; background: #9641fa; border-radius: 1.4cqw; transform: skewX(20deg); }
+      #clock-txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+        font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 13cqw; line-height: 1; color: #ffffff; letter-spacing: -0.01em; }
+      #clock .dg { display: inline-block; height: 1em; overflow: hidden; }
+      #clock .strip { display: block; }
+      #clock .strip b { display: block; height: 1em; font-weight: 800; text-align: center; background: #9641fa; }
+      /* slant wipe: cubre el frame entero en su punto medio */
+      #wipe { position: absolute; top: -5cqh; height: 110cqh; left: -50cqw; width: 200cqw; background: #9641fa; transform: skewX(20deg); z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="58.495" data-width="1080" data-height="1920">
+      <div id="h-s1" class="clip" data-composition-id="s1" data-composition-src="compositions/01-hook.html" data-start="0.00" data-duration="3.73" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s2" class="clip" data-composition-id="s2" data-composition-src="compositions/02-llegada.html" data-start="3.73" data-duration="5.54" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s3" class="clip" data-composition-id="s3" data-composition-src="compositions/03-venue.html" data-start="9.28" data-duration="5.54" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s4" class="clip" data-composition-id="s4" data-composition-src="compositions/04-arranca.html" data-start="14.81" data-duration="7.38" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s5" class="clip" data-composition-id="s5" data-composition-src="compositions/05-charlas.html" data-start="22.20" data-duration="6.93" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s6" class="clip" data-composition-id="s6" data-composition-src="compositions/06-workshops.html" data-start="29.12" data-duration="6.91" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s7" class="clip" data-composition-id="s7" data-composition-src="compositions/07-pausa.html" data-start="36.03" data-duration="6.93" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s8" class="clip" data-composition-id="s8" data-composition-src="compositions/08-tarde.html" data-start="42.97" data-duration="7.39" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="h-s9" class="clip" data-composition-id="s9" data-composition-src="compositions/09-cierre.html" data-start="50.35" data-duration="4.14" data-track-index="1" data-width="1080" data-height="1920"></div>
+      <div id="clock" class="clip" data-start="3.73" data-duration="50.76" data-track-index="5">
+        <div id="clock-face"></div><div id="clock-txt" data-layout-allow-occlusion data-layout-allow-overflow><span class="dg"><span class="strip" id="dg0"><b>0</b><b>1</b></span></span><span class="dg"><span class="strip" id="dg1"><b>9</b><b>0</b><b>1</b><b>2</b><b>7</b><b>8</b></span></span><span class="dg"><span class="strip" id="dg2"><b>:</b></span></span><span class="dg"><span class="strip" id="dg3"><b>1</b><b>5</b><b>1</b><b>0</b><b>1</b><b>5</b><b>2</b></span></span><span class="dg"><span class="strip" id="dg4"><b>0</b><b>1</b><b>2</b><b>5</b><b>9</b><b>1</b><b>4</b><b>9</b></span></span></div>
+      </div>
+      <div id="h-bg-out" class="clip" data-composition-id="ef-bg-slants" data-composition-src="assets/brand/blocks/bg-slants.html"
+           data-start="54.495" data-duration="4.00" data-track-index="2" data-width="1080" data-height="1920"></div>
+      <div id="h-logo" class="clip" data-composition-id="ef-logo-sting" data-composition-src="assets/brand/blocks/logo-sting.html"
+           data-start="54.495" data-duration="4.00" data-track-index="3" data-width="1080" data-height="1920"></div>
+      <div id="h-cta" class="clip" data-composition-id="ef-cta-subscribe" data-composition-src="assets/brand/blocks/cta-subscribe.html"
+           data-variable-values='{"label":"Sígueme","done":"Siguiendo"}'
+           data-start="55.29" data-duration="3.20" data-track-index="4" data-width="1080" data-height="1920"></div>
+      <div id="wipe" class="clip" data-start="0" data-duration="58.495" data-track-index="9" data-layout-allow-overflow></div>
+      <audio id="vo01" src="assets/vo/01.mp3" data-start="0.10" data-duration="3.09" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo02" src="assets/vo/02.mp3" data-start="3.98" data-duration="3.83" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo03" src="assets/vo/03.mp3" data-start="9.53" data-duration="2.89" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo04" src="assets/vo/04.mp3" data-start="15.06" data-duration="3.89" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo05" src="assets/vo/05.mp3" data-start="22.45" data-duration="2.75" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo06" src="assets/vo/06.mp3" data-start="29.38" data-duration="4.00" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo07" src="assets/vo/07.mp3" data-start="36.28" data-duration="6.35" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo08" src="assets/vo/08.mp3" data-start="43.22" data-duration="2.60" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo09" src="assets/vo/09.mp3" data-start="50.60" data-duration="3.50" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo10" src="assets/vo/10.mp3" data-start="54.74" data-duration="1.75" data-track-index="11" data-volume="1"></audio>
+      <audio id="music" src="musica.mp3" data-start="0" data-duration="58.495" data-track-index="12" data-volume="1" data-timeline-role="music" data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0.0,"v":0.18},{"t":0.1,"v":0.18},{"t":3.19,"v":0.18},{"t":3.34,"v":0.5},{"t":3.835,"v":0.5},{"t":3.985,"v":0.18},{"t":7.815,"v":0.18},{"t":7.965,"v":0.5},{"t":9.375,"v":0.5},{"t":9.525,"v":0.18},{"t":12.415,"v":0.18},{"t":12.565,"v":0.5},{"t":14.915,"v":0.5},{"t":15.065,"v":0.18},{"t":18.955,"v":0.18},{"t":19.105,"v":0.5},{"t":22.295,"v":0.5},{"t":22.445,"v":0.18},{"t":25.195,"v":0.18},{"t":25.345,"v":0.5},{"t":29.225,"v":0.5},{"t":29.375,"v":0.18},{"t":33.375,"v":0.18},{"t":33.525,"v":0.5},{"t":36.135,"v":0.5},{"t":36.285,"v":0.18},{"t":42.635,"v":0.18},{"t":42.785,"v":0.5},{"t":43.065,"v":0.5},{"t":43.215,"v":0.18},{"t":45.815,"v":0.18},{"t":45.965,"v":0.5},{"t":50.455,"v":0.5},{"t":50.605,"v":0.18},{"t":54.105,"v":0.18},{"t":54.255,"v":0.5},{"t":54.595,"v":0.5},{"t":54.745,"v":0.18},{"t":56.495,"v":0.18},{"t":56.645,"v":0.5},{"t":57.295,"v":0.5},{"t":58.495,"v":0.0}]}]}'></audio>
+    </div>
+    <script>
+  const tl = gsap.timeline({ paused: true });
+  gsap.set("#wipe", { xPercent: -100 });
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 3.28);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 8.83);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 14.37);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 21.75);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 28.68);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 35.58);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 42.52);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 49.90);
+  tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut", immediateRender: false }, 54.04);
+  tl.fromTo("#clock", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 3.78);
+  tl.fromTo("#clock-face", { boxShadow: "0px 0px 0px #002323" }, { boxShadow: "14px 14px 0px #002323", duration: 0.2, ease: "power3.out" }, 4.04);
+  tl.to("#dg3", { yPercent: -14.2857, duration: 0.55, ease: "power4.inOut" }, 9.45);
+  tl.to("#dg4", { yPercent: -12.5000, duration: 0.55, ease: "power4.inOut" }, 9.49);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 9.78);
+  tl.to("#dg0", { yPercent: -50.0000, duration: 0.55, ease: "power4.inOut" }, 14.87);
+  tl.to("#dg1", { yPercent: -16.6667, duration: 0.55, ease: "power4.inOut" }, 14.90);
+  tl.to("#dg3", { yPercent: -28.5714, duration: 0.55, ease: "power4.inOut" }, 14.98);
+  tl.to("#dg4", { yPercent: -25.0000, duration: 0.55, ease: "power4.inOut" }, 15.03);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 15.31);
+  tl.to("#dg1", { yPercent: -33.3333, duration: 0.55, ease: "power4.inOut" }, 22.29);
+  tl.to("#dg3", { yPercent: -42.8571, duration: 0.55, ease: "power4.inOut" }, 22.37);
+  tl.to("#dg4", { yPercent: -37.5000, duration: 0.55, ease: "power4.inOut" }, 22.41);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 22.70);
+  tl.to("#dg1", { yPercent: -50.0000, duration: 0.55, ease: "power4.inOut" }, 29.21);
+  tl.to("#dg3", { yPercent: -57.1429, duration: 0.55, ease: "power4.inOut" }, 29.30);
+  tl.to("#dg4", { yPercent: -50.0000, duration: 0.55, ease: "power4.inOut" }, 29.34);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 29.62);
+  tl.to("#dg3", { yPercent: -71.4286, duration: 0.55, ease: "power4.inOut" }, 36.20);
+  tl.to("#dg4", { yPercent: -62.5000, duration: 0.55, ease: "power4.inOut" }, 36.24);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 36.53);
+  tl.to("#dg1", { yPercent: -66.6667, duration: 0.55, ease: "power4.inOut" }, 43.05);
+  tl.to("#dg3", { yPercent: -85.7143, duration: 0.55, ease: "power4.inOut" }, 43.13);
+  tl.to("#dg4", { yPercent: -75.0000, duration: 0.55, ease: "power4.inOut" }, 43.17);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 43.47);
+  tl.to("#dg1", { yPercent: -83.3333, duration: 0.55, ease: "power4.inOut" }, 50.44);
+  tl.to("#dg4", { yPercent: -87.5000, duration: 0.55, ease: "power4.inOut" }, 50.56);
+  tl.to("#clock", { scale: 1.08, duration: 0.12, ease: "power3.out", yoyo: true, repeat: 1 }, 50.85);
+  window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

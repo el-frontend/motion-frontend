@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><body><template><style>
+@font-face{font-family:"Saira Semi Condensed";font-weight:700;src:url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2")}
+@font-face{font-family:"Saira Semi Condensed";font-weight:800;src:url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2")}
+@font-face{font-family:"Saira";font-weight:400 500;src:url("assets/brand/fonts/Saira-variable.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;src:url("assets/brand/fonts/JetBrainsMono-Regular.woff2") format("woff2")}
+
+*{box-sizing:border-box}
+#root{position:absolute;inset:0;container-type:size;overflow:hidden}
+#h14-content{position:absolute;inset:0;background:#002323;overflow:hidden;color:#FFFFFF;font-family:"Saira",sans-serif}
+#h14-content .slant{position:absolute;width:230px;height:2400px;top:-200px;left:780px;background:#000000;transform:skewX(20deg)}
+#h14-content .slant.second{left:-300px;width:300px;opacity:.65}
+#h14-content .eyebrow{position:absolute;left:90px;top:294px;font:700 32px "Saira Semi Condensed";letter-spacing:5px;color:#B98CFF}
+#h14-content .brand{position:absolute;right:90px;top:298px;font:700 28px "Saira Semi Condensed";letter-spacing:2px;color:#8FA3A3}
+#h14-content h1{position:absolute;left:90px;right:75px;top:363px;margin:0;font:800 117px/.98 "Saira Semi Condensed";letter-spacing:-1.2px}
+#h14-content .mask{display:block;overflow:hidden;padding-bottom:20px;margin-bottom:-20px}
+#h14-content .mask>span{display:block}
+#h14-content .subtitle{position:absolute;left:94px;right:90px;top:656px;margin:0;font-size:40px;line-height:1.25;color:#B98CFF}
+#h14-content .visual{position:absolute;left:90px;top:770px;width:900px;height:600px}
+#h14-content .diagram{display:block;width:900px;height:600px;font-family:"Saira",sans-serif}
+#h14-content .note{position:absolute;left:94px;right:90px;top:1396px;font-size:32px;line-height:1.3;color:#8FA3A3}
+#h14-content .steps{position:absolute;left:94px;right:90px;top:1480px;display:flex;gap:34px;font:700 26px "Saira Semi Condensed";letter-spacing:2px;color:#8FA3A3}
+#h14-content .steps .selected{color:#B98CFF;border-bottom:5px solid #9641FA;padding-bottom:10px}
+#h14-content .codebox{position:absolute;top:15px;left:0;width:900px;padding:32px 30px 42px;background:#000000;border:3px solid #B98CFF;border-radius:8px}
+#h14-content .code-label{font:700 27px "Saira Semi Condensed";letter-spacing:3px;color:#B98CFF;margin-bottom:34px}
+#h14-content .code-row{font:42px/1.75 "JetBrains Mono",monospace;white-space:pre;display:flex;gap:22px}
+#h14-content .code-row.active{color:#B98CFF;background:#002323}
+#h14-content .line-no{font-size:24px;color:#8FA3A3;width:38px;flex-shrink:0;line-height:3}
+#h14-content .code-type{display:block;overflow:hidden}
+</style>
+<div id="root" data-composition-id="h14" data-duration="3"><div id="h14-content"><div class="slant" data-layout-allow-overflow></div><div class="slant second" data-layout-allow-overflow></div><div class="eyebrow">UNA PÁGINA · MUCHOS RECURSOS</div><div class="brand">EL FRONTEND</div><h1><span class="mask"><span>Una web.</span></span><span class="mask"><span>Muchos requests.</span></span></h1><p class="subtitle">Documento, estilos, scripts e imágenes.</p><div class="visual"><svg class="diagram" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="900" height="580" rx="8" fill="#002323" stroke="#B98CFF" stroke-width="3" class=""/><text x="40" y="65" fill="#B98CFF" font-size="34" font-weight="500" text-anchor="start" class="">NETWORK</text><g class="request-row"><text x="40" y="160" fill="#FFFFFF" font-size="44" font-weight="500" text-anchor="start" class="">index.html</text><text x="840" y="160" fill="#B98CFF" font-size="30" font-weight="500" text-anchor="end" class="">DOCUMENT</text><path d="M40 188L860 188" stroke="#8FA3A3" stroke-width="2" fill="none" class=""/></g><g class="request-row"><text x="40" y="270" fill="#FFFFFF" font-size="44" font-weight="500" text-anchor="start" class="">styles.css</text><text x="840" y="270" fill="#B98CFF" font-size="30" font-weight="500" text-anchor="end" class="">CSS</text><path d="M40 298L860 298" stroke="#8FA3A3" stroke-width="2" fill="none" class=""/></g><g class="request-row"><text x="40" y="380" fill="#FFFFFF" font-size="44" font-weight="500" text-anchor="start" class="">app.js</text><text x="840" y="380" fill="#B98CFF" font-size="30" font-weight="500" text-anchor="end" class="">SCRIPT</text><path d="M40 408L860 408" stroke="#8FA3A3" stroke-width="2" fill="none" class=""/></g><g class="request-row"><text x="40" y="490" fill="#FFFFFF" font-size="44" font-weight="500" text-anchor="start" class="">portada.jpg</text><text x="840" y="490" fill="#B98CFF" font-size="30" font-weight="500" text-anchor="end" class="">IMAGEN</text><path d="M40 518L860 518" stroke="#8FA3A3" stroke-width="2" fill="none" class=""/></g></svg></div><div class="note">Cada recurso puede requerir su propia petición.</div></div></div>
+<script>{
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#h14-content .eyebrow",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.4,ease:"expo.out"},.06);
+tl.fromTo("#h14-content .mask>span",{yPercent:120},{yPercent:0,duration:.4,stagger:.05,ease:"expo.out"},.1);
+tl.fromTo("#h14-content .subtitle",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.4,ease:"expo.out"},.28);
+tl.fromTo("#h14-content .visual",{x:20,y:55,opacity:0},{x:0,y:0,opacity:1,duration:.6,ease:"expo.out"},.25);
+tl.fromTo("#h14-content .note",{opacity:0},{opacity:1,duration:.3,ease:"expo.out"},.7);
+tl.fromTo("#h14-content .slant",{x:24},{x:-8,duration:3,ease:"none"},0);
+document.querySelectorAll("#h14-content .draw").forEach((p,i)=>{const len=p.getTotalLength();tl.fromTo(p,{strokeDasharray:len,strokeDashoffset:len},{strokeDashoffset:0,duration:.65,ease:"expo.out"},.6+i*.08);});
+if(document.querySelector("#h14-content .code-type")){tl.fromTo("#h14-content .code-type",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:.6,stagger:.12,ease:"none"},.65);}
+tl.fromTo("#h14-content .request-row",{x:15,y:40,opacity:0},{x:0,y:0,opacity:1,duration:.35,stagger:.2,ease:"expo.out"},.5);
+window.__timelines["h14"]=tl;}</script></template></body></html>

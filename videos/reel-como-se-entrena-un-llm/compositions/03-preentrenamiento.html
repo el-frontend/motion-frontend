@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s3 { position: absolute; inset: 0; background: #000000; }
+#s3 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s3 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s3 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s3 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s3 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s3 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s3 .ln > span { display: block; }
+#s3 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s3 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s3 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s3 .chip .ctx { position: relative; display: block; }
+#s3 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s3 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s3 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #002323; }
+#s3 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s3 .def span { position: relative; }
+#s3 .ico { color: #ffffff; }
+/* indicador de fase */
+#s3 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s3 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s3 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s3 .st span { position: relative; }
+#s3 .st.done { color: #b98cff; }
+#s3 .st.done .sbg { border-color: #b98cff; }
+#s3 .st.on { color: #ffffff; }
+#s3 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #002323; }
+
+#s3 .src { position: absolute; top: 40cqh; width: 26cqw; margin-left: -13cqw; display: flex; flex-direction: column; align-items: center; gap: 0.8cqh; }
+#s3 .src .ico { width: 14cqw; height: 14cqw; }
+#s3 .src span { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 4.4cqw; color: #ffffff; }
+#s3 .fw { position: absolute; left: 0; width: 100cqw; top: 53.5cqh; text-align: center; }
+#s3 .fw { font-family: "JetBrains Mono"; font-size: 4.4cqw; color: #b98cff; }
+#s3-llm { position: absolute; left: 24cqw; right: 24cqw; top: 64cqh; height: 9cqh; }
+#s3-llm-face { position: absolute; inset: 0; background: #9641fa; border-radius: 2.4cqw; transform: skewX(20deg); box-shadow: 0 0 0 #002323; }
+#s3-llm-txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 9cqw; color: #ffffff; }
+
+      </style>
+      <div id="root" data-composition-id="s3" data-duration="6.43">
+        <div id="s3">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          <div class="stp"><div class="st on"><i class="sbg"></i><span>1 · Leer</span></div><div class="st "><i class="sbg"></i><span>2 · Imitar</span></div><div class="st "><i class="sbg"></i><span>3 · Feedback</span></div></div><div class="hd"><div class="lbl">Fase 1 · Leer</div><h1 class="ttl"><span class="ln"><span>Preentrenamiento</span></span></h1><p class="sub"><span class="ln"><span>Lee billones de palabras</span></span></p></div>
+<div class="src" id="s3-src0" style="left:20cqw"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg><span>Internet</span></div><div class="src" id="s3-src1" style="left:50cqw"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="m19 2l-5 4.5v11l5-4.5zM6.5 5C4.55 5 2.45 5.4 1 6.5v14.66c0 .25.25.5.5.5c.1 0 .15-.07.25-.07c1.35-.65 3.3-1.09 4.75-1.09c1.95 0 4.05.4 5.5 1.5c1.35-.85 3.8-1.5 5.5-1.5c1.65 0 3.35.31 4.75 1.06c.1.05.15.03.25.03c.25 0 .5-.25.5-.5V6.5c-.6-.45-1.25-.75-2-1V19c-1.1-.35-2.3-.5-3.5-.5c-1.7 0-4.15.65-5.5 1.5V6.5C10.55 5.4 8.45 5 6.5 5"/></svg><span>Libros</span></div><div class="src" id="s3-src2" style="left:80cqw"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2a2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2a2 2 0 0 1-2-2V5h-2V3z"/></svg><span>Código</span></div>
+<span class="fw" id="s3-fw0">el</span><span class="fw" id="s3-fw1">gato</span><span class="fw" id="s3-fw2">def</span><span class="fw" id="s3-fw3">que</span><span class="fw" id="s3-fw4">París</span><span class="fw" id="s3-fw5">return</span><span class="fw" id="s3-fw6">la</span><span class="fw" id="s3-fw7">agua</span><span class="fw" id="s3-fw8">if</span><span class="fw" id="s3-fw9">rey</span><span class="fw" id="s3-fw10">de</span><span class="fw" id="s3-fw11">sol</span><span class="fw" id="s3-fw12">for</span><span class="fw" id="s3-fw13">mar</span>
+<div id="s3-llm"><div id="s3-llm-face"></div><div id="s3-llm-txt">LLM</div></div>
+<div id="s3-def" class="def" style="top:75cqh"><i class="dbg"></i><b>Aprende</b><span>gramática, datos y patrones del texto</span></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s3 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s3 .st", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.05);
+  tl.fromTo("#s3 .st.on", { scale: 1 }, { scale: 1.08, duration: 0.2, ease: "power3.out", yoyo: true, repeat: 1 }, 0.45);
+  tl.fromTo("#s3 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.fromTo("#s3 .ttl .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.06 }, 0.7);
+  tl.fromTo("#s3 .sub .ln > span", { yPercent: 120 }, { yPercent: 0, duration: 0.4, ease: "expo.out", stagger: 0.12 }, 2.25);
+  tl.fromTo("#s3 .src", { opacity: 0, scale: 0.6 }, { opacity: 0.35, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.1 }, 2.3);
+  tl.fromTo("#s3-llm", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 2.4);
+  tl.fromTo("#s3-llm-face", { boxShadow: "0px 0px 0px #002323" }, { boxShadow: "14px 14px 0px #002323", duration: 0.2, ease: "power3.out" }, 2.65);
+  tl.fromTo("#s3-fw0", { x: -324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 2.60);
+  tl.fromTo("#s3-fw1", { x: 0, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 2.79);
+  tl.fromTo("#s3-fw2", { x: 324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 2.98);
+  tl.fromTo("#s3-fw3", { x: -324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 3.17);
+  tl.fromTo("#s3-fw4", { x: 0, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 3.36);
+  tl.fromTo("#s3-fw5", { x: 324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 3.55);
+  tl.fromTo("#s3-fw6", { x: -324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 3.74);
+  tl.fromTo("#s3-fw7", { x: 0, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 3.93);
+  tl.fromTo("#s3-fw8", { x: 324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 4.12);
+  tl.fromTo("#s3-fw9", { x: -324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 4.31);
+  tl.fromTo("#s3-fw10", { x: 0, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 4.50);
+  tl.fromTo("#s3-fw11", { x: 324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 4.69);
+  tl.fromTo("#s3-fw12", { x: -324, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 4.88);
+  tl.fromTo("#s3-fw13", { x: 0, y: 0, opacity: 0, scale: 1 }, { keyframes: [{ opacity: 1, duration: 0.1 }, { x: 0, y: 230, scale: 0.5, duration: 0.8, ease: "power2.in" }, { opacity: 0, duration: 0.08 }] }, 5.07);
+  
+  // "internet, libros y código" → se encienden al nombrarlos
+  tl.to("#s3-src0", { opacity: 1, scale: 1.12, duration: 0.3, ease: "back.out(1.7)" }, 4.75);
+  tl.to("#s3-src1", { opacity: 1, scale: 1.12, duration: 0.3, ease: "back.out(1.7)" }, 5.2);
+  tl.to("#s3-src2", { opacity: 1, scale: 1.12, duration: 0.3, ease: "back.out(1.7)" }, 5.55);
+  tl.to("#s3-llm", { scale: 1.06, duration: 0.15, ease: "power3.out", yoyo: true, repeat: 5 }, 3.0);
+  tl.fromTo("#s3-def", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.6, ease: "expo.out" }, 5.75);
+
+  window.__timelines["s3"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

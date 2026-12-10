@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --paper: #f2f0eb;
+        --ink: #111111;
+        --red: #ff3b1f;
+        --mute: #6f6d69;
+        --rule: #d6d3cc;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; overflow: hidden; background: var(--paper); }
+      #root { width: 100%; height: 100%; position: relative; background: var(--paper); container-type: size; }
+
+      /* Capa 1 — retícula visible */
+      .grid { position: absolute; inset: 0; }
+      .grid .col { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--rule); transform-origin: top; }
+      .grid .row { position: absolute; left: 0; right: 0; height: 1px; background: var(--rule); transform-origin: left; }
+
+      .scene { position: absolute; inset: 0; padding: 4cqw; }
+      .label {
+        font-family: "IBM Plex Mono"; font-weight: 600; font-size: 0.9cqw;
+        letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute);
+      }
+      .index { position: absolute; top: 4cqw; left: 4cqw; }
+      .line { display: block; overflow: hidden; }
+      .line > span { display: block; }
+
+      /* Escena 1 */
+      #s1-title {
+        position: absolute; left: 4cqw; bottom: 9cqw;
+        font-family: "Archivo Black"; font-size: 9.5cqw; line-height: 0.9;
+        letter-spacing: -0.03em; text-transform: uppercase; color: var(--ink);
+      }
+      .key { position: relative; display: inline-block; }
+      #s1-bar {
+        position: absolute; left: 0; bottom: -0.6cqw; width: 100%; height: 0.5cqw;
+        background: var(--red); transform-origin: left;
+      }
+      #s1-body {
+        position: absolute; right: 4cqw; bottom: 9.6cqw; width: 26cqw;
+        font-family: "IBM Plex Mono"; font-size: 1.6cqw; line-height: 1.4; color: var(--ink);
+      }
+
+      /* Transición — red-block wipe */
+      #wipe { position: absolute; top: 0; bottom: 0; left: 0; width: 100%; background: var(--red); z-index: 10; }
+
+      /* Escena 2 */
+      #s2-stat {
+        position: absolute; left: 3cqw; top: 5cqw;
+        font-family: "Archivo Black"; font-size: 34cqw; line-height: 0.8;
+        letter-spacing: -0.05em; color: var(--red);
+      }
+      #s2-unit { position: absolute; left: 4cqw; bottom: 4cqw; }
+      #s2-head {
+        position: absolute; right: 4cqw; bottom: 4cqw; width: 56cqw;
+        font-family: "Archivo Black"; font-size: 5.2cqw; line-height: 0.95;
+        letter-spacing: -0.02em; color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8" data-width="1920" data-height="1080">
+      <div class="grid" id="grid">
+        <div class="col" style="left: 4cqw"></div>
+        <div class="col" style="left: 36cqw"></div>
+        <div class="col" style="left: 68cqw"></div>
+        <div class="col" style="left: 96cqw"></div>
+        <div class="row" style="top: 8cqh"></div>
+        <div class="row" style="top: 92cqh"></div>
+      </div>
+
+      <section id="s1" class="scene clip" data-start="0" data-duration="4.3" data-track-index="0">
+        <div class="label index" id="s1-index">01 / 02 — Manifiesto</div>
+        <h1 id="s1-title">
+          <span class="line"><span>El tipo</span></span>
+          <span class="line"><span>es la</span></span>
+          <span class="line"><span class="key">imagen<i id="s1-bar"></i></span></span>
+        </h1>
+        <p id="s1-body"><span class="line"><span>Palabras enormes, un solo rojo y una retícula que manda.</span></span></p>
+      </section>
+
+      <section id="s2" class="scene clip" data-start="4.3" data-duration="3.7" data-track-index="0">
+        <div class="label index" id="s2-index">02 / 02 — Formato</div>
+        <div id="s2-stat">0</div>
+        <div class="label" id="s2-unit">segundos de video</div>
+        <h2 id="s2-head">
+          <span class="line"><span>Un archivo HTML.</span></span>
+          <span class="line"><span>Un video.</span></span>
+        </h2>
+      </section>
+
+      <div id="wipe" class="clip" data-start="3.8" data-duration="1" data-track-index="1"></div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Retícula: se dibuja al abrir (columnas desde arriba, filas desde la izquierda)
+      tl.fromTo("#grid .col", { scaleY: 0 }, { scaleY: 1, duration: 0.9, ease: "power4.inOut", stagger: 0.05 }, 0.1);
+      tl.fromTo("#grid .row", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power4.inOut", stagger: 0.08 }, 0.2);
+
+      // Escena 1 — build
+      tl.fromTo("#s1-index", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.25, ease: "power2.out" }, 0.3);
+      tl.fromTo("#s1-title .line > span", { yPercent: 100 }, { yPercent: 0, duration: 0.45, ease: "expo.out", stagger: 0.06 }, 0.45);
+      tl.fromTo("#s1-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power4.out" }, 0.95);
+      tl.fromTo("#s1-body .line > span", { yPercent: 105 }, { yPercent: 0, duration: 0.9, ease: "expo.out" }, 1.15);
+      // breathe — quietud; resolve — salida por máscara antes del wipe
+      tl.to("#s1-title .line > span", { yPercent: -100, duration: 0.27, ease: "power3.in", stagger: 0.04 }, 3.55);
+      tl.to("#s1-body .line > span", { yPercent: -105, duration: 0.25, ease: "power3.in" }, 3.6);
+      tl.to("#s1-bar", { scaleX: 0, transformOrigin: "right", duration: 0.25, ease: "power3.in" }, 3.5);
+
+      // Transición: bloque rojo cruza el frame
+      tl.fromTo("#wipe", { xPercent: -100 }, { xPercent: 100, duration: 0.9, ease: "power4.inOut" }, 3.85);
+
+      // Escena 2
+      const count = { v: 0 };
+      const stat = document.getElementById("s2-stat");
+      tl.fromTo(count, { v: 0 }, {
+        v: 8, duration: 0.8, ease: "power4.out",
+        onUpdate: () => { stat.textContent = Math.round(count.v); },
+      }, 4.45);
+      tl.fromTo("#s2-stat", { scale: 0.92, transformOrigin: "0% 0%" }, { scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 4.45);
+      tl.fromTo("#s2-index", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 4.5);
+      tl.fromTo("#s2-unit", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 4.9);
+      tl.fromTo("#s2-head .line > span", { yPercent: 100 }, { yPercent: 0, duration: 0.45, ease: "expo.out", stagger: 0.12 }, 5.0);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

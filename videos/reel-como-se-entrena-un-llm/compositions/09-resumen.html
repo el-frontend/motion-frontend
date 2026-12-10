@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 700; src: url("assets/brand/fonts/SairaSemiCondensed-700.woff2") format("woff2"); }
+@font-face { font-family: "Saira Semi Condensed"; font-weight: 800; src: url("assets/brand/fonts/SairaSemiCondensed-800.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400 500; src: url("assets/brand/fonts/Saira-variable.woff2") format("woff2"); }
+
+#root { position: absolute; inset: 0; container-type: size; overflow: hidden; }
+#s9 { position: absolute; inset: 0; background: #000000; }
+#s9 .bgsl { position: absolute; top: -10cqh; height: 120cqh; background: #002323; transform: skewX(20deg); }
+#s9 .hd { position: absolute; left: 6cqw; right: 6cqw; top: 20.5cqh; }
+#s9 .lbl { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.16em; text-transform: uppercase; color: #b98cff; }
+#s9 .ttl { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 11cqw; line-height: 0.95; color: #ffffff; margin-top: 1.2cqw; }
+#s9 .sub { font-family: "Saira"; font-weight: 500; font-size: 5.2cqw; line-height: 1.2; color: #ffffff; margin-top: 2.2cqw; }
+#s9 .ln { display: block; overflow: hidden; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+#s9 .ln > span { display: block; }
+#s9 .pos { position: absolute; transform: translate(-50%, -50%); }
+#s9 .chip { position: relative; padding: 1.2cqw 3cqw; font-family: "JetBrains Mono"; font-size: 5cqw; color: #ffffff; white-space: nowrap; }
+#s9 .chip .cbg { position: absolute; inset: 0; background: #002323; border: 0.4cqw solid #b98cff; border-radius: 1.2cqw; transform: skewX(20deg); }
+#s9 .chip .ctx { position: relative; display: block; }
+#s9 .tag { font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s9 .def { position: absolute; left: 6cqw; right: 6cqw; display: flex; align-items: center; gap: 3cqw; padding: 2cqw 3.4cqw;
+  font-family: "Saira"; font-weight: 500; font-size: 4.2cqw; line-height: 1.25; color: #ffffff; }
+#s9 .def .dbg { position: absolute; inset: 0; border-left: 1.2cqw solid #9641fa; background: #002323; }
+#s9 .def b { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; color: #b98cff; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+#s9 .def span { position: relative; }
+#s9 .ico { color: #ffffff; }
+/* indicador de fase */
+#s9 .stp { position: absolute; left: 6cqw; right: 6cqw; top: 14.6cqh; display: flex; gap: 4cqw; }
+#s9 .st { position: relative; flex: 1; height: 3.6cqh; display: flex; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.2cqw; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa3a3; }
+#s9 .st .sbg { position: absolute; inset: 0; border: 0.35cqw solid rgba(255,255,255,0.28); border-radius: 1cqw; transform: skewX(20deg); }
+#s9 .st span { position: relative; }
+#s9 .st.done { color: #b98cff; }
+#s9 .st.done .sbg { border-color: #b98cff; }
+#s9 .st.on { color: #ffffff; }
+#s9 .st.on .sbg { background: #9641fa; border-color: #9641fa; box-shadow: 0.9cqw 0.9cqw 0 #002323; }
+
+#s9 .lbl { position: absolute; left: 6cqw; top: 16.5cqh; }
+#s9 .lk { position: absolute; left: 12cqw; right: 12cqw; height: 8.6cqh; display: flex; align-items: center; gap: 5cqw; padding-left: 6cqw; }
+#s9 .lk .lbg { position: absolute; inset: 0; border: 0.4cqw solid rgba(255,255,255,0.35); border-radius: 1.6cqw; transform: skewX(20deg); }
+#s9 .lk .n { position: relative; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 10cqw; color: #b98cff; }
+#s9 .lk .t { position: relative; display: flex; flex-direction: column; }
+#s9 .lk b { font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 8cqw; line-height: 1; color: #ffffff; }
+#s9 .lk em { font-style: normal; font-family: "Saira Semi Condensed"; font-weight: 700; font-size: 3.4cqw; letter-spacing: 0.12em; text-transform: uppercase; color: #8fa3a3; }
+#s9 .ar { position: absolute; left: 0; right: 0; height: 2.8cqh; text-align: center; font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 5cqw; line-height: 2.8cqh; color: #b98cff; }
+#s9-card { position: absolute; left: 10cqw; right: 10cqw; top: 61cqh; height: 15cqh; }
+#s9-card-face { position: absolute; inset: 0; background: #9641fa; border-radius: 2.4cqw; transform: skewX(20deg); box-shadow: 0 0 0 #002323; }
+#s9-card-txt { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-family: "Saira Semi Condensed"; font-weight: 800; font-size: 9.5cqw; line-height: 1; color: #ffffff; text-align: center; }
+
+      </style>
+      <div id="root" data-composition-id="s9" data-duration="5.17">
+        <div id="s9">
+          <div class="bgsl" style="left:58cqw; width:46cqw" data-layout-allow-overflow></div>
+          <div class="bgsl" style="left:-30cqw; width:18cqw" data-layout-allow-overflow></div>
+          
+<div class="lbl">En resumen</div>
+<div class="lk" id="s9-l0" style="top:22cqh"><i class="lbg"></i><span class="n">1</span><span class="t"><b>Leer</b><em>preentrenamiento</em></span></div><div class="ar" style="top:31.2cqh">↓</div><div class="lk" id="s9-l1" style="top:34cqh"><i class="lbg"></i><span class="n">2</span><span class="t"><b>Imitar</b><em>ajuste fino</em></span></div><div class="ar" style="top:43.2cqh">↓</div><div class="lk" id="s9-l2" style="top:46cqh"><i class="lbg"></i><span class="n">3</span><span class="t"><b>Feedback</b><em>RLHF</em></span></div>
+<div id="s9-card"><div id="s9-card-face"></div><div id="s9-card-txt"><span>Así se entrena</span><span>un LLM.</span></div></div>
+
+        </div>
+      </div>
+      <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s9 .bgsl", { xPercent: 50, opacity: 0 }, { xPercent: 0, opacity: (i) => [0.55, 0.35][i] ?? 0.4, duration: 0.8, ease: "power4.inOut", stagger: 0.08 }, 0);
+  tl.fromTo("#s9 .lbl", { opacity: 0, x: 15, y: 40 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.05);
+  tl.fromTo("#s9 .ar", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power3.out", stagger: 0.7 }, 0.6);
+  tl.fromTo("#s9-l0", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.1);
+  tl.to("#s9-l0 .lbg", { backgroundColor: "#002323", borderColor: "#9641fa", duration: 0.25, ease: "power3.out" }, 0.25);
+  tl.fromTo("#s9-l1", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 0.8);
+  tl.to("#s9-l1 .lbg", { backgroundColor: "#002323", borderColor: "#9641fa", duration: 0.25, ease: "power3.out" }, 0.95);
+  tl.fromTo("#s9-l2", { opacity: 0, x: 29, y: 80 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "expo.out" }, 1.45);
+  tl.to("#s9-l2 .lbg", { backgroundColor: "#002323", borderColor: "#9641fa", duration: 0.25, ease: "power3.out" }, 1.60);
+
+  // "Así se entrena un LLM" 2.86
+  tl.fromTo("#s9-card", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 2.8);
+  tl.fromTo("#s9-card-face", { boxShadow: "0px 0px 0px #002323" }, { boxShadow: "16px 16px 0px #002323", duration: 0.2, ease: "power3.out" }, 3.05);
+
+  window.__timelines["s9"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

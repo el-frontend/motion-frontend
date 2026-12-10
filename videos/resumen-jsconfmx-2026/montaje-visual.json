@@ -1,0 +1,1011 @@
+{
+  "duration": 462.281438,
+  "audio": "V3 · inicio regrabado, capítulos 3–8 conservados",
+  "shots": [
+    {
+      "chapter": 0,
+      "start": 0,
+      "duration": 3.4,
+      "media": "assets/media-conf/d1-3497.mp4",
+      "description": "Carpa llena al final del día",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3497.MOV"
+    },
+    {
+      "chapter": 0,
+      "start": 3.4,
+      "duration": 2.9,
+      "media": "assets/media-viaje/v000.mp4",
+      "description": "Pasillo de aeropuerto de salida, viajeros y señalización",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271240_C004.mov"
+    },
+    {
+      "chapter": 0,
+      "start": 6.3,
+      "duration": 4.000000000000001,
+      "media": "assets/media-viaje/v004.mp4",
+      "description": "Ala y motor ascendiendo entre nubes",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271632_C008.mov"
+    },
+    {
+      "chapter": 0,
+      "start": 10.3,
+      "duration": 4.0,
+      "media": "assets/media-viaje/v001.mp4",
+      "description": "Ventanilla durante el despegue de ida; pista y ala",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271631_C005.mov"
+    },
+    {
+      "chapter": 0,
+      "start": 14.3,
+      "duration": 3.2399999999999984,
+      "media": "assets/media-conf/d2-3663.jpg",
+      "description": "Foto de la comunidad para agradecimiento",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3663.HEIC"
+    },
+    {
+      "chapter": 1,
+      "start": 17.54,
+      "duration": 4.250000000000002,
+      "media": "assets/media-conf/d1-3377.jpg",
+      "description": "Papel picado sobre el venue",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3377.HEIC"
+    },
+    {
+      "chapter": 1,
+      "start": 21.79,
+      "duration": 3.9000000000000004,
+      "media": "assets/media-conf/d1-3381.jpg",
+      "description": "Vista general del venue",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3381.HEIC"
+    },
+    {
+      "chapter": 1,
+      "start": 25.69,
+      "duration": 3.3999999999999986,
+      "media": "assets/media-conf/d2-3579.jpg",
+      "description": "Selfie frente a la carpa",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3579.HEIC"
+    },
+    {
+      "chapter": 1,
+      "start": 29.09,
+      "duration": 3.0,
+      "media": "assets/media-viaje/v000.mp4",
+      "description": "Pasillo de aeropuerto de salida, viajeros y señalización",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271240_C004.mov"
+    },
+    {
+      "chapter": 1,
+      "start": 32.09,
+      "duration": 3.0,
+      "media": "assets/media-viaje/v004.mp4",
+      "description": "Ala y motor ascendiendo entre nubes",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271632_C008.mov"
+    },
+    {
+      "chapter": 1,
+      "start": 35.09,
+      "duration": 6.5169999999999995,
+      "media": "assets/media-viaje/v006.mp4",
+      "description": "Ciudad de México desde el avión durante la escala",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271700_C013.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 41.607,
+      "duration": 3.1500000000000012,
+      "media": "assets/media-viaje/v000.mp4",
+      "description": "Pasillo de aeropuerto de salida, viajeros y señalización",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271240_C004.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 44.757,
+      "duration": 5.6000000000000005,
+      "media": "assets/media-viaje/v013.mp4",
+      "description": "Autor hablando a cámara en el aeropuerto de Cuba, toma breve",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/Aeropuerto Cuba/A999_10271408_C005.MOV"
+    },
+    {
+      "chapter": 2,
+      "start": 50.357,
+      "duration": 4.5,
+      "media": "assets/media-viaje/v001.mp4",
+      "description": "Ventanilla durante el despegue de ida; pista y ala",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271631_C005.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 54.857,
+      "duration": 6.4,
+      "media": "assets/media-viaje/v004.mp4",
+      "description": "Ala y motor ascendiendo entre nubes",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271632_C008.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 61.257000000000005,
+      "duration": 5.199999999999999,
+      "media": "assets/media-viaje/v006.mp4",
+      "description": "Ciudad de México desde el avión durante la escala",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271700_C013.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 66.457,
+      "duration": 3.3000000000000007,
+      "media": "assets/media-viaje/v007.mp4",
+      "description": "Segunda vista aérea de Ciudad de México",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271701_C014.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 69.757,
+      "duration": 3.599999999999998,
+      "media": "assets/media-viaje/v011.mp4",
+      "description": "Aterrizaje nocturno: luces de ciudad por la ventanilla",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271922_C015.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 73.357,
+      "duration": 2.4435000000000002,
+      "media": "assets/media-viaje/v012.mp4",
+      "description": "Pista de noche durante llegada a Guadalajara",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/A999_10271923_C016.mov"
+    },
+    {
+      "chapter": 2,
+      "start": 75.8005,
+      "duration": 2.4435000000000002,
+      "media": "assets/media-viaje/v016.mp4",
+      "description": "Aeropuerto nocturno al llegar, plano horizontal",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3266.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 78.244,
+      "duration": 5.0499999999999945,
+      "media": "assets/media-viaje/v017.jpg",
+      "description": "Parque al amanecer antes de TechRun, monumento y explanada",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/68A6242A-138D-41E6-BF22-0534DB76AB5F.JPG"
+    },
+    {
+      "chapter": 3,
+      "start": 83.294,
+      "duration": 4.7,
+      "media": "assets/media-viaje/v021.jpg",
+      "description": "Parque al amanecer y monumento rojo, vista vertical",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3273.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 87.994,
+      "duration": 5.699999999999999,
+      "media": "assets/media-viaje/v018.jpg",
+      "description": "Senderos y árboles del parque antes de correr",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/AD81EA98-90C7-4B63-A27B-E68AF9E863EA.JPG"
+    },
+    {
+      "chapter": 3,
+      "start": 93.69399999999999,
+      "duration": 4.799999999999999,
+      "media": "assets/media-viaje/v041.mp4",
+      "description": "POV de las piernas corriendo durante TechRun",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3278.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 98.494,
+      "duration": 4.600000000000001,
+      "media": "assets/media-viaje/v049.jpg",
+      "description": "Foto de grupo de corredores de TechRun",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/b56872dc-3018-42ac-8d56-5e0e42b89d33.JPG"
+    },
+    {
+      "chapter": 3,
+      "start": 103.094,
+      "duration": 4.0,
+      "media": "assets/media-viaje/v043.mp4",
+      "description": "Selfie en movimiento del autor corriendo en el parque",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3280.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 107.094,
+      "duration": 3.700000000000003,
+      "media": "assets/media-viaje/v050.mp4",
+      "description": "Grupo de TechRun corriendo por el parque",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dfda1eeb-53ed-4148-a522-7f7b45d4875d.MP4"
+    },
+    {
+      "chapter": 3,
+      "start": 110.794,
+      "duration": 3.6999999999999957,
+      "media": "assets/media-viaje/v044.mp4",
+      "description": "Sendero del parque durante TechRun",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3281.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 114.494,
+      "duration": 3.1999999999999957,
+      "media": "assets/media-viaje/v024.jpg",
+      "description": "Selfie del autor mostrando medalla de Notion México tras TechRun",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3282.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 117.69399999999999,
+      "duration": 3.200000000000003,
+      "media": "assets/media-viaje/v025.jpg",
+      "description": "Medalla, cinta y stickers de TechRun sobre la cama",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3284.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 120.89399999999999,
+      "duration": 2.8000000000000043,
+      "media": "assets/media-viaje/v045.mp4",
+      "description": "Acceso al metro Washington con señalización",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3286.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 123.69399999999999,
+      "duration": 2.6000000000000014,
+      "media": "assets/media-viaje/v046.mp4",
+      "description": "Andén del metro camino al encuentro",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/IMG_3287.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 126.294,
+      "duration": 3.1999999999999957,
+      "media": "assets/media-viaje/v029.jpg",
+      "description": "Café y stickers de herramientas de desarrollo en la mesa",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3308.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 129.494,
+      "duration": 4.200000000000003,
+      "media": "assets/media-viaje/v031.mp4",
+      "description": "Patio del café durante el encuentro de Raycast",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3321.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 133.694,
+      "duration": 3.3999999999999986,
+      "media": "assets/media-viaje/v026.jpg",
+      "description": "Edificio y calle durante el recorrido por Guadalajara",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3293.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 137.094,
+      "duration": 3.0333333333333314,
+      "media": "assets/media-viaje/v032.jpg",
+      "description": "Catedral de Guadalajara desde la plaza",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3323.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 140.12733333333333,
+      "duration": 3.0333333333333314,
+      "media": "assets/media-viaje/v028.jpg",
+      "description": "Templo Expiatorio y plaza, arquitectura exterior",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3301.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 143.16066666666666,
+      "duration": 3.0333333333333314,
+      "media": "assets/media-viaje/v034.jpg",
+      "description": "Edificio público y plaza en recorrido por la ciudad",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3329.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 146.194,
+      "duration": 3.6000000000000085,
+      "media": "assets/media-viaje/v019.mp4",
+      "description": "Entrada de HackerGarage y su letrero",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/DJI_20261028_173009_862_video 2.MP4"
+    },
+    {
+      "chapter": 3,
+      "start": 149.79399999999998,
+      "duration": 3.5999999999999943,
+      "media": "assets/media-viaje/v035.jpg",
+      "description": "Presentación del BuildDay en HackerGarage, ponente y pantalla",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3335.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 153.394,
+      "duration": 4.799999999999997,
+      "media": "assets/media-viaje/v020.mp4",
+      "description": "Participantes del BuildDay trabajando con portátiles",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/DJI_20261028_173044_113_video 2.MP4"
+    },
+    {
+      "chapter": 3,
+      "start": 158.194,
+      "duration": 3.700000000000003,
+      "media": "assets/media-viaje/v037.jpg",
+      "description": "Público del BuildDay en mesas de trabajo",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3342.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 161.894,
+      "duration": 4.6000000000000085,
+      "media": "assets/media-viaje/v040.mp4",
+      "description": "Vista en movimiento del salón del BuildDay",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3345.MOV"
+    },
+    {
+      "chapter": 3,
+      "start": 166.494,
+      "duration": 4.8999999999999915,
+      "media": "assets/media-viaje/v036.jpg",
+      "description": "Ponente del BuildDay explicando la presentación",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3336.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 171.394,
+      "duration": 3.5,
+      "media": "assets/media-viaje/v039.jpg",
+      "description": "Participantes y ambiente de HackerGarage",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3344.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 174.894,
+      "duration": 3.4041666666666686,
+      "media": "assets/media-viaje/v049.jpg",
+      "description": "Foto de grupo de corredores de TechRun",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/b56872dc-3018-42ac-8d56-5e0e42b89d33.JPG"
+    },
+    {
+      "chapter": 3,
+      "start": 178.29816666666665,
+      "duration": 3.4041666666666828,
+      "media": "assets/media-viaje/v029.jpg",
+      "description": "Café y stickers de herramientas de desarrollo en la mesa",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3308.HEIC"
+    },
+    {
+      "chapter": 3,
+      "start": 181.70233333333334,
+      "duration": 3.4041666666666686,
+      "media": "assets/media-viaje/v040.mp4",
+      "description": "Vista en movimiento del salón del BuildDay",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3345.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 185.1065,
+      "duration": 3.3499999999999943,
+      "media": "assets/media-conf/d1-3350.mp4",
+      "description": "Llegada y acceso al evento",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3350.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 188.4565,
+      "duration": 3.4000000000000004,
+      "media": "assets/media-conf/d1-3357.mp4",
+      "description": "Fila de entrada a Jardín Americana",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3357.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 191.8565,
+      "duration": 2.799999999999999,
+      "media": "assets/media-conf/d1-3365.mp4",
+      "description": "Gafete y acreditación",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3365.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 194.6565,
+      "duration": 3.3000000000000007,
+      "media": "assets/media-conf/d1-3377.jpg",
+      "description": "Papel picado sobre el venue",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3377.HEIC"
+    },
+    {
+      "chapter": 4,
+      "start": 197.9565,
+      "duration": 4.0,
+      "media": "assets/media-conf/d1-3381.jpg",
+      "description": "Vista general del venue",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3381.HEIC"
+    },
+    {
+      "chapter": 4,
+      "start": 201.9565,
+      "duration": 6.0,
+      "media": "assets/media-conf/d1-3398.mp4",
+      "description": "Charla de apertura: diapositiva sobre Nuxt",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/DJI_20261029_103500_456_video/IMG_3398.MP4"
+    },
+    {
+      "chapter": 4,
+      "start": 207.9565,
+      "duration": 4.5,
+      "media": "assets/media-conf/d1-3391.jpg",
+      "description": "Escenario de apertura; identificación de speaker por confirmar visualmente",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/DJI_20261029_102655_711/IMG_3391.JPG"
+    },
+    {
+      "chapter": 4,
+      "start": 212.4565,
+      "duration": 4.100000000000001,
+      "media": "assets/media-conf/d1-3419.mp4",
+      "description": "Charlas de la mañana",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/DJI_20261029_110516_164_video/IMG_3419.MP4"
+    },
+    {
+      "chapter": 4,
+      "start": 216.5565,
+      "duration": 4.5,
+      "media": "assets/media-conf/d1-3455.mp4",
+      "description": "Taller con laptops abiertas",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3455.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 221.0565,
+      "duration": 4.600000000000001,
+      "media": "assets/media-conf/d1-3457.mp4",
+      "description": "Participantes del taller",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3457.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 225.6565,
+      "duration": 2.799999999999997,
+      "media": "assets/media-conf/d1-3466.jpg",
+      "description": "Letrero de AWS en la zona de stands",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3466.HEIC"
+    },
+    {
+      "chapter": 4,
+      "start": 228.4565,
+      "duration": 2.700000000000003,
+      "media": "assets/media-conf/d1-3480.jpg",
+      "description": "Zona de stands",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3480.HEIC"
+    },
+    {
+      "chapter": 4,
+      "start": 231.1565,
+      "duration": 3.799999999999997,
+      "media": "assets/media-conf/d1-3462.jpg",
+      "description": "Café de Capital One durante la pausa",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3462.HEIC"
+    },
+    {
+      "chapter": 4,
+      "start": 234.9565,
+      "duration": 4.299999999999997,
+      "media": "assets/media-conf/d1-3488.mp4",
+      "description": "Workshop en Google Cloud; portátil con código y diapositiva WebMCP",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3488.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 239.25650000000002,
+      "duration": 4.700000000000003,
+      "media": "assets/media-conf/d1-3491.mp4",
+      "description": "Carpa llena durante la charla de cierre",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3491.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 243.9565,
+      "duration": 4.700000000000003,
+      "media": "assets/media-conf/d1-3497.mp4",
+      "description": "Carpa llena al final del día",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3497.MOV"
+    },
+    {
+      "chapter": 4,
+      "start": 248.6565,
+      "duration": 6.079249999999988,
+      "media": "assets/media-conf/d1-3512.mp4",
+      "description": "Aplausos y salida del día 1",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3512.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 254.73575,
+      "duration": 3.6999999999999944,
+      "media": "assets/media-conf/d1-3377.jpg",
+      "description": "Papel picado sobre el venue",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3377.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 258.43575,
+      "duration": 3.35,
+      "media": "assets/media-conf/d2-3579.jpg",
+      "description": "Selfie frente a la carpa",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3579.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 261.78575,
+      "duration": 2.999999999999999,
+      "media": "assets/media-conf/d2-3554.jpg",
+      "description": "Keynote Node.js",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3554.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 264.78575,
+      "duration": 3.0,
+      "media": "assets/media-conf/d2-3556.jpg",
+      "description": "Keynote Node.js y público",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3556.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 267.78575,
+      "duration": 2.5500000000000007,
+      "media": "assets/media-conf/d2-3562.jpg",
+      "description": "Preparación del taller Gemini Live",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3562.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 270.33574999999996,
+      "duration": 2.5500000000000007,
+      "media": "assets/media-conf/d2-3564.mp4",
+      "description": "Preparación del taller Gemini Live",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3564.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 272.88575,
+      "duration": 3.9499999999999993,
+      "media": "assets/media-conf/d2-3565.jpg",
+      "description": "Charla Crea tu DJ con IA",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3565.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 276.83574999999996,
+      "duration": 3.9499999999999993,
+      "media": "assets/media-conf/d2-3566.mp4",
+      "description": "Charla y demostración DJ con IA",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3566.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 280.78575,
+      "duration": 3.400000000000002,
+      "media": "assets/media-conf/d2-3598.jpg",
+      "description": "Charla de internacionalización",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3598.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 284.18575,
+      "duration": 5.199999999999996,
+      "media": "assets/media-conf/d2-3597.mp4",
+      "description": "Charla Fun with Flags e internacionalización",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3597.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 289.38575,
+      "duration": 3.700000000000003,
+      "media": "assets/media-conf/d2-3601.jpg",
+      "description": "Streaming Micro-Frontends con React 19",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3601.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 293.08574999999996,
+      "duration": 4.299999999999997,
+      "media": "assets/media-conf/d2-3606.jpg",
+      "description": "Tu Organigrama es tu Arquitectura",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3606.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 297.38575,
+      "duration": 4.700000000000003,
+      "media": "assets/media-conf/d2-3608.jpg",
+      "description": "Tu Organigrama es tu Arquitectura",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3608.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 302.08574999999996,
+      "duration": 4.399999999999999,
+      "media": "assets/media-conf/d2-3606.jpg",
+      "description": "Tu Organigrama es tu Arquitectura",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3606.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 306.48575,
+      "duration": 3.8000000000000043,
+      "media": "assets/media-conf/d2-3620.mp4",
+      "description": "Charla Local-First y Postgres en navegador",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3620.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 310.28575,
+      "duration": 4.199999999999996,
+      "media": "assets/media-conf/d2-3622.mp4",
+      "description": "Taller patrones de diseño y arquitectura",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3622.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 314.48575,
+      "duration": 4.0,
+      "media": "assets/media-conf/d2-3627.mp4",
+      "description": "Del prompt al merge",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3627.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 318.48575,
+      "duration": 4.399999999999999,
+      "media": "assets/media-conf/d2-3613.mp4",
+      "description": "Sorteos y participación del público",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3613.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 322.88575,
+      "duration": 4.700000000000003,
+      "media": "assets/media-conf/d2-3628.mp4",
+      "description": "Keynote de cierre sobre side projects",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3628.MOV"
+    },
+    {
+      "chapter": 5,
+      "start": 327.58574999999996,
+      "duration": 3.5,
+      "media": "assets/media-conf/d2-3629.jpg",
+      "description": "Keynote de cierre",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3629.HEIC"
+    },
+    {
+      "chapter": 5,
+      "start": 331.08574999999996,
+      "duration": 3.242041999999998,
+      "media": "assets/media-conf/d2-3636.jpg",
+      "description": "Keynote de cierre y público",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3636.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 334.327792,
+      "duration": 5.150000000000023,
+      "media": "assets/media-conf/d2-3579.jpg",
+      "description": "Selfie frente a la carpa",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3579.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 339.477792,
+      "duration": 4.000000000000001,
+      "media": "assets/media-conf/d2-3661.mp4",
+      "description": "Happy hour y conversación con la comunidad",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3661.MOV"
+    },
+    {
+      "chapter": 6,
+      "start": 343.477792,
+      "duration": 5.199999999999999,
+      "media": "assets/media-conf/d2-3662.jpg",
+      "description": "Mesa del happy hour: identificación grupal según reel; no identificar posición individual",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3662.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 348.677792,
+      "duration": 5.800000000000001,
+      "media": "assets/media-conf/d2-3663.jpg",
+      "description": "Foto de la comunidad para agradecimiento",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3663.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 354.477792,
+      "duration": 5.099999999999998,
+      "media": "assets/media-conf/d2-3662.jpg",
+      "description": "Mesa del happy hour: identificación grupal según reel; no identificar posición individual",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3662.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 359.577792,
+      "duration": 3.400000000000002,
+      "media": "assets/media-conf/d2-3660.jpg",
+      "description": "Foto con Nicolas Schurmann",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3660.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 362.977792,
+      "duration": 4.199999999999999,
+      "media": "assets/media-conf/d2-3581.jpg",
+      "description": "Foto de encuentro; única foto con acompañante del bloque del reel titulado con Erasmo Hernández",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3581.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 367.177792,
+      "duration": 4.0,
+      "media": "assets/media-conf/d2-3586.jpg",
+      "description": "Retrato en el stand de AWS",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3586.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 371.177792,
+      "duration": 4.5,
+      "media": "assets/media-conf/d2-3663.jpg",
+      "description": "Foto de la comunidad para agradecimiento",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3663.HEIC"
+    },
+    {
+      "chapter": 6,
+      "start": 375.677792,
+      "duration": 4.151291999999955,
+      "media": "assets/media-conf/d2-3670.jpg",
+      "description": "Guadalajara de noche",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3670.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 379.82908399999997,
+      "duration": 4.150000000000023,
+      "media": "assets/media-viaje/v051.mp4",
+      "description": "Interior del aeropuerto de Guadalajara al regresar",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3673.MOV"
+    },
+    {
+      "chapter": 7,
+      "start": 383.979084,
+      "duration": 4.3,
+      "media": "assets/media-viaje/v054.mp4",
+      "description": "Ala y nubes durante el primer vuelo de regreso",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3678.MOV"
+    },
+    {
+      "chapter": 7,
+      "start": 388.279084,
+      "duration": 4.200000000000001,
+      "media": "assets/media-viaje/v061.mp4",
+      "description": "Ciudad de México vista desde el avión antes de aterrizar",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3694.MOV"
+    },
+    {
+      "chapter": 7,
+      "start": 392.479084,
+      "duration": 3.8000000000000007,
+      "media": "assets/media-viaje/v063.jpg",
+      "description": "Terminal y locales del aeropuerto durante la escala",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3699.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 396.279084,
+      "duration": 5.099999999999998,
+      "media": "assets/media-viaje/v064.jpg",
+      "description": "Selfie del autor sentado junto a la ventanilla durante el regreso",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3706.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 401.379084,
+      "duration": 4.300000000000001,
+      "media": "assets/media-viaje/v028.jpg",
+      "description": "Templo Expiatorio y plaza, arquitectura exterior",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3301.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 405.679084,
+      "duration": 5.0,
+      "media": "assets/media-viaje/v026.jpg",
+      "description": "Edificio y calle durante el recorrido por Guadalajara",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/eventos dia antes/IMG_3293.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 410.679084,
+      "duration": 5.0,
+      "media": "assets/media-viaje/v058.mp4",
+      "description": "Motor y cielo azul desde la ventanilla del vuelo de regreso",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3684.MOV"
+    },
+    {
+      "chapter": 7,
+      "start": 415.679084,
+      "duration": 5.200000000000003,
+      "media": "assets/media-viaje/v059.jpg",
+      "description": "Nubes y horizonte durante el regreso",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3688.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 420.879084,
+      "duration": 5.299999999999997,
+      "media": "assets/media-viaje/v068.jpg",
+      "description": "Mar y nubes junto al motor en vuelo hacia Cuba",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3713.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 426.179084,
+      "duration": 4.299999999999997,
+      "media": "assets/media-viaje/v070.jpg",
+      "description": "Terreno verde y nubes durante aproximación a Cuba",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3721.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 430.479084,
+      "duration": 4.300000000000004,
+      "media": "assets/media-viaje/v065.jpg",
+      "description": "Mapa de ruta hacia Cuba en la pantalla del asiento",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3710.HEIC"
+    },
+    {
+      "chapter": 7,
+      "start": 434.779084,
+      "duration": 4.021645999999997,
+      "media": "assets/media-viaje/v071.mp4",
+      "description": "Ala y paisaje verde en aproximación final a Cuba, horizontal",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3723.MOV"
+    },
+    {
+      "chapter": 8,
+      "start": 438.80073,
+      "duration": 5.950000000000022,
+      "media": "assets/media-conf/d2-3663.jpg",
+      "description": "Foto de la comunidad para agradecimiento",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3663.HEIC"
+    },
+    {
+      "chapter": 8,
+      "start": 444.75073000000003,
+      "duration": 4.9,
+      "media": "assets/media-conf/d1-3497.mp4",
+      "description": "Carpa llena al final del día",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 1/IMG_3497.MOV"
+    },
+    {
+      "chapter": 8,
+      "start": 449.65073,
+      "duration": 5.5,
+      "media": "assets/media-viaje/v071.mp4",
+      "description": "Ala y paisaje verde en aproximación final a Cuba, horizontal",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3723.MOV"
+    },
+    {
+      "chapter": 8,
+      "start": 455.15073,
+      "duration": 7.13070799999997,
+      "media": "assets/media-viaje/v059.jpg",
+      "description": "Nubes y horizonte durante el regreso",
+      "source": "/Users/chao/Documents/youtube/Videos/JSConf 2026/dia 2/IMG_3688.HEIC"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 0,
+      "title": "Gancho",
+      "start": 0,
+      "voice_end": 17.19,
+      "duration": 17.19,
+      "audio": "assets/vo/versiones/v3/vo-0.wav",
+      "transition_after": 0.7,
+      "visual_start": 0,
+      "visual_duration": 17.54
+    },
+    {
+      "chapter": 1,
+      "title": "Por qué volver",
+      "start": 17.89,
+      "voice_end": 41.257,
+      "duration": 23.367,
+      "audio": "assets/vo/versiones/v3/vo-1.wav",
+      "transition_after": 0.7,
+      "visual_start": 17.54,
+      "visual_duration": 24.067
+    },
+    {
+      "chapter": 2,
+      "title": "La ida · 27 oct",
+      "start": 41.957,
+      "voice_end": 77.894,
+      "duration": 35.937,
+      "audio": "assets/vo/versiones/v3/vo-2.wav",
+      "transition_after": 0.7,
+      "visual_start": 41.607,
+      "visual_duration": 36.637
+    },
+    {
+      "chapter": 3,
+      "title": "El día antes · 28 oct",
+      "start": 78.594,
+      "voice_end": 184.7565,
+      "duration": 106.1625,
+      "audio": "assets/vo/aprobado/v2/vo-3.wav",
+      "transition_after": 0.7,
+      "visual_start": 78.244,
+      "visual_duration": 106.86250000000001
+    },
+    {
+      "chapter": 4,
+      "title": "Día 1 · 29 oct",
+      "start": 185.4565,
+      "voice_end": 254.38575,
+      "duration": 68.92925,
+      "audio": "assets/vo/aprobado/v2/vo-4.wav",
+      "transition_after": 0.7,
+      "visual_start": 185.1065,
+      "visual_duration": 69.62924999999998
+    },
+    {
+      "chapter": 5,
+      "title": "Día 2 · 30 oct",
+      "start": 255.08575,
+      "voice_end": 333.977792,
+      "duration": 78.892042,
+      "audio": "assets/vo/aprobado/v2/vo-5.wav",
+      "transition_after": 0.7,
+      "visual_start": 254.73575,
+      "visual_duration": 79.59204199999999
+    },
+    {
+      "chapter": 6,
+      "title": "La gente",
+      "start": 334.677792,
+      "voice_end": 379.479084,
+      "duration": 44.801292,
+      "audio": "assets/vo/aprobado/v2/vo-6.wav",
+      "transition_after": 0.7,
+      "visual_start": 334.327792,
+      "visual_duration": 45.50129199999998
+    },
+    {
+      "chapter": 7,
+      "title": "La vuelta · 31 oct",
+      "start": 380.179084,
+      "voice_end": 438.45073,
+      "duration": 58.271646,
+      "audio": "assets/vo/aprobado/v2/vo-7.wav",
+      "transition_after": 0.7,
+      "visual_start": 379.82908399999997,
+      "visual_duration": 58.97164600000002
+    },
+    {
+      "chapter": 8,
+      "title": "Cierre",
+      "start": 439.15073,
+      "voice_end": 462.281438,
+      "duration": 23.130708,
+      "audio": "assets/vo/aprobado/v2/vo-8.wav",
+      "transition_after": 0,
+      "visual_start": 438.80073,
+      "visual_duration": 23.480707999999993
+    }
+  ]
+}

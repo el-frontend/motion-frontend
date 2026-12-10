@@ -1,0 +1,21 @@
+<template>
+  <div id="escena-cuba" class="capa" data-composition-id="cuba" data-width="1080" data-height="1920">
+    <p id="cc-19" class="clip caption subtitulo" data-start="0.033333" data-duration="2.5" data-track-index="2"><span>Aquí en Cuba también tengo amistades</span></p>
+    <p id="cc-20" class="clip caption subtitulo" data-start="2.533333" data-duration="2.2" data-track-index="2"><span>que incluso hoy mismo me escribieron</span></p>
+    <p id="cc-21" class="clip caption subtitulo" data-start="5.1" data-duration="2.066667" data-track-index="2"><span>preguntándome sobre este fenómeno</span></p>
+    <p id="cc-22" class="clip caption subtitulo" data-start="7.166667" data-duration="3.066667" data-track-index="2"><span>porque les están pidiendo identificar su cuenta,</span></p>
+    <p id="cc-23" class="clip caption subtitulo" data-start="10.266667" data-duration="2.833333" data-track-index="2"><span>incluso con VPN puesta.</span></p>
+    <div id="rotulo-cuba" class="clip" data-start="0" data-duration="13.133333" data-track-index="0"><p class="rotulo entrada">Relatos</p></div>
+  </div>
+  <script>
+    (() => {
+      const tl = gsap.timeline({ paused: true });
+      document.querySelectorAll("#escena-cuba .entrada").forEach(elemento => {
+        const inicio = Number(elemento.parentElement.dataset.start);
+        tl.fromTo(elemento, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.36, ease: "power2.out" }, inicio);
+      });
+
+      window.__timelines["cuba"] = tl;
+    })();
+  </script>
+</template>

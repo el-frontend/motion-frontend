@@ -1,0 +1,30 @@
+<template>
+  <div id="observacion" data-composition-id="observacion" data-width="1080" data-height="1920">
+    <section class="launch observe">
+      <div class="art observe-field" aria-hidden="true"><div class="lower"></div><div class="angle"></div></div>
+      <div class="content">
+        <header class="heading">
+          <h2 class="launch-title">Modo <span class="line">observación</span></h2>
+          <p class="launch-subtitle">Empieza en un repo</p>
+        </header>
+        <section class="panel">
+          <div class="observe-row agent"><p class="micro">Claude</p><p class="label">Muestra qué decidiría</p></div>
+          <div class="observe-row our-team"><p class="micro">Tu equipo</p><p class="label">Sigue revisando</p></div>
+        </section>
+        <p class="label signature">El Frontend</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("observacion", ({ beat, reveal, timeline, find }) => {
+      reveal(".heading", 0.03);
+      reveal(".panel", 0.24, { y: 36, duration: 0.39 });
+      reveal(".observe-row.agent", beat.claude, { x: -26, y: 0 });
+      const team = find(".observe-row.our-team");
+      timeline.set(team, { opacity: 0, x: 26 }, 0);
+      timeline.set(team, { opacity: 1 }, beat.team);
+      timeline.to(team, { x: 0, duration: 0.34, ease: "power3.out" }, beat.team);
+      reveal(".signature", beat.team + 0.46);
+    });
+  </script>
+</template>

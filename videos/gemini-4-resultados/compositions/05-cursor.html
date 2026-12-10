@@ -1,0 +1,32 @@
+<template>
+  <div id="cursor" data-composition-id="cursor" data-width="1080" data-height="1920">
+    <section class="scene">
+      <div class="content">
+        <p class="eyebrow">Código en varios archivos</p>
+        <h2 class="title">CursorBench</h2>
+        <p class="intro">Gemini 4 Neon</p>
+        <div class="file-grid" aria-hidden="true">
+          <p class="file view-file">vista.tsx</p>
+          <p class="file types-file">tipos.ts</p>
+          <p class="file test-file">pruebas.ts</p>
+        </div>
+        <article class="result">
+          <p class="micro">Extra High</p>
+          <p class="display-number">65,4<span class="unit">%</span></p>
+        </article>
+        <p class="source micro">CursorBench 4.1 · Cursor</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountGeminiScene("cursor", ({ beat, reveal }) => {
+      reveal(".title", 0.04);
+      reveal(".intro", 0.18);
+      reveal(".view-file", beat.files);
+      reveal(".types-file", beat.files + 0.06);
+      reveal(".test-file", beat.files + 0.12);
+      reveal(".result", beat.score);
+      reveal(".source", beat.score + 0.26);
+    });
+  </script>
+</template>

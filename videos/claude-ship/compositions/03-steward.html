@@ -1,0 +1,50 @@
+<template>
+  <div id="steward" data-composition-id="steward" data-width="1080" data-height="1920">
+    <section class="launch coral steward">
+      <div class="art steward-field" aria-hidden="true"><div class="lower"></div></div>
+      <div class="content">
+        <header class="heading">
+          <div class="rev-head"><h2 class="launch-title">PR Steward</h2><p class="tag">Beta</p></div>
+          <p class="launch-subtitle">Sube la corrección</p>
+        </header>
+        <section class="panel" aria-label="Resultado de la corrección">
+          <p class="mono change-head">Solicitud a la API</p>
+          <p class="mono change removed"><span aria-hidden="true">−</span> Llama de inmediato</p>
+          <p class="mono change added"><span aria-hidden="true">+</span> Espera y reintenta</p>
+          <div class="retry-track">
+            <p class="micro">Espera</p>
+            <div class="time-track" aria-hidden="true"><div class="elapsed"></div><div class="time-dot"></div></div>
+            <p class="micro send">Reintento</p>
+          </div>
+          <div class="check-state">
+            <i class="check-icon" aria-hidden="true"></i>
+            <p class="label">Commit subido · Checks en verde</p>
+          </div>
+        </section>
+        <div class="scope small" aria-label="Problemas que puede intentar resolver">
+          <span class="scope-ci">Checks fallidos</span>
+          <span class="scope-merge">Conflictos de ramas</span>
+          <span class="scope-review">Cambios pedidos</span>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("steward", ({ beat, timeline, find, reveal, draw }) => {
+      reveal(".heading", 0.03);
+      reveal(".panel", 0.1, { y: 30, duration: 0.44 });
+      reveal(".change.removed", 0.37, { x: -25, y: 0 });
+      reveal(".change.added", beat.fix, { x: 25, y: 0 });
+      reveal(".retry-track", beat.fix + 0.36, { duration: 0.22 });
+      draw(".elapsed", beat.fix + 0.57, "scaleX", 0.92);
+      timeline.fromTo(find(".time-dot"), { left: "0%" }, {
+        left: "100%", duration: 0.92, ease: "power2.inOut",
+      }, beat.fix + 0.57);
+      reveal(".send", beat.fix + 1.48, { x: 14, y: 0, duration: 0.24 });
+      reveal(".check-state", beat.commit, { y: 24, duration: 0.37 });
+      reveal(".scope-ci", beat.ci, { y: 16, duration: 0.24 });
+      reveal(".scope-merge", beat.merge, { y: 16, duration: 0.24 });
+      reveal(".scope-review", beat.review, { y: 16, duration: 0.24 });
+    });
+  </script>
+</template>

@@ -1,0 +1,7 @@
+Tu navegador envía mensajes todo el tiempo. Se llaman requests HTTP. 💻
+
+Método, URL, headers y body: así se construye una petición y así responde el servidor. También vemos qué significan 200, 404 y 500, y qué aporta HTTPS.
+
+Guárdalo como referencia y cuéntame: ¿qué concepto de la web te gustaría entender mejor? 👇
+
+#ElFrontend #DesarrolloWeb #Programacion #HTTP #Frontend

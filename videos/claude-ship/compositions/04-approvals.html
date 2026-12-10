@@ -1,0 +1,40 @@
+<template>
+  <div id="approvals" data-composition-id="approvals" data-width="1080" data-height="1920">
+    <section class="launch policy">
+      <div class="art policy-field" aria-hidden="true"><div class="lower"></div></div>
+      <div class="content">
+        <header class="heading">
+          <div class="rev-head"><h2 class="launch-title long">Claude Approvals</h2><p class="tag">Beta</p></div>
+          <p class="launch-subtitle">Aplica tus reglas</p>
+        </header>
+        <code class="mono policy-file">.claude/approvals.yml</code>
+        <div class="fork" aria-hidden="true"><i class="trunk"></i><i class="bar"></i><i class="left"></i><i class="right"></i></div>
+        <div class="policy-routes">
+          <article class="policy-card docs">
+            <h3 class="label">Documentación</h3>
+            <p class="decision">Claude puede aprobar</p>
+            <p class="condition">Si pasa Code Review</p>
+          </article>
+          <article class="policy-card billing">
+            <h3 class="label">Facturación</h3>
+            <p class="decision">2 revisores humanos</p>
+          </article>
+        </div>
+        <p class="attribution">Política de ejemplo · Anthropic</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("approvals", ({ beat, reveal, draw }) => {
+      reveal(".heading", 0.04);
+      reveal(".policy-file", beat.file, { x: -30, y: 0 });
+      draw(".fork .trunk", beat.docs - 0.62, "scaleY", 0.25);
+      draw(".fork .bar", beat.docs - 0.39, "scaleX", 0.2);
+      draw(".fork .left", beat.docs - 0.21, "scaleY", 0.23);
+      reveal(".policy-card.docs", beat.docs, { x: -26, y: 0, duration: 0.42 });
+      draw(".fork .right", beat.billing - 0.25, "scaleY", 0.25);
+      reveal(".policy-card.billing", beat.billing, { x: 26, y: 0, duration: 0.42 });
+      reveal(".attribution", beat.file + 0.71);
+    });
+  </script>
+</template>

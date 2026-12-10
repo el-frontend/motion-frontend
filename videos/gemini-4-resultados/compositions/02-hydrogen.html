@@ -1,0 +1,32 @@
+<template>
+  <div id="hydrogen" data-composition-id="hydrogen" data-width="1080" data-height="1920">
+    <section class="scene">
+      <div class="content">
+        <p class="eyebrow">Gemini 4 · Razonamiento alto</p>
+        <h2 class="title">Hydrogen</h2>
+        <p class="intro">Pensado para iterar rápido</p>
+        <article class="panel hydrogen-card">
+          <p class="display-number hydrogen-score">51<span class="unit">pts</span></p>
+          <div class="divider" aria-hidden="true"></div>
+          <div class="hydrogen-time">
+            <p class="display-number accent">8,4<span class="unit">min</span></p>
+            <p class="micro">Tiempo promedio por tarea</p>
+            <div class="bar-track" aria-hidden="true"><i class="bar hydrogen" style="--fraction: 0.237960"></i></div>
+          </div>
+        </article>
+        <p class="source micro">Artificial Analysis · 24 nov 2026</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountGeminiScene("hydrogen", ({ beat, reveal, grow }) => {
+      reveal(".title", 0.02);
+      reveal(".intro", 0.24);
+      reveal(".hydrogen-card", 0.44);
+      reveal(".hydrogen-score", beat.score);
+      reveal(".source", 0.72);
+      reveal(".hydrogen-time", beat.time);
+      grow(".bar.hydrogen", beat.time + 0.11, 0.49);
+    });
+  </script>
+</template>

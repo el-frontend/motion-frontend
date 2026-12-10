@@ -1,0 +1,40 @@
+<template>
+  <div id="review" data-composition-id="review" data-width="1080" data-height="1920">
+    <section class="launch dark review">
+      <div class="art review-field" aria-hidden="true"><div class="lower"></div></div>
+      <div class="content">
+        <header class="heading">
+          <h2 class="launch-title">Code Review</h2>
+          <p class="launch-subtitle">Detecta el bug</p>
+        </header>
+        <section class="panel soft" aria-label="Ejemplo de solicitudes del cliente">
+          <div class="event api">
+            <p class="micro">Respuesta de la API</p>
+            <strong>Pide esperar</strong>
+          </div>
+          <div class="event-connector" aria-hidden="true"></div>
+          <div class="event client">
+            <p class="micro">Acción del cliente</p>
+            <strong>Llama de inmediato</strong>
+          </div>
+          <p class="micro technical-note">HTTP 429 · Retry-After</p>
+        </section>
+        <p class="attribution">Demo de Anthropic</p>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("review", ({ beat, timeline, find, reveal, draw }) => {
+      reveal(".heading", 0.03);
+      reveal(".panel", 0.17, { y: 42, duration: 0.46 });
+      reveal(".attribution", beat.demo);
+      reveal(".event.api", beat.api, { x: -34, y: 0 });
+      draw(".event-connector", beat.client, "scaleY", 0.18);
+      reveal(".event.client", beat.client + 0.12, { x: 36, y: 0, duration: 0.3 });
+      reveal(".technical-note", beat.client + 0.68);
+      timeline.fromTo(find(".event.client"), { backgroundColor: "#743e34" }, {
+        backgroundColor: "#56352f", duration: 0.54, ease: "power2.out", immediateRender: false,
+      }, beat.client + 0.21);
+    });
+  </script>
+</template>

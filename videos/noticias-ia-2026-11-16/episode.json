@@ -1,0 +1,141 @@
+{
+  "series": "IA AL DÍA",
+  "dateLabel": "16 NOV 2026",
+  "date": "2026-11-16",
+  "voice": {
+    "provider": "ElevenLabs",
+    "model": "eleven_v4",
+    "id": "LqnEYgJLHSN1Z5tioaXr",
+    "name": "Carlos Chao · clonada",
+    "direction": "[strong Cuban accent] [conversational]",
+    "approved": true,
+    "pronunciation": "Inteligencia artificial al día"
+  },
+  "scenes": [
+    {
+      "kind": "intro",
+      "titleLines": [
+        "IA",
+        "AL DÍA"
+      ],
+      "deck": "Inteligencia artificial y desarrollo",
+      "duration": 4.2,
+      "audio": "assets/vo/01-hook.mp3",
+      "voiceDuration": 3.76,
+      "audioOffset": 0.22,
+      "narration": "Cuatro noticias de inteligencia artificial para ponerte al día.",
+      "design": {
+        "headlineScale": 1
+      }
+    },
+    {
+      "kind": "metric",
+      "section": "MODELOS",
+      "titleLines": [
+        "QWEN4-MAX",
+        "POR API"
+      ],
+      "hero": "1M",
+      "heroLabel": "tokens de contexto · visión nativa",
+      "secondLabel": "MODELOS PEQUEÑOS",
+      "secondLines": [
+        "Pesos abiertos:",
+        "próximamente"
+      ],
+      "source": "Alibaba Cloud",
+      "sourceDate": "16 NOV",
+      "duration": 12.4,
+      "secondAt": 7.323,
+      "audio": "assets/vo/02-qwen.mp3",
+      "voiceDuration": 10.48,
+      "audioOffset": 0.22,
+      "secondCue": "Los",
+      "narration": "Alibaba lanza Qwen cuatro Max por API: entiende imágenes y admite un millón de tokens de contexto. Los modelos pequeños con pesos abiertos siguen pendientes."
+    },
+    {
+      "kind": "equation",
+      "section": "IA LOCAL",
+      "titleLines": [
+        "LLAMA.CPP",
+        "+ GGML"
+      ],
+      "hero": "1.0",
+      "heroLabel": "nuevas versiones de las bibliotecas",
+      "secondLabel": "SI CAMBIA LA INTERFAZ",
+      "secondLines": [
+        "Cambio incompatible",
+        "↓",
+        "Versión mayor"
+      ],
+      "source": "ggml-org",
+      "sourceDate": "13 NOV",
+      "duration": 11,
+      "secondAt": 4.68,
+      "audio": "assets/vo/03-llama.mp3",
+      "voiceDuration": 9.04,
+      "audioOffset": 0.22,
+      "secondCue": "Los",
+      "narration": "Llama punto ce pe pe y ge ge eme ele llegan a uno punto cero. Los cambios incompatibles de sus interfaces implicarán una nueva versión mayor."
+    },
+    {
+      "kind": "diagram",
+      "section": "HERRAMIENTAS",
+      "titleLines": [
+        "DATASETTE",
+        "+ IA LOCAL"
+      ],
+      "nodeA": "Datasette",
+      "nodeB": "Modelo local",
+      "connector": "endpoint compatible con OpenAI",
+      "secondLabel": "DATASETTE-LLM 0.1a11 · PRELIMINAR",
+      "secondLines": [
+        "Tus datos.",
+        "Tus modelos."
+      ],
+      "detail": "Conexión a servidores compatibles con OpenAI.",
+      "source": "Simon Willison",
+      "sourceDate": "14 NOV",
+      "duration": 10.3,
+      "secondAt": 5.883,
+      "audio": "assets/vo/04-datasette.mp3",
+      "voiceDuration": 8.64,
+      "audioOffset": 0.22,
+      "secondCue": "Una",
+      "narration": "Datasette añade conexión con modelos locales mediante endpoints compatibles con OpenAI. Una opción para explorar tus datos con modelos propios."
+    },
+    {
+      "kind": "alert",
+      "section": "ATENCIÓN · WORKERS AI",
+      "titleLines": [
+        "MODELOS",
+        "QUE SE RETIRAN"
+      ],
+      "hero": "20 NOV",
+      "heroLabel": "nueva fecha de retirada",
+      "secondLabel": "SOLO LOS MODELOS AFECTADOS",
+      "secondLines": [
+        "HTTP 410",
+        "Gone"
+      ],
+      "detail": "Revisa la lista y las alternativas.",
+      "source": "Cloudflare",
+      "sourceDate": "AVISO ACTUALIZADO",
+      "duration": 12.1,
+      "secondAt": 7.243,
+      "audio": "assets/vo/05-cloudflare.mp3",
+      "voiceDuration": 9.68,
+      "audioOffset": 0.22,
+      "secondCue": "Después",
+      "narration": "Y atención si usas Workers AI: Cloudflare aplaza al veinte de noviembre la retirada de los modelos afectados. Después devolverán el error cuatrocientos diez."
+    },
+    {
+      "kind": "outro",
+      "duration": 5,
+      "audio": "assets/vo/06-cierre.mp3",
+      "voiceDuration": 3.44,
+      "audioOffset": 0.22,
+      "narration": "Inteligencia artificial al día. Fuentes en la descripción."
+    }
+  ],
+  "audioMaster": "assets/vo/narracion.wav"
+}

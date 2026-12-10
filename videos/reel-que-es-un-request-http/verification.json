@@ -1,0 +1,34 @@
+{
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "75.400000",
+      "size": "7500941"
+    }
+  },
+  "audio_matches_source_correlation": 0.9994485313535263,
+  "reviewed_snapshot_count": 16,
+  "decoded_frame_times": [
+    2,
+    32.46,
+    36.78,
+    43.76,
+    59.94,
+    75
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "purpose": "Tres muestras para escoger el estilo de IA al día",
+  "selected": null,
+  "same_audio_verified": true,
+  "samples": [
+    {
+      "style": "noticias-liquid-glass",
+      "audio_sha256": "d6e05a04f05761b27d375ef7646210155b5aac6ad049d6e82d55babbed79f93b",
+      "duration": 12.4,
+      "source": "videos/noticias-ia-2026-11-16/assets/vo/narracion.wav @ 4.2–16.6s"
+    },
+    {
+      "style": "noticias-elfrontend-web",
+      "audio_sha256": "d6e05a04f05761b27d375ef7646210155b5aac6ad049d6e82d55babbed79f93b",
+      "duration": 12.4,
+      "source": "videos/noticias-ia-2026-11-16/assets/vo/narracion.wav @ 4.2–16.6s"
+    },
+    {
+      "style": "noticias-modern-editorial",
+      "audio_sha256": "d6e05a04f05761b27d375ef7646210155b5aac6ad049d6e82d55babbed79f93b",
+      "duration": 12.4,
+      "source": "videos/noticias-ia-2026-11-16/assets/vo/narracion.wav @ 4.2–16.6s"
+    }
+  ],
+  "website_reference": "https://www.elfrontend.com/",
+  "reference_date": "2026-11-16",
+  "accepted_styles": [
+    "noticias-liquid-glass",
+    "noticias-elfrontend-web",
+    "noticias-modern-editorial"
+  ],
+  "accepted_on": "2026-11-16",
+  "selection_mode": "por video"
+}

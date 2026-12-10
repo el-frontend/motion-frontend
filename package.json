@@ -1,0 +1,21 @@
+{
+  "name": "motion-frontend",
+  "private": true,
+  "type": "module",
+  "description": "Idea + guion → video. HTML + GSAP compositions rendered with HyperFrames, styled by reusable style packs.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "studio": "npm --prefix studio run dev",
+    "studio:build": "npm --prefix studio run build",
+    "studio:test": "npm --prefix studio test",
+    "new": "node scripts/new-video.mjs",
+    "styles": "node scripts/list-styles.mjs",
+    "check": "node scripts/run.mjs check",
+    "preview": "node scripts/run.mjs preview",
+    "snapshot": "node scripts/run.mjs snapshot",
+    "render": "node scripts/run.mjs render",
+    "doctor": "npx --yes hyperframes@0.8.173 doctor"
+  }
+}

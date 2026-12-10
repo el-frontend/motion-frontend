@@ -1,0 +1,30 @@
+<template>
+  <div id="release" data-composition-id="release" data-width="1080" data-height="1920">
+    <section class="launch coral release">
+      <div class="art release-field" aria-hidden="true"><div class="lower"></div><div class="angle"></div><div class="dot-grid"></div></div>
+      <div class="content">
+        <p class="micro release-mark">Anthropic</p>
+        <h1 class="launch-title">Claude Ship</h1>
+        <section class="panel" aria-label="Tareas de Claude Ship">
+          <h2 class="panel-title">Pull requests en GitHub</h2>
+          <div class="panel-rule" aria-hidden="true"></div>
+          <div class="release-flow">
+            <p class="small release-step review"><i aria-hidden="true"></i>Revisa</p>
+            <p class="small release-step fix"><i aria-hidden="true"></i>Corrige</p>
+            <p class="small release-step policy-step"><i aria-hidden="true"></i>Aplica las reglas</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.mountClaudeShipScene("release", ({ beat, reveal, draw }) => {
+      reveal(".launch-title", 0.02, { y: 31 });
+      reveal(".panel", beat.panel, { y: 36 });
+      draw(".panel-rule", beat.panel + 0.14);
+      reveal(".release-step.review", beat.panel + 0.23, { y: 13, duration: 0.25 });
+      reveal(".release-step.fix", beat.panel + 0.32, { y: 13, duration: 0.25 });
+      reveal(".release-step.policy-step", beat.panel + 0.41, { y: 13, duration: 0.25 });
+    });
+  </script>
+</template>
