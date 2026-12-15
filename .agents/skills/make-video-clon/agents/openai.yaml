@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reels desde Obsidian"
+  short_description: "Convierte referencias en reels con tus propias tomas"
+  default_prompt: "Usa $make-video-clon 2 para crear los dos próximos reels pendientes de mi cola de Obsidian."

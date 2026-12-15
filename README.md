@@ -14,6 +14,21 @@ determinista con [HyperFrames](https://github.com/heygen-com/hyperframes).
 Claude escribe el guion y los keyframes, **para a que los apruebes**, compone, verifica con
 `check` + snapshots, y renderiza a `out/<slug>.mp4`.
 
+## Cola de reels en Codex
+
+Abre la nota `ELFrontend/Reels/Cola de reels` en la bóveda `elfrontend`. Pega un enlace por
+línea bajo **Cola**. Para personalizar un reel puedes escribir
+`- [ ] URL | idea | ruta de una carpeta o video`. Por defecto busca tomas en
+`~/Documents/youtube/Videos/Yo Oficina`.
+
+- `$make-video-clon 2` toma los dos próximos pendientes en orden y prepara una revisión conjunta.
+- `$make-video-clon lista` consulta la cola sin modificarla.
+- `$make-video-clon continuar` retoma los trabajos abiertos. Añade un ID para elegir uno.
+
+El enlace de estado de la nota lleva al historial del reel, el MP4 y la descripción sugerida
+para Instagram. La publicación es manual. Para cambiar las carpetas, configura `REELS_DIR`
+(carpeta que contiene la nota) o `REELS_MEDIA` (material predeterminado) en el entorno de Codex.
+
 ## Estilos
 
 ```bash

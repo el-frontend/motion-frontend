@@ -6,6 +6,9 @@ renderizada de forma determinista con [HyperFrames](https://github.com/heygen-co
 que el brief diga otro idioma.
 
 ## Flujo
+- `/make-video-clon N` o `$make-video-clon N` — lee `.agents/skills/make-video-clon/SKILL.md`.
+  Toma los próximos N pendientes de Obsidian y sigue `/video` por cada referencia.
+  Con `lista` consulta el estado y con `continuar` retoma las fichas abiertas.
 - `/video <idea o guion>` — pipeline completo (`.Codex/skills/video/SKILL.md`). Úsalo siempre para
   crear o iterar videos; no escribas composiciones fuera de él.
 - `/nuevo-estilo <referencia>` — crea un estilo en `styles/` (`.Codex/skills/nuevo-estilo/SKILL.md`).
