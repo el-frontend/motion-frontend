@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div data-composition-id="voz-total" data-width="1080" data-height="1920">
+<div class="voz total-voz-54 ">En total</div>
+<div class="voz total-voz-55 ">serán</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set(".total-voz-54",{opacity:1},0).set(".total-voz-54",{opacity:0},0.52);
+tl.set(".total-voz-55",{opacity:1},0.52).set(".total-voz-55",{opacity:0},0.8);
+window.__timelines["voz-total"]=tl;
+</script>
+</template></body></html>

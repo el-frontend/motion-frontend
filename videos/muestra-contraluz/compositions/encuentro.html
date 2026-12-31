@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div data-composition-id="encuentro" data-width="1080" data-height="1920">
+<div class="renglon" style="left:523.5px;top:310.5px;font-size:63px"><span class="tinta apoyo encuentro-letra-0">más de</span></div>
+<div class="renglon" style="left:525px;top:435px;font-size:258px"><span class="tinta serif encuentro-letra-1">4 horas</span></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".encuentro-letra-0",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},0.37);
+tl.to(".encuentro-letra-0",{opacity:0,y:-11,duration:0.1,ease:"power2.in"},2.84);
+tl.fromTo(".encuentro-letra-1",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},0.79);
+tl.to(".encuentro-letra-1",{opacity:0,y:-11,duration:0.1,ease:"power2.in"},2.84);
+window.__timelines["encuentro"]=tl;
+</script>
+</template></body></html>

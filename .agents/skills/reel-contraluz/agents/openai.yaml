@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reel a contraluz"
+  short_description: "Edita voz a cámara con texto detrás y zooms"
+  default_prompt: "Usa $reel-contraluz para editar mi toma vertical con subtítulos al ritmo de la voz, zooms y títulos detrás de mí."

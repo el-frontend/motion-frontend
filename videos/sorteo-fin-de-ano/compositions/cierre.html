@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div data-composition-id="cierre" data-width="1080" data-height="1920">
+<div class="renglon" style="left:498px;top:463.5px;font-size:195px"><span class="tinta serif cierre-letra-0">Felicidades</span></div>
+<div class="renglon" style="left:504px;top:459px;font-size:276px"><span class="tinta serif cierre-letra-1">Éxitos</span></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".cierre-letra-0",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},0.01);
+tl.to(".cierre-letra-0",{opacity:0,y:-11,duration:0.1,ease:"power2.in"},2.52);
+tl.fromTo(".cierre-letra-1",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},3.28);
+window.__timelines["cierre"]=tl;
+</script>
+</template></body></html>

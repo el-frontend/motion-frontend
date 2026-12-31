@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div data-composition-id="voz-encuentro" data-width="1080" data-height="1920">
+<div class="voz encuentro-voz-9 ">Estuvimos</div>
+<div class="voz encuentro-voz-11 ">hablando</div>
+<div class="voz encuentro-voz-12 ">sin parar</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set(".encuentro-voz-9",{opacity:1},0).set(".encuentro-voz-9",{opacity:0},0.44);
+tl.set(".encuentro-voz-11",{opacity:1},1.64).set(".encuentro-voz-11",{opacity:0},2.15);
+tl.set(".encuentro-voz-12",{opacity:1},2.15).set(".encuentro-voz-12",{opacity:0},2.8);
+window.__timelines["voz-encuentro"]=tl;
+</script>
+</template></body></html>

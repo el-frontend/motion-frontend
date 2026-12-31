@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div data-composition-id="voz-entrega" data-width="1080" data-height="1920">
+<div class="voz entrega-voz-19 ">Ya estamos</div>
+<div class="voz entrega-voz-20 ">entregando</div>
+<div class="voz entrega-voz-21 ">los</div>
+<div class="voz entrega-voz-23 ">de los</div>
+<div class="voz entrega-voz-24 ">sorteos</div>
+<div class="voz entrega-voz-25 ">que hicimos</div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set(".entrega-voz-19",{opacity:1},0.06).set(".entrega-voz-19",{opacity:0},0.79);
+tl.set(".entrega-voz-20",{opacity:1},0.79).set(".entrega-voz-20",{opacity:0},1.68);
+tl.set(".entrega-voz-21",{opacity:1},1.68).set(".entrega-voz-21",{opacity:0},2.02);
+tl.set(".entrega-voz-23",{opacity:1},2.77).set(".entrega-voz-23",{opacity:0},3.23);
+tl.set(".entrega-voz-24",{opacity:1},3.23).set(".entrega-voz-24",{opacity:0},3.72);
+tl.set(".entrega-voz-25",{opacity:1},3.72).set(".entrega-voz-25",{opacity:0},4.36);
+window.__timelines["voz-entrega"]=tl;
+</script>
+</template></body></html>

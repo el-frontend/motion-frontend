@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div data-composition-id="qvapay" data-width="1080" data-height="1920">
+<div class="renglon" style="left:514.5px;top:403.5px;font-size:294px"><span class="tinta cifra qvapay-letra-0">$50</span></div>
+<div class="renglon" style="left:525px;top:405px;font-size:120px"><span class="tinta marca qvapay-letra-1"><img class="qva" src="assets/marcas/qvapay.png" width="110" height="110" alt="">QvaPay</span></div>
+<div class="renglon" style="left:247.5px;top:603px;font-size:82.5px"><span class="tinta apoyo qvapay-letra-2">$10</span></div>
+<div class="renglon" style="left:783px;top:615px;font-size:48px"><span class="tinta apoyo qvapay-letra-3">por ganador</span></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".qvapay-letra-0",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},1.31);
+tl.to(".qvapay-letra-0",{opacity:0,y:-11,duration:0.1,ease:"power2.in"},2.65);
+tl.fromTo(".qvapay-letra-1",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},2.75);
+tl.fromTo(".qvapay-letra-2",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},3.71);
+tl.fromTo(".qvapay-letra-3",{opacity:0,y:26,filter:"blur(7px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"power3.out"},4.26);
+window.__timelines["qvapay"]=tl;
+</script>
+</template></body></html>
