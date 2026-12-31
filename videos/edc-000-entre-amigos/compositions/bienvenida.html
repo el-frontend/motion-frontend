@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-dlb6" id="root" data-composition-id="bienvenida" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-l56u" class="zone hook saludo-text" style="top: 404px; font-size: 84px">ENCUENTRO DE</div>
+          <div data-hf-id="hf-hv1q" class="zone hook saludo-text" style="top: 488px; font-size: 107px">DESARROLLADORES</div>
+          <div data-hf-id="hf-2pbj" class="zone hook saludo-text accent" style="top: 589px; font-size: 97px">CUBANOS</div>
+          <div data-hf-id="hf-gcvw" class="zone photo-name saludo-text" style="top: 1271px">Miguel · Desde Cuba</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".saludo-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.03,
+        );
+
+        window.__timelines["bienvenida"] = tl;
+      </script></template
+    >
+  </body>
+</html>

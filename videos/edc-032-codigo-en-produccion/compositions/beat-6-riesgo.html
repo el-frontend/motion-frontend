@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div id="root" data-composition-id="beat-6-riesgo" data-width="1080" data-height="1920">
+        <div class="escena">
+          <div class="zone who" style="top: 827px; font-size: 38px">Abraham</div>
+          <div class="zone" style="top: 895px">
+            <svg
+              class="graph"
+              viewBox="0 0 838 140"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <path class="risk-icon" d="M419 10L494 130H344Z" stroke="#FF6B21" />
+              <path class="risk-icon" d="M419 54V90M419 106V108" stroke="#FFEDD2" />
+            </svg>
+          </div>
+          <div class="zone headline" style="top: 1064px">
+            <span><strong class="risk-title" style="font-size: 129px">RIESGO PARA</strong></span
+            ><span><strong class="risk-title accent" style="font-size: 129px">LA APLICACIÓN</strong></span>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        document.querySelectorAll(".risk-icon").forEach((el, i) => {
+          const len = el.getTotalLength();
+          el.style.strokeDasharray = String(len);
+          tl.fromTo(
+            el,
+            { strokeDashoffset: len },
+            { strokeDashoffset: 0, ease: "power3.out", duration: 0.54 },
+            0.12 + i * 0.12,
+          );
+        });
+        tl.fromTo(".risk-title", { opacity: 0 }, { opacity: 1, ease: "power3.out", duration: 0.36, stagger: 1.55 }, 0.62);
+        window.__timelines["beat-6-riesgo"] = tl;
+      </script></template
+    >
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-cr6a" id="root" data-composition-id="beat-2-un-solo-autor" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-3vtd" class="zone who person beat-2-un-solo-autor-person" style="top: 827px; font-size: 38px">Alex</div>
+          <div data-hf-id="hf-0mfd" class="zone headline" style="top: 895px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-65w2" class="phrase accent beat-2-un-solo-autor-phrase" style="font-size: 139px">IA</strong></span
+            >
+          </div>
+          <div data-hf-id="hf-b5vs" class="zone" style="top: 1046px">
+            <svg data-hf-id="hf-c3g7"
+              class="graph"
+              viewBox="0 0 838 142"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <path data-hf-id="hf-xlg1"
+                class="trace beat-2-un-solo-autor-trace"
+                d="M419 4V46H196V125M178 107L196 125L214 107"
+                stroke="#FF6B21"
+              />
+              <path data-hf-id="hf-p70m"
+                class="trace beat-2-un-solo-autor-trace"
+                d="M419 4V46H642V125M624 107L642 125L660 107"
+                stroke="#FF6B21"
+              />
+            </svg>
+          </div>
+          <div data-hf-id="hf-ag2v" class="zone pair" style="top: 1200px; font-size: 78px">
+            <span data-hf-id="hf-ht4q" class="term beat-2-un-solo-autor-term">Código</span
+            ><span data-hf-id="hf-t716" class="term beat-2-un-solo-autor-term">Tests</span>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-2-un-solo-autor-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.61,
+        );
+        tl.fromTo(
+          ".beat-2-un-solo-autor-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.52,
+        );
+        document.querySelectorAll(".beat-2-un-solo-autor-trace").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.53, ease: "power3.out" },
+            0.79 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".beat-2-un-solo-autor-term",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          1.16,
+        );
+        window.__timelines["beat-2-un-solo-autor"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

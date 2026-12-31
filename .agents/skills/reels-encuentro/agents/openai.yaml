@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reels del Encuentro"
+  short_description: "Analiza directos y prepara reels de ElFrontend"
+  default_prompt: "Usa $reels-encuentro para revisar el directo, puntuar los momentos y abrir el catálogo para dar feedback."

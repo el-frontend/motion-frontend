@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-hkss" id="root" data-composition-id="sala" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-9gbf" class="zone plate paper gracias-sala" style="top: 1042px; font-size: 76px">
+            <b data-hf-id="hf-vcmd" class="dash"></b><strong data-hf-id="hf-m7y4" class="card-line">Gracias a la sala</strong
+            ><strong data-hf-id="hf-fmim" class="card-line">y a YouTube.</strong>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".gracias-sala",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.1,
+        );
+
+        window.__timelines["sala"] = tl;
+      </script></template
+    >
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-d6q9" id="root" data-composition-id="linkedin" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-tvcx" class="zone photo-name pedro-text" style="top: 997px">Pedro Castellanos</div>
+          <div data-hf-id="hf-u9rf" class="zone hook link-text" style="top: 1076px; font-size: 114px">DE LINKEDIN</div>
+          <div data-hf-id="hf-tg3p" class="zone hook link-text accent" style="top: 1198px; font-size: 118px">A LA MISMA SALA</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".pedro-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.14,
+        );
+        tl.fromTo(
+          ".link-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.6,
+        );
+
+        window.__timelines["linkedin"] = tl;
+      </script></template
+    >
+  </body>
+</html>

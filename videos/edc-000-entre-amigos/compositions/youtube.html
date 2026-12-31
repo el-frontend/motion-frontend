@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-20co" id="root" data-composition-id="youtube" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-iq43" class="zone counter accent yt-views" style="top: 741px; font-size: 161px">+1.400</div>
+          <div data-hf-id="hf-tpv9" class="zone meet yt-views" style="top: 916px; font-size: 53px">visualizaciones en YouTube</div>
+          <div data-hf-id="hf-lf98" class="zone hr yt-rule" style="top: 1037px"></div>
+          <div data-hf-id="hf-5t4c" class="zone hook yt-time" style="top: 1090px; font-size: 139px">168 horas</div>
+          <div data-hf-id="hf-j0sr" class="zone meet yt-time" style="top: 1243px; font-size: 57px">de reproducción</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".yt-views",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.18,
+        );
+        tl.fromTo(
+          ".yt-rule",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.98,
+        );
+        tl.fromTo(
+          ".yt-time",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          1.24,
+        );
+
+        window.__timelines["youtube"] = tl;
+      </script></template
+    >
+  </body>
+</html>

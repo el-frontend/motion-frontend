@@ -1,0 +1,52 @@
+1
+00:00:00,067 --> 00:00:01,533
+Por mi experiencia personal,
+antes,
+
+2
+00:00:01,533 --> 00:00:03,400
+el senior de la empresa,
+¿quién era?
+
+3
+00:00:03,400 --> 00:00:05,767
+Al que tú ibas
+cuando entrabas como junior,
+
+4
+00:00:05,767 --> 00:00:07,700
+porque todos hemos pasado
+por junior.
+
+5
+00:00:07,700 --> 00:00:09,667
+Tú ibas, le preguntabas
+
+6
+00:00:09,667 --> 00:00:13,167
+y un buen senior lo que te ponía
+era en la problemática
+
+7
+00:00:13,167 --> 00:00:16,433
+para que tú pensaras
+tu propia solución.
+
+8
+00:00:16,433 --> 00:00:19,900
+Ahora mismo eso
+te lo está haciendo la IA,
+
+9
+00:00:19,900 --> 00:00:22,733
+siempre que tú logres
+tener la IA
+
+10
+00:00:22,733 --> 00:00:24,800
+como un asistente
+
+11
+00:00:24,800 --> 00:00:28,633
+y no como un «házmelo todo»
+mágico.

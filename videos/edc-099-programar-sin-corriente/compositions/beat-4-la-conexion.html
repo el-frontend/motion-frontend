@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-la-conexion" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-4-la-conexion-person" style="top:827px;font-size:38px">Manuel</div><div class="zone graphic beat-4-la-conexion-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="66" y="22.42" width="218" height="135.16" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="base " d="M52.91999999999999 170.66h244.16000000000003" stroke="#FFEDD2" /><rect class="" x="552" y="22.42" width="218" height="135.16" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="base " d="M538.92 170.66h244.16000000000003" stroke="#FFEDD2" /><circle class="" cx="419" cy="139" r="10" fill="#FF6B21" stroke="none"/><path class="trace beat-4-la-conexion-trace" d="M391 115q28 -23.52 56 0" stroke="#FF6B21" /><path class="trace beat-4-la-conexion-trace" d="M367 91q52 -43.68 104 0" stroke="#FF6B21" /><path class="trace beat-4-la-conexion-trace" d="M343 67q76 -63.839999999999996 152 0" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-4-la-conexion-phrase" style="font-size:110px">UNA CONEXIÓN</strong></span><span><strong class="phrase accent beat-4-la-conexion-phrase" style="font-size:110px">COMPARTIDA</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-la-conexion-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.61);
+tl.fromTo(".beat-4-la-conexion-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-4-la-conexion-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-4-la-conexion-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.15);
+window.__timelines["beat-4-la-conexion"]=tl;
+</script>
+</template></body></html>

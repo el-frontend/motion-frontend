@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>EDC-165 · La IA creó un archivo de 4.000 líneas y luego necesitó ayuda para leerlo</title>
+<link rel="stylesheet" href="reel.css">
+<script src="assets/vendor/gsap.min.js"></script></head><body>
+<main id="reel" data-composition-id="main" data-duration="45.53333333" data-width="1080" data-height="1920" data-start="0" data-fps="30">
+<div id="footer"><div id="havana" data-layout-allow-overflow></div></div><div id="sky"></div>
+<div id="brand"><img src="assets/brand/logo/ElFrontend-logo.svg" alt="ElFrontend"><span>ENCUENTRO</span><span class="accent">2026</span></div>
+<div id="camera" class="ponente" style="width:660px;height:677px;left:0;top:0">
+<video id="voz-1" class="clip" data-start="0" data-duration="30.6" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-1.mp4" playsinline></video>
+<video id="voz-2" class="clip" data-start="30.6" data-duration="14.93333333" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-2.mp4" playsinline></video>
+</div>
+
+<div id="beat-1-el-crecimiento" class="clip" data-start="0" data-duration="7.26666667" data-track-index="2" data-composition-id="beat-1-el-crecimiento" data-composition-src="compositions/beat-1-el-crecimiento.html" data-width="1080" data-height="1920"></div>
+<div id="beat-2-el-archivo" class="clip" data-start="7.26666667" data-duration="15.63333333" data-track-index="2" data-composition-id="beat-2-el-archivo" data-composition-src="compositions/beat-2-el-archivo.html" data-width="1080" data-height="1920"></div>
+<div id="beat-3-el-rodeo" class="clip" data-start="22.9" data-duration="7.7" data-track-index="2" data-composition-id="beat-3-el-rodeo" data-composition-src="compositions/beat-3-el-rodeo.html" data-width="1080" data-height="1920"></div>
+<div id="beat-4-los-controles" class="clip" data-start="30.6" data-duration="11.2" data-track-index="2" data-composition-id="beat-4-los-controles" data-composition-src="compositions/beat-4-los-controles.html" data-width="1080" data-height="1920"></div>
+<div id="beat-5-el-limite" class="clip" data-start="41.8" data-duration="3.73333333" data-track-index="2" data-composition-id="beat-5-el-limite" data-composition-src="compositions/beat-5-el-limite.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-1" class="clip" data-start="0.03333333" data-duration="9.96666667" data-track-index="3" data-composition-id="subtitulos-1" data-composition-src="compositions/subtitulos-1.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-2" class="clip" data-start="10" data-duration="8.53333333" data-track-index="3" data-composition-id="subtitulos-2" data-composition-src="compositions/subtitulos-2.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-3" class="clip" data-start="18.53333333" data-duration="9.3" data-track-index="3" data-composition-id="subtitulos-3" data-composition-src="compositions/subtitulos-3.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-4" class="clip" data-start="27.83333333" data-duration="8.76666667" data-track-index="3" data-composition-id="subtitulos-4" data-composition-src="compositions/subtitulos-4.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-5" class="clip" data-start="36.6" data-duration="8.93333333" data-track-index="3" data-composition-id="subtitulos-5" data-composition-src="compositions/subtitulos-5.html" data-width="1080" data-height="1920"></div>
+</main>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#camera",{"x":223.434,"y":694,"scale":0.8229273},0);
+tl.fromTo("#camera",{"x":223.434,"y":694,"scale":0.8229273},{"x":213,"y":684,"scale":0.8545455,"ease":"sine.inOut","duration":0.72,"immediateRender":false},0);
+tl.fromTo("#camera",{"x":213,"y":684,"scale":0.8545455},{"x":303.5,"y":412,"scale":0.580303,"ease":"sine.inOut","duration":0.72,"immediateRender":false},7.26666667);
+tl.set("#camera",{"x":209,"y":417,"scale":0.8666667},41.8);
+tl.fromTo("#sky",{x:0},{x:24,duration:45.53333333,ease:"sine.inOut"},0);
+tl.fromTo("#havana",{scale:1},{scale:1.04,transformOrigin:"center bottom",duration:45.53333333,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;
+</script>
+</body></html>

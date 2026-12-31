@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-sin-conexion" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone icono beat-2-sin-conexion-icono" style="top:1006px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="radio beat-2-sin-conexion-radio" d="M291 65q128 -93 256 0" stroke="#FFEDD2" /><path class="radio beat-2-sin-conexion-radio" d="M330 100q89 -73 178 0" stroke="#FFEDD2" /><path class="radio beat-2-sin-conexion-radio" d="M369 135q50 -53 100 0" stroke="#FFEDD2" /><circle class="" cx="419" cy="161" r="11" fill="#FFEDD2" stroke="none"/><path class="slash beat-2-sin-conexion-slash" d="M302 15l225 158" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1178px;"><span><strong class="phrase beat-2-sin-conexion-phrase" style="font-size:85px">¿FUNCIONA</strong></span><span><strong class="phrase accent beat-2-sin-conexion-phrase" style="font-size:85px">SIN VPN?</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-sin-conexion-icono", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.64);
+document.querySelectorAll(".beat-2-sin-conexion-radio").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.45,ease:"power3.out"},0.82+i*0.16);});
+document.querySelectorAll(".beat-2-sin-conexion-slash").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.43,ease:"power3.out"},2.3+i*0.12);});
+tl.fromTo(".beat-2-sin-conexion-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.43);
+window.__timelines["beat-2-sin-conexion"]=tl;
+</script>
+</template></body></html>

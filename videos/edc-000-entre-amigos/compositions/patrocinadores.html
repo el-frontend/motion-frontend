@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-hqv7" id="root" data-composition-id="patrocinadores" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-y1z2" class="zone hook pat-text" style="top: 956px; font-size: 114px">GRACIAS A LOS</div>
+          <div data-hf-id="hf-bqhh" class="zone hook pat-text accent" style="top: 1091px; font-size: 120px">PATROCINADORES</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".pat-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.08,
+        );
+
+        window.__timelines["patrocinadores"] = tl;
+      </script></template
+    >
+  </body>
+</html>

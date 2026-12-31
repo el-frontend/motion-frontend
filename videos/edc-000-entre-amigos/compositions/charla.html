@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-j2mo" id="root" data-composition-id="charla" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-gvjv" class="zone hook charla-text" style="top: 1025px; font-size: 93px">EMPEZÓ COMO UNA</div>
+          <div data-hf-id="hf-vzh6" class="zone hook charla-text" style="top: 1120px; font-size: 95px">CHARLA ENTRE</div>
+          <div data-hf-id="hf-66jt" class="zone hook charla-text accent" style="top: 1217px; font-size: 108px">DESARROLLADORES.</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".charla-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.68,
+        );
+
+        window.__timelines["charla"] = tl;
+      </script></template
+    >
+  </body>
+</html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-a-mano" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-2-a-mano-person" style="top:827px;font-size:38px">Johan</div><div class="zone graphic beat-2-a-mano-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="54" y="19" width="730" height="150" rx="22" fill="#1B1E24" stroke="#4E5560"/><path class="trace beat-2-a-mano-trace" d="M98 66l35 27-35 27" stroke="#FF6B21" /><path class="code beat-2-a-mano-code" d="M186 91h128m42 0h77m50 0h141" stroke="#FFEDD2" /><path class="cursor beat-2-a-mano-cursor" d="M183 65v51" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-2-a-mano-phrase" style="font-size:110px">LO ESCRIBO</strong></span><span><strong class="phrase accent beat-2-a-mano-phrase" style="font-size:110px">YO</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-a-mano-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.61);
+tl.fromTo(".beat-2-a-mano-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.55);
+document.querySelectorAll(".beat-2-a-mano-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.77+i*0.19);});
+document.querySelectorAll(".beat-2-a-mano-code").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:2.63,ease:"power3.out"},1.07+i*0.12);});
+tl.to(".beat-2-a-mano-cursor", {"x":470,"duration":2.63,"ease":"power3.out"}, 1.07);
+tl.to(".beat-2-a-mano-cursor", {"opacity":0,"repeat":6,"yoyo":true,"duration":0.62,"ease":"sine.inOut"}, 3.84);
+tl.fromTo(".beat-2-a-mano-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.39);
+window.__timelines["beat-2-a-mano"]=tl;
+</script>
+</template></body></html>

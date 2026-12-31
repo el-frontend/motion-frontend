@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-capo-digital" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone headline " style="top:387px;"><span><strong class="phrase beat-4-capo-digital-phrase" style="font-size:98px">DESARROLLO</strong></span><span><strong class="phrase accent beat-4-capo-digital-phrase" style="font-size:98px">DE SOFTWARE</strong></span></div><div class="zone firma-grupo beat-4-capo-digital-firma-grupo" style="top:1237px;"><img class="firma " src="assets/marcas/capo-digital.png" width="403" height="115" alt="Capo Digital"></div><div class="zone regla " style="top:1366px;"><div class="marca-regla beat-4-capo-digital-marca-regla"></div></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-capo-digital-phrase", {"y":112}, {"y":0,"duration":0.36,"stagger":0.06,"ease":"power3.out"}, 0);
+tl.fromTo(".beat-4-capo-digital-firma-grupo", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.24);
+tl.fromTo(".beat-4-capo-digital-marca-regla", {"scaleX":0}, {"scaleX":1,"duration":0.36,"transformOrigin":"left center","ease":"expo.out"}, 0.36);
+window.__timelines["beat-4-capo-digital"]=tl;
+</script>
+</template></body></html>

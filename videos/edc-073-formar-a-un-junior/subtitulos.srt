@@ -1,0 +1,75 @@
+1
+00:00:00,167 --> 00:00:02,600
+Antes un junior podía llegar
+a una buena empresa
+
+2
+00:00:02,600 --> 00:00:05,100
+y la empresa apostaba
+por ese perfil
+
+3
+00:00:05,100 --> 00:00:08,167
+y le dedicaba mucho tiempo
+en capacitación.
+
+4
+00:00:08,167 --> 00:00:10,300
+¿Pero qué sucede? Que ahora
+con la IA todo se acelera.
+
+5
+00:00:10,300 --> 00:00:12,333
+Entonces todas las empresas
+quieren producir, quieren acelerar,
+
+6
+00:00:12,333 --> 00:00:14,200
+quieren, quieren, quieren.
+
+7
+00:00:14,200 --> 00:00:16,100
+Y conviene tener esos perfiles
+
+8
+00:00:16,100 --> 00:00:18,233
+que tú sabes que te van
+a resolver.
+
+9
+00:00:18,233 --> 00:00:21,333
+Entonces, ¿para qué le vas a pagar
+a un junior que está aprendiendo
+
+10
+00:00:21,333 --> 00:00:24,733
+cuando tienes a un senior
+desempleado
+
+11
+00:00:24,733 --> 00:00:27,067
+que te puede aportar mucho más?
+
+12
+00:00:27,067 --> 00:00:29,333
+Entonces sí, siento que va
+a ser mucho más complicado.
+
+13
+00:00:29,333 --> 00:00:32,200
+Siento que cada vez van a salir
+peores los programadores
+
+14
+00:00:32,200 --> 00:00:34,000
+porque no van a tener esa base,
+
+15
+00:00:34,000 --> 00:00:37,033
+esa lógica de programación
+que solamente se desarrolla
+
+16
+00:00:37,033 --> 00:00:39,600
+a base de madrugadas
+picando código.

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>EDC-117 · Cien postulaciones y el empleo llegó por un grupo familiar</title>
+<link rel="stylesheet" href="reel.css">
+<script src="assets/vendor/gsap.min.js"></script></head><body>
+<main id="reel" data-composition-id="main" data-duration="40.43333333" data-width="1080" data-height="1920" data-start="0" data-fps="30">
+<div id="footer"><div id="havana" data-layout-allow-overflow></div></div><div id="sky"></div>
+<div id="brand"><img src="assets/brand/logo/ElFrontend-logo.svg" alt="ElFrontend"><span>ENCUENTRO</span><span class="accent">2026</span></div>
+<div id="camera" class="ponente" style="width:660px;height:688px;left:0;top:0">
+<video id="voz-1" class="clip" data-start="0" data-duration="21.56666567" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-1.mp4" playsinline></video>
+<video id="voz-2" class="clip" data-start="21.56666667" data-duration="18.86666667" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-2.mp4" playsinline></video>
+</div>
+
+<div id="beat-1-buscar-de-todo" class="clip" data-start="0" data-duration="7.1" data-track-index="2" data-composition-id="beat-1-buscar-de-todo" data-composition-src="compositions/beat-1-buscar-de-todo.html" data-width="1080" data-height="1920"></div>
+<div id="beat-2-al-llegar" class="clip" data-start="7.1" data-duration="7.4" data-track-index="2" data-composition-id="beat-2-al-llegar" data-composition-src="compositions/beat-2-al-llegar.html" data-width="1080" data-height="1920"></div>
+<div id="beat-3-el-silencio" class="clip" data-start="14.5" data-duration="7.06666667" data-track-index="2" data-composition-id="beat-3-el-silencio" data-composition-src="compositions/beat-3-el-silencio.html" data-width="1080" data-height="1920"></div>
+<div id="beat-4-el-cartel" class="clip" data-start="21.56666667" data-duration="13.9" data-track-index="2" data-composition-id="beat-4-el-cartel" data-composition-src="compositions/beat-4-el-cartel.html" data-width="1080" data-height="1920"></div>
+<div id="beat-5-el-encuentro" class="clip" data-start="35.46666667" data-duration="4.96666667" data-track-index="2" data-composition-id="beat-5-el-encuentro" data-composition-src="compositions/beat-5-el-encuentro.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-1" class="clip" data-start="0.03333333" data-duration="7.26666667" data-track-index="3" data-composition-id="subtitulos-1" data-composition-src="compositions/subtitulos-1.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-2" class="clip" data-start="7.3" data-duration="6.33333333" data-track-index="3" data-composition-id="subtitulos-2" data-composition-src="compositions/subtitulos-2.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-3" class="clip" data-start="13.63333333" data-duration="6.73333333" data-track-index="3" data-composition-id="subtitulos-3" data-composition-src="compositions/subtitulos-3.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-4" class="clip" data-start="20.36666667" data-duration="6.63333333" data-track-index="3" data-composition-id="subtitulos-4" data-composition-src="compositions/subtitulos-4.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-5" class="clip" data-start="27" data-duration="6.2" data-track-index="3" data-composition-id="subtitulos-5" data-composition-src="compositions/subtitulos-5.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-6" class="clip" data-start="33.2" data-duration="7.23333333" data-track-index="3" data-composition-id="subtitulos-6" data-composition-src="compositions/subtitulos-6.html" data-width="1080" data-height="1920"></div>
+</main>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#camera",{"x":154,"y":621,"scale":1.0454545},0);
+tl.fromTo("#camera",{"x":154,"y":621,"scale":1.0454545},{"x":138.5,"y":611.5,"scale":1.0924242,"ease":"sine.inOut","duration":0.65,"immediateRender":false},0);
+tl.fromTo("#camera",{"x":138.5,"y":611.5,"scale":1.0924242},{"x":211.5,"y":392.5,"scale":0.8712121,"ease":"sine.inOut","duration":0.72,"immediateRender":false},7.1);
+tl.set("#camera",{"x":160,"y":392.5,"scale":1.0272727},35.46666667);
+tl.fromTo("#sky",{x:0},{x:24,duration:40.43333333,ease:"sine.inOut"},0);
+tl.fromTo("#havana",{scale:1},{scale:1.04,transformOrigin:"center bottom",duration:40.43333333,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;
+</script>
+</body></html>

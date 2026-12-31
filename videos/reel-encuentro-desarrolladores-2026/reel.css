@@ -1,0 +1,175 @@
+@font-face {
+  font-family: Barlow Condensed;
+  src: url("assets/brand/fonts/BarlowCondensed_700Bold.ttf");
+  font-weight: 700;
+  font-display: block;
+}
+@font-face {
+  font-family: Space Grotesk;
+  src: url("assets/brand/fonts/SpaceGrotesk_700Bold.ttf");
+  font-weight: 700;
+  font-display: block;
+}
+@font-face {
+  font-family: DM Mono;
+  src: url("assets/brand/fonts/DMMono_400Regular.ttf");
+  font-weight: 400;
+  font-display: block;
+}
+
+:root {
+  --carbon: #101012;
+  --orange: #ff6b21;
+  --cream: #ffedd2;
+  --panel: rgba(27, 24, 25, .84);
+}
+
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; }
+body { font-family: "Space Grotesk", sans-serif; color: var(--cream); background: var(--carbon); }
+#reel { width: 100%; height: 100%; position: relative; overflow: hidden; isolation: isolate; }
+h1, h2, p { margin: 0; }
+h1, h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; line-height: .91; }
+img { display: block; max-width: 100%; }
+.orange { color: var(--orange); }
+.safe { position: absolute; left: 72px; width: 846px; }
+.scene, .backdrop { position: absolute; inset: 0; overflow: hidden; }
+.scene { z-index: 2; }
+.kicker { font: 400 32px/1.15 "DM Mono", monospace; letter-spacing: .095em; text-transform: uppercase; }
+
+.glass {
+  border: 2px solid rgba(255, 237, 210, .28);
+  border-top-color: rgba(255, 237, 210, .53);
+  border-radius: 38px;
+  background: var(--panel);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255, 245, 223, .09);
+  backdrop-filter: blur(17px);
+}
+
+.backdrop {
+  background: var(--carbon) center / cover no-repeat;
+}
+.havana {
+  background-image: linear-gradient(180deg, rgba(16,16,18,.37), rgba(16,16,18,.56)),
+                    url("assets/art/havana.webp");
+  background-position: center, 32% center;
+}
+.podium {
+  background-image: linear-gradient(180deg, rgba(16,16,18,.33), rgba(16,16,18,.26) 58%, rgba(16,16,18,.64)),
+                    url("assets/art/tier.webp");
+  background-position: center, 51% center;
+}
+.learning {
+  background-image: linear-gradient(180deg, rgba(16,16,18,.52), rgba(16,16,18,.78) 53%, rgba(16,16,18,.52)),
+                    url("assets/art/learn.webp");
+  background-position: center, 51% center;
+}
+.city-light {
+  background-image: linear-gradient(180deg, rgba(16,16,18,.26), rgba(16,16,18,.50)),
+                    url("assets/art/havana.webp");
+  background-position: center, 37% center;
+}
+.sponsors-art.havana {
+  background-image: linear-gradient(180deg, rgba(16,16,18,.65), rgba(16,16,18,.49) 45%, rgba(16,16,18,.39)),
+                    url("assets/art/havana.webp");
+  background-position: center, 22% center;
+}
+.closer-art {
+  background-image: linear-gradient(180deg, rgba(16,16,18,.28), rgba(16,16,18,.54)),
+                    url("assets/art/havana.webp");
+  background-position: center, 34% center;
+}
+
+#camera-reframe { position: absolute; inset: 0; z-index: 1; overflow: hidden; }
+#presentador { display: block; width: 100%; height: 100%; object-fit: cover; }
+#opening { position: absolute; inset: 0; z-index: 2; }
+#open-title, #nerds { position: absolute; left: 72px; }
+#open-title { top: 1144px; width: 751px; min-height: 321px; padding: 25px 37px 32px; }
+#open-title h1 { font-size: 87px; letter-spacing: -.012em; line-height: .89; }
+#open-title h1 span { display: block; }
+#open-kicker { margin-bottom: 15px; }
+.title-mask { overflow: hidden; }
+.opening-logo { position: absolute; top: 21px; right: 24px; width: 80px; height: 80px; }
+#nerds { top: 1350px; display: flex; align-items: center; padding: 23px 29px; gap: 16px; font-size: 37px; }
+.signal { display: inline-block; flex: none; width: 15px; height: 15px; border-radius: 50%; background: var(--orange); }
+
+#room-reframe { position: absolute; z-index: 1; top: 744px; left: 72px; width: 936px; padding: 12px; }
+.window-header {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  height: 47px;
+  padding: 0 11px 10px;
+  font: 400 24px/1 "DM Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: .065em;
+}
+.window-header .signal { width: 10px; height: 10px; }
+.room-crop { height: 512px; border-radius: 22px; overflow: hidden; }
+#sala { display: block; width: 100%; height: 100%; object-fit: cover; }
+#year-heading { top: 324px; }
+#year h2 { font-size: 310px; letter-spacing: -.028em; line-height: .81; }
+#special { margin: 22px 0 0 9px; font-size: 57px; }
+.community-stats { top: 343px; display: grid; grid-template-columns: 1.39fr 1fr; gap: 22px; }
+.small-stat { min-height: 263px; display: flex; flex-direction: column; justify-content: center; padding: 23px 29px 30px; }
+.small-stat strong { font: 700 166px/.87 "Barlow Condensed", sans-serif; letter-spacing: -.025em; }
+.small-stat span { margin-top: 12px; text-transform: uppercase; font: 700 43px/.96 "Barlow Condensed", sans-serif; }
+#cubanos { top: 1363px; display: flex; align-items: center; gap: 30px; padding: 18px 28px; font-size: 42px; }
+#cubanos img { width: 331px; height: 60px; object-fit: contain; }
+
+#prize-card { top: 777px; padding: 54px 35px 62px; text-align: center; }
+#prize-card h2 { font-size: 266px; letter-spacing: -.025em; }
+#prize-card p { margin-top: 8px; font: 700 87px/.9 "Barlow Condensed", sans-serif; text-transform: uppercase; }
+
+.sponsors { top: 300px; }
+.section-heading h2 { font-size: 128px; letter-spacing: -.015em; }
+.section-heading .kicker { margin-bottom: 20px; }
+.premium-brand-list { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 68px; }
+.brand {
+  min-height: 177px;
+  display: grid;
+  place-items: center;
+  padding: 26px;
+  border-radius: 30px;
+}
+.premium-brand-list .brand { min-height: 208px; }
+.brand img { width: 100%; height: 83px; object-fit: contain; }
+.brand-light {
+  border-radius: 16px;
+  padding: 16px 19px;
+  background: #fbf8f4;
+}
+.brand-light img { height: auto; width: 294px; }
+.qvapay {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  color: var(--cream);
+  font-size: 74px;
+}
+.qvapay img { width: 115px; height: 68px; }
+.partners-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 62px; }
+.partners-grid .brand { min-height: 187px; }
+#limbatus-card img { max-width: 312px; }
+#capo-card img { max-width: 303px; }
+#avangenio-card img { max-width: 298px; }
+.telson { font-size: 39px; text-align: center; }
+
+#live-heading { top: 330px; }
+.event-mark { width: 112px; height: 112px; }
+#live-heading .event-mark { margin: 0 0 42px -7px; }
+#platforms { top: 1040px; }
+#platforms .kicker { margin-bottom: 23px; }
+#platforms .signal { margin-right: 6px; }
+.platform-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 19px; }
+.platform { display: grid; place-items: center; min-height: 142px; font-size: 59px; border-radius: 30px; }
+
+#closing-card { top: 690px; padding: 50px 31px 57px; text-align: center; }
+#closing-card .event-mark { margin: 0 auto 28px; }
+#closing-card h2 { margin-top: 18px; font-size: 108px; letter-spacing: -.016em; }
+.site { display: inline-block; margin-top: 36px; padding: 18px 22px; background: #ff6b21; color: #171316; border-radius: 16px; font-size: 48px; letter-spacing: -.035em; }
+
+#open-title, #event-name, #open-kicker, #nerds, #room-reframe, #year-heading, #special,
+#developers, #countries, #cubanos, #prize-card, #premium-heading, #partners-heading,
+.brand, #live-heading, #platforms, .platform, #closing-card { opacity: 0; }

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-el-rodeo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Reinier</div><div class="zone graphic beat-3-el-rodeo-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="54" y="19" width="730" height="150" rx="22" fill="#1B1E24" stroke="#4E5560"/><path class="trace beat-3-el-rodeo-trace" d="M98 66l35 27-35 27" stroke="#FF6B21" /><text class="item beat-3-el-rodeo-item" x="243" y="111" font-size="55" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">script</text><g class="item beat-3-el-rodeo-item"><rect class="" x="580" y="12" width="158" height="147" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="rule " d="M606 37h102" stroke="#B9BCC4" /><path class="rule " d="M606 61h85" stroke="#B9BCC4" /><path class="rule " d="M606 85h68" stroke="#FF6B21" /><path class="rule " d="M606 109h102" stroke="#B9BCC4" /><path class="rule " d="M606 133h85" stroke="#B9BCC4" /></g><path class="rtn beat-3-el-rodeo-rtn" d="M364 91q83-99 180 0l-30 0m30 0l-3-29" stroke="#FF6B21" /><path class="rtn beat-3-el-rodeo-rtn" d="M544 108q-83 99-180 0h30m-30 0 3 29" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-3-el-rodeo-phrase" style="font-size:110px">UN SCRIPT</strong></span><span><strong class="phrase accent beat-3-el-rodeo-phrase" style="font-size:110px">PARA LEERLO</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-el-rodeo-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-el-rodeo-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-3-el-rodeo-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.24);
+document.querySelectorAll(".beat-3-el-rodeo-rtn").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.64,ease:"power3.out"},2.49+i*1.01);});
+tl.fromTo(".beat-3-el-rodeo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.9);
+window.__timelines["beat-3-el-rodeo"]=tl;
+</script>
+</template></body></html>

@@ -1,0 +1,97 @@
+1
+00:00:00,133 --> 00:00:02,367
+Y ya están introduciendo
+entrevistas de
+
+2
+00:00:02,367 --> 00:00:04,967
+una mímica de código
+de producción.
+
+3
+00:00:04,967 --> 00:00:07,067
+Y te dicen, tenemos
+un problema aquí.
+
+4
+00:00:07,067 --> 00:00:10,800
+Mira este código.
+Dime qué podemos hacer.
+
+5
+00:00:10,800 --> 00:00:12,533
+O si tuvieses un agente,
+
+6
+00:00:12,533 --> 00:00:14,133
+¿qué le preguntarías?
+
+7
+00:00:14,133 --> 00:00:17,833
+¿Qué podemos saber de
+este fragmento de código
+
+8
+00:00:17,833 --> 00:00:19,567
+para ayudarnos a entender
+
+9
+00:00:19,567 --> 00:00:22,467
+por qué el throughput de la
+aplicación ha decrementado?
+
+10
+00:00:22,467 --> 00:00:25,000
+¿O por qué cuando hay
+200 usuarios
+
+11
+00:00:25,000 --> 00:00:28,367
+concurrentemente conectados,
+el Postgres se cae?
+
+12
+00:00:28,367 --> 00:00:30,000
+Y yo digo…
+
+13
+00:00:30,000 --> 00:00:31,833
+Cada vez veo que lo que hacen
+
+14
+00:00:31,833 --> 00:00:34,900
+es subirle más el nivel
+a las entrevistas.
+
+15
+00:00:34,900 --> 00:00:36,400
+Y hay que seguir estudiando.
+
+16
+00:00:36,400 --> 00:00:38,467
+No puede ser sentarte a ver
+el noticiero
+
+17
+00:00:38,467 --> 00:00:41,333
+en lo que la IA va
+haciendo el código.
+
+18
+00:00:41,333 --> 00:00:42,267
+Así es como lo veo.
+
+19
+00:00:42,267 --> 00:00:44,500
+Depende del dominio,
+depende de la complejidad.
+
+20
+00:00:44,500 --> 00:00:46,533
+Y cada vez es más difícil
+llegar ahí,
+
+21
+00:00:46,533 --> 00:00:49,300
+porque están subiendo la parada
+de lo que están preguntando.

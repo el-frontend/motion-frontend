@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-el-equipo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-2-el-equipo-person" style="top:827px;font-size:38px">Manuel</div><div class="zone energy beat-2-el-equipo-energy" style="top:931px;"><svg class="graph " viewBox="0 0 838 238" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="135" y="15" width="538" height="205" rx="24" fill="#1B1E24" stroke="#FFEDD2"/><rect class="" x="675" y="78" width="29" height="73" rx="7" fill="#FFEDD2" stroke="#FFEDD2"/><rect class="remain " x="164" y="44" width="104" height="145" rx="7" fill="#FF6B21" stroke="none"/><rect class="cell beat-2-el-equipo-cell" x="289" y="44" width="104" height="145" rx="7" fill="#FF6B21" stroke="none"/><rect class="cell beat-2-el-equipo-cell" x="414" y="44" width="104" height="145" rx="7" fill="#FF6B21" stroke="none"/><rect class="cell beat-2-el-equipo-cell" x="539" y="44" width="104" height="145" rx="7" fill="#FF6B21" stroke="none"/></svg></div><div class="zone headline " style="top:1188px;"><span><strong class="phrase accent beat-2-el-equipo-phrase" style="font-size:116px">BAJO CONSUMO</strong></span></div><div class="zone headline " style="top:491px;"><span><strong class="question beat-2-el-equipo-question" style="font-size:122px">¿Y SI SE VA</strong></span><span><strong class="question accent beat-2-el-equipo-question" style="font-size:122px">LA CORRIENTE?</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-el-equipo-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.61);
+tl.fromTo(".beat-2-el-equipo-energy", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.6);
+tl.fromTo(".beat-2-el-equipo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.74);
+tl.to(".beat-2-el-equipo-person", {"opacity":0,"duration":0.17,"ease":"sine.inOut"}, 1.5);
+tl.fromTo(".beat-2-el-equipo-question", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.8);
+tl.to(".beat-2-el-equipo-cell", {"fill":"#323236","duration":0.3,"ease":"power2.in","stagger":{"each":0.37,"from":"end"}}, 2);
+window.__timelines["beat-2-el-equipo"]=tl;
+</script>
+</template></body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>PAT-02 · ¿Cómo se paga a un equipo en Cuba?</title>
+<link rel="stylesheet" href="reel.css">
+<script src="assets/vendor/gsap.min.js"></script></head><body>
+<main id="reel" data-composition-id="main" data-duration="36.36666667" data-width="1080" data-height="1920" data-start="0" data-fps="30">
+<div id="footer"><div id="havana" data-layout-allow-overflow></div></div><div id="sky"></div>
+<div id="brand"><img src="assets/brand/logo/ElFrontend-logo.svg" alt="ElFrontend"><span>ENCUENTRO</span><span class="accent">2026</span></div>
+<div class="toma" id="ventana-1" style="width:660px;height:486px"><video id="toma-1" class="clip" data-start="0" data-duration="5.0333323299999995" data-track-index="0" src="assets/tomas/plano-1.mp4" muted playsinline></video></div>
+<div class="toma" id="ventana-2" style="width:660px;height:486px"><video id="toma-2" class="clip" data-start="5.03333333" data-duration="31.33333333" data-track-index="0" src="assets/tomas/plano-2.mp4" muted playsinline></video></div>
+<audio id="directo" class="clip" data-start="0" data-duration="36.36666667" data-track-index="1" src="assets/tomas/directo.wav"></audio>
+<div id="beat-1-qvapay" class="clip" data-start="0" data-duration="5.03333333" data-track-index="2" data-composition-id="beat-1-qvapay" data-composition-src="compositions/beat-1-qvapay.html" data-width="1080" data-height="1920"></div>
+<div id="beat-2-las-nominas" class="clip" data-start="5.03333333" data-duration="15.83333333" data-track-index="2" data-composition-id="beat-2-las-nominas" data-composition-src="compositions/beat-2-las-nominas.html" data-width="1080" data-height="1920"></div>
+<div id="beat-3-el-cobro" class="clip" data-start="20.86666667" data-duration="11.16666667" data-track-index="2" data-composition-id="beat-3-el-cobro" data-composition-src="compositions/beat-3-el-cobro.html" data-width="1080" data-height="1920"></div>
+<div id="beat-4-agradecimiento" class="clip" data-start="32.03333333" data-duration="4.33333333" data-track-index="2" data-composition-id="beat-4-agradecimiento" data-composition-src="compositions/beat-4-agradecimiento.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-1" class="clip" data-start="0.13333333" data-duration="7.83333333" data-track-index="3" data-composition-id="subtitulos-1" data-composition-src="compositions/subtitulos-1.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-2" class="clip" data-start="7.96666667" data-duration="8.73333333" data-track-index="3" data-composition-id="subtitulos-2" data-composition-src="compositions/subtitulos-2.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-3" class="clip" data-start="16.7" data-duration="8" data-track-index="3" data-composition-id="subtitulos-3" data-composition-src="compositions/subtitulos-3.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-4" class="clip" data-start="24.7" data-duration="5.9" data-track-index="3" data-composition-id="subtitulos-4" data-composition-src="compositions/subtitulos-4.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-5" class="clip" data-start="30.6" data-duration="5.76666667" data-track-index="3" data-composition-id="subtitulos-5" data-composition-src="compositions/subtitulos-5.html" data-width="1080" data-height="1920"></div>
+</main>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#ventana-1",{"x":77,"y":617,"scale":1.2651515},0);
+tl.fromTo("#ventana-1",{"x":77,"y":617,"scale":1.2651515},{"x":56,"y":606,"scale":1.330303,"duration":0.72,"ease":"sine.inOut","immediateRender":false},0);
+tl.set("#ventana-2",{"x":56,"y":606,"scale":1.330303},0);
+tl.fromTo("#ventana-2",{"x":56,"y":606,"scale":1.330303},{"x":87,"y":395,"scale":1.2348485,"duration":0.72,"ease":"sine.inOut","immediateRender":false},5.0333333);
+tl.fromTo("#ventana-2",{"x":87,"y":395,"scale":1.2348485},{"x":60,"y":394,"scale":1.3166667,"duration":0.72,"ease":"sine.inOut","immediateRender":false},10.52);
+tl.fromTo("#ventana-2",{"x":60,"y":394,"scale":1.3166667},{"x":87,"y":395,"scale":1.2348485,"duration":0.72,"ease":"sine.inOut","immediateRender":false},20.9);
+tl.fromTo("#ventana-2",{"x":87,"y":395,"scale":1.2348485},{"x":56,"y":606,"scale":1.330303,"duration":0.72,"ease":"sine.inOut","immediateRender":false},32.0666667);
+tl.fromTo("#sky",{x:0},{x:24,duration:36.36666667,ease:"sine.inOut"},0);
+tl.fromTo("#havana",{scale:1},{scale:1.04,transformOrigin:"center bottom",duration:36.36666667,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;
+</script>
+</body></html>

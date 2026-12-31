@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-bloqueo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-2-bloqueo-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="79" y="47" width="674" height="96" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><rect class="fuel beat-2-bloqueo-fuel" x="98" y="68" width="635" height="54" rx="8" fill="#FF6B21" stroke="none"/></svg></div><div class="zone headline " style="top:1213px;"><span><strong class="phrase accent beat-2-bloqueo-phrase" style="font-size:101px">¿Y AHORA QUÉ?</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-bloqueo-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.47);
+tl.to(".beat-2-bloqueo-fuel", {"scaleX":0.023,"transformOrigin":"left center","duration":1.45,"ease":"sine.inOut"}, 0.52);
+tl.fromTo(".beat-2-bloqueo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.28);
+window.__timelines["beat-2-bloqueo"]=tl;
+</script>
+</template></body></html>

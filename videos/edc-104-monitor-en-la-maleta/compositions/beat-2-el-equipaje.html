@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-el-equipaje" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-2-el-equipaje-person" style="top:827px;font-size:38px">Dariel</div><div class="zone graphic beat-2-el-equipaje-graphic" style="top:887px;"><svg class="graph " viewBox="0 0 838 212" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><g class="bag beat-2-el-equipaje-bag"><rect class="" x="79" y="33" width="680" height="165" rx="19" fill="none" stroke="#AFB6C3"/><path class="case-border " d="M362 31V10h111v21M116 36v159M722 36v159" stroke="#AFB6C3" /></g><g class="item beat-2-el-equipaje-item"><rect class="" x="144" y="57" width="216" height="96" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="stand " d="M252 157v18m-56 0h112" stroke="#FFEDD2" /></g><g class="book beat-2-el-equipaje-book"><rect class="" x="495" y="54.82" width="178" height="110.36" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="base " d="M484.32 175.86h199.36" stroke="#FFEDD2" /></g><path class="trace beat-2-el-equipaje-trace" d="M394 107h58m-29-29v58" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-2-el-equipaje-phrase" style="font-size:110px">MONITOR</strong></span><span><strong class="phrase accent beat-2-el-equipaje-phrase" style="font-size:110px">+ LAPTOP</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-el-equipaje-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.61);
+tl.fromTo(".beat-2-el-equipaje-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.55);
+document.querySelectorAll(".beat-2-el-equipaje-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.77+i*0.19);});
+tl.fromTo(".beat-2-el-equipaje-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.74);
+tl.fromTo(".beat-2-el-equipaje-book", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.58);
+tl.fromTo(".beat-2-el-equipaje-bag", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 4.27);
+tl.fromTo(".beat-2-el-equipaje-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.66);
+tl.to(".beat-2-el-equipaje-bag", {"stroke":"#FF6B21","duration":1.11,"ease":"sine.inOut"}, 7.4);
+window.__timelines["beat-2-el-equipaje"]=tl;
+</script>
+</template></body></html>

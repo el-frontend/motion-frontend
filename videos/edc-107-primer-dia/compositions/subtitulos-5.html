@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-zr31" id="root" data-composition-id="subtitulos-5" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-p7gn" id="cue-17" class="clip caption-cue" data-start="0" data-duration="2.1" data-track-index="0">
+          <p data-hf-id="hf-6a3b" class="caption" style="font-size: 49px">
+            <span data-hf-id="hf-9usm">Y me cargué el <em data-hf-id="hf-dayc">servidor completo</em>.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-ysaj" id="cue-18" class="clip caption-cue" data-start="2.13333333" data-duration="1.83333333" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-83cz">Es clásico. Siempre que</span><span data-hf-id="hf-r4us">se habla de Frank,</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-qbz9" id="cue-19" class="clip caption-cue" data-start="3.96666667" data-duration="1.7" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px"><span data-hf-id="hf-iw7m">se habla del servidor.</span></p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-17 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-18 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 2.13333333);
+        tl.fromTo("#cue-19 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 3.96666667);
+        window.__timelines["subtitulos-5"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

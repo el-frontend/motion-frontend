@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-la-imitacion" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">José Alejandro</div><div class="zone graphic beat-3-la-imitacion-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><g class="reply1 beat-3-la-imitacion-reply1"><rect class="" x="37" y="4" width="480" height="80" rx="24" fill="#FFEDD2" stroke="none"/><text class="msg " x="277" y="61" font-size="51" font-family="Space" font-weight="700" fill="#1B1E24" text-anchor="middle" stroke="none">You are right</text></g><g class="reply2 beat-3-la-imitacion-reply2"><rect class="" x="321" y="101" width="480" height="80" rx="24" fill="#FF6B21" stroke="none"/><text class="msg " x="561" y="158" font-size="51" font-family="Space" font-weight="700" fill="#1B1E24" text-anchor="middle" stroke="none">You are right</text></g></svg></div><div class="zone headline " style="top:1132px;"><span><strong class="phrase accent beat-3-la-imitacion-phrase" style="font-size:121px">¿OTRA VEZ?</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-la-imitacion-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+tl.fromTo(".beat-3-la-imitacion-reply1", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.1);
+tl.fromTo(".beat-3-la-imitacion-reply2", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.79);
+tl.to(".beat-3-la-imitacion-reply2", {"x":-28,"repeat":1,"yoyo":true,"duration":0.27,"ease":"sine.inOut"}, 2.71);
+tl.fromTo(".beat-3-la-imitacion-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.7);
+window.__timelines["beat-3-la-imitacion"]=tl;
+</script>
+</template></body></html>

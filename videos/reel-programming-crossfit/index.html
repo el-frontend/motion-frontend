@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es" data-resolution="portrait">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1080, height=1920">
+  <title>Programming x Crossfit · ElFrontend</title>
+  <script src="assets/gsap.min.js"></script>
+  <style>
+    @font-face { font-family:"Inter"; font-weight:400; src:url("assets/brand/fonts/Inter-400.ttf") format("truetype"); }
+    @font-face { font-family:"Inter"; font-weight:700; src:url("assets/brand/fonts/Inter-700.ttf") format("truetype"); }
+    :root {
+      --negro:#000000; --carbon:#101114; --blanco:#FFFFFF; --naranja:#FC5F01;
+      --cristal:#F7F9FC; --base:#EBEEF2;
+    }
+    * { box-sizing:border-box; margin:0; }
+    html, body, #reel { width:100%; height:100%; overflow:hidden; background:var(--negro); }
+    #reel { position:relative; font:700 68px/1.18 "Inter",sans-serif; color:var(--blanco); }
+    #reel > .clip, #camara-oficina, #camara-oficina > video {
+      position:absolute; inset:0; width:100%; height:100%;
+    }
+    video { object-fit:cover; }
+    #camara-oficina { transform-origin:100% 0; }
+    #reel > [data-composition-src] { z-index:2; }
+    .vidrio {
+      color:var(--carbon);
+      background:linear-gradient(174deg,rgba(247,249,252,.985),rgba(235,238,242,.93));
+      border:3px solid rgba(255,255,255,.94);
+      border-radius:32px;
+      box-shadow:0 4px 0 8px rgba(16,17,20,.23), 0 12px 28px rgba(16,17,20,.15);
+    }
+    .acento {
+      display:block; width:64px; height:8px; border-radius:4px;
+      background:var(--naranja); transform-origin:left center;
+    }
+    .banda-ejercicio {
+      position:absolute; left:72px; bottom:424px;
+      width:max-content; max-width:846px;
+    }
+    .desplazamiento { width:max-content; }
+    .placa { width:max-content; padding:22px 32px 20px; }
+    .nombre {
+      display:block; font-size:var(--tamano); white-space:nowrap;
+      margin-top:10px; letter-spacing:-.035em;
+    }
+    .centrado {
+      position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+      flex-direction:column; white-space:nowrap; text-align:center;
+    }
+    .mascara { overflow:hidden; width:100%; }
+    .linea { display:block; width:100%; line-height:1.2; letter-spacing:-.05em; }
+  </style>
+  <script>
+    window.animarEjercicio = function (tl, nodo, entrada, duracion = 2) {
+      const acento = nodo.querySelector(".acento");
+      tl.fromTo(nodo, {y:32, opacity:0}, {y:0, opacity:1, duration:.36, ease:"power3.out"}, entrada);
+      tl.fromTo(acento, {scaleX:0}, {scaleX:1, duration:.36, ease:"expo.out"}, entrada + .08);
+      tl.to(nodo, {y:20, opacity:0, duration:.18, ease:"power2.in"}, duracion - .18);
+    };
+  </script>
+</head>
+<body>
+  <div data-hf-id="hf-mflr" id="reel" data-composition-id="main" data-width="1080" data-height="1920" data-duration="22" data-fps="30">
+    <!-- Metraje sin pista de sonido. Los huecos de la primera pista corresponden a las cartelas y la firma. -->
+    <!-- El recorte 4K ya excluye la segunda mesa. Solo se amplía el metraje. -->
+    <div id="camara-oficina" data-layout-allow-overflow>
+      <video data-hf-id="hf-b6a4" id="v-oficina" class="clip" src="assets/clips/oficina.mp4" muted playsinline data-start="0" data-duration="3.6" data-media-start="0.2" data-track-index="0"></video>
+    </div>
+    <video data-hf-id="hf-x3xh" id="v-walk" class="clip" src="assets/clips/hand_stand_walk.mp4" muted playsinline data-start="6" data-duration="2" data-media-start="1.8" data-track-index="0"></video>
+    <video data-color-grading='{"adjust":{"exposure":0.04,"highlights":-0.16,"shadows":0.22}}' data-hf-id="hf-2v22" id="v-push" class="clip" src="assets/clips/handstand_push_up.mp4" muted playsinline data-start="8" data-duration="2" data-media-start="0.2" data-track-index="0"></video>
+    <video data-hf-id="hf-ezw4" id="v-pistols" class="clip" src="assets/clips/pistols.mp4" muted playsinline data-start="10" data-duration="2" data-track-index="0"></video>
+    <video data-color-grading='{"adjust":{"contrast":0.055,"highlights":-0.26,"whites":-0.11}}' data-hf-id="hf-lkue" id="v-butterfly" class="clip" src="assets/clips/pull_ups_butterfly.mp4" muted playsinline data-start="12" data-duration="2" data-media-start="0.9" data-track-index="0"></video>
+    <video data-hf-id="hf-12f2" id="v-barra" class="clip" src="assets/clips/muscle_up.mp4" muted playsinline data-start="14" data-duration="2" data-media-start="1.9" data-track-index="0"></video>
+    <video data-hf-id="hf-zsba" id="v-anillas" class="clip" src="assets/clips/ring_muscle_up.mp4" muted playsinline data-start="16" data-duration="2.5" data-media-start="1.4" data-track-index="0"></video>
+
+    <div data-hf-id="hf-nr6u" id="t-oficina" class="clip" data-composition-id="oficina" data-composition-src="compositions/01-oficina.html" data-start="0" data-duration="3.6" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-w2ty" id="t-puente" class="clip" data-composition-id="puente" data-composition-src="compositions/02-puente.html" data-start="3.6" data-duration="2.4" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-qk96" id="t-walk" class="clip" data-composition-id="walk" data-composition-src="compositions/03-walk.html" data-start="6" data-duration="2" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-osrm" id="t-push" class="clip" data-composition-id="push" data-composition-src="compositions/04-push.html" data-start="8" data-duration="2" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-keun" id="t-pistols" class="clip" data-composition-id="pistols" data-composition-src="compositions/05-pistols.html" data-start="10" data-duration="2" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-623o" id="t-butterfly" class="clip" data-composition-id="butterfly" data-composition-src="compositions/06-butterfly.html" data-start="12" data-duration="2" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-xy1u" id="t-barra" class="clip" data-composition-id="barra" data-composition-src="compositions/07-barra.html" data-start="14" data-duration="2" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-bpdm" id="t-anillas" class="clip" data-composition-id="anillas" data-composition-src="compositions/08-anillas.html" data-start="16" data-duration="2.5" data-track-index="1" data-width="1080" data-height="1920"></div>
+    <div data-hf-id="hf-01ao" id="t-cierre" class="clip" data-composition-id="cierre" data-composition-src="compositions/09-cierre.html" data-start="18.5" data-duration="1.5" data-track-index="1" data-width="1080" data-height="1920"></div>
+
+    <div id="t-firma" class="clip" data-composition-id="firma" data-composition-src="compositions/10-firma.html" data-start="20" data-duration="2" data-track-index="1" data-width="1080" data-height="1920"></div>
+
+    <!-- Lectura real a velocidad original. La segunda toma también sirve para la barra. -->
+    <audio id="voz-oficina" src="assets/vo/oficina.wav" data-start="0.1" data-duration="3.10" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-puente" src="assets/vo/puente.wav" data-start="3.6" data-duration="2" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-walk" src="assets/vo/walk.wav" data-start="6" data-duration="0.90" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-push" src="assets/vo/push.wav" data-start="8" data-duration="1.10" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-pistols" src="assets/vo/pistols.wav" data-start="10" data-duration="1.20" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-butterfly" src="assets/vo/butterfly.wav" data-start="12" data-duration="1.15" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-barra" src="assets/vo/push.wav" data-start="14.08" data-duration="1.10" data-track-index="2" data-volume="1"></audio>
+    <audio id="voz-anillas" src="assets/vo/anillas.wav" data-start="16" data-duration="1.75" data-track-index="2" data-volume="1"></audio>
+
+    <!-- Las mismas pulsaciones acompañan el teclado y las tres líneas finales. -->
+    <audio id="teclas-oficina" src="assets/vo/teclas.wav" data-start="0" data-duration="0.70" data-track-index="3" data-volume="0.40"></audio>
+    <audio id="teclas-cierre" src="assets/vo/teclas.wav" data-start="18.5" data-duration="0.70" data-track-index="3" data-volume="1"></audio>
+
+    <!-- La música oficial entra con los apoyos y resuelve al aparecer la firma. -->
+    <audio id="musica" data-timeline-role="music" src="assets/clips/musica.wav" data-start="6" data-duration="16" data-track-index="4" data-volume="1"
+      data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.49},{&quot;t&quot;:0.12,&quot;v&quot;:0.22},{&quot;t&quot;:0.77,&quot;v&quot;:0.22},{&quot;t&quot;:1.06,&quot;v&quot;:0.41},{&quot;t&quot;:1.78,&quot;v&quot;:0.41},{&quot;t&quot;:1.98,&quot;v&quot;:0.22},{&quot;t&quot;:2.96,&quot;v&quot;:0.22},{&quot;t&quot;:3.25,&quot;v&quot;:0.43},{&quot;t&quot;:3.84,&quot;v&quot;:0.43},{&quot;t&quot;:4.06,&quot;v&quot;:0.22},{&quot;t&quot;:4.99,&quot;v&quot;:0.22},{&quot;t&quot;:5.25,&quot;v&quot;:0.42},{&quot;t&quot;:5.8,&quot;v&quot;:0.42},{&quot;t&quot;:6.04,&quot;v&quot;:0.23},{&quot;t&quot;:7.1,&quot;v&quot;:0.23},{&quot;t&quot;:7.4,&quot;v&quot;:0.41},{&quot;t&quot;:7.89,&quot;v&quot;:0.41},{&quot;t&quot;:8.09,&quot;v&quot;:0.22},{&quot;t&quot;:9.06,&quot;v&quot;:0.22},{&quot;t&quot;:9.34,&quot;v&quot;:0.41},{&quot;t&quot;:9.78,&quot;v&quot;:0.41},{&quot;t&quot;:10,&quot;v&quot;:0.21},{&quot;t&quot;:11.62,&quot;v&quot;:0.21},{&quot;t&quot;:12.09,&quot;v&quot;:0.55},{&quot;t&quot;:12.5,&quot;v&quot;:0.64},{&quot;t&quot;:13.68,&quot;v&quot;:0.74},{&quot;t&quot;:14,&quot;v&quot;:0.87},{&quot;t&quot;:16,&quot;v&quot;:0.87}]}]}"></audio>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const principal = gsap.timeline({paused:true});
+    principal.fromTo("#camara-oficina", {scale:1}, {scale:1.068, duration:3.40, ease:"sine.inOut"}, .05);
+    window.__timelines["main"] = principal;
+  </script>
+</body>
+</html>

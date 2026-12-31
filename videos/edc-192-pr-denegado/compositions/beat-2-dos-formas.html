@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-dos-formas" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-2-dos-formas-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="81" y="16" width="219" height="159" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="rule " d="M123 48h137" stroke="#FFEDD2" /><path class="rule " d="M123 80h137" stroke="#FF6B21" /><path class="rule " d="M123 112h137" stroke="#FFEDD2" /><path class="rule " d="M123 144h137" stroke="#FFEDD2" /><path class="trace beat-2-dos-formas-trace" d="M354 95h119l-24-24m24 24-24 24" stroke="#FF6B21" /><rect class="item beat-2-dos-formas-item" x="536" y="12" width="209" height="33" rx="5" fill="#FF6B21" stroke="none"/><rect class="item beat-2-dos-formas-item" x="536" y="56" width="209" height="33" rx="5" fill="#FFEDD2" stroke="none"/><rect class="item beat-2-dos-formas-item" x="536" y="100" width="209" height="33" rx="5" fill="#FFEDD2" stroke="none"/><rect class="item beat-2-dos-formas-item" x="536" y="144" width="209" height="33" rx="5" fill="#FFEDD2" stroke="none"/></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-2-dos-formas-phrase" style="font-size:88px">MUCHOS PR</strong></span><span><strong class="phrase accent beat-2-dos-formas-phrase" style="font-size:88px">POCO CÓDIGO</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-dos-formas-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.47);
+document.querySelectorAll(".beat-2-dos-formas-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.52,ease:"power3.out"},0.6699999999999999+i*0.17);});
+tl.fromTo(".beat-2-dos-formas-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.61);
+tl.fromTo(".beat-2-dos-formas-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.41);
+tl.to(".beat-2-dos-formas-graphic", {"x":22,"duration":0.71,"ease":"sine.inOut"}, 6.4);
+window.__timelines["beat-2-dos-formas"]=tl;
+</script>
+</template></body></html>

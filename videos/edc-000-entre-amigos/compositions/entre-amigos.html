@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-z96o" id="root" data-composition-id="entre-amigos" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-6639" class="zone hook cierre-text" style="top: 948px; font-size: 99px">TERMINÓ SIENDO</div>
+          <div data-hf-id="hf-jwv4" class="zone hook cierre-text" style="top: 1048px; font-size: 106px">UN ENCUENTRO</div>
+          <div data-hf-id="hf-1fou" class="zone hook cierre-text accent" style="top: 1154px; font-size: 135px">ENTRE AMIGOS.</div>
+          <div data-hf-id="hf-amb4" class="zone meet pregunta-cierre" style="top: 1387px; font-size: 52px">
+            ¿Cuál fue tu momento favorito?
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".cierre-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.31,
+        );
+        tl.fromTo(
+          ".pregunta-cierre",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          3.41,
+        );
+
+        window.__timelines["entre-amigos"] = tl;
+      </script></template
+    >
+  </body>
+</html>

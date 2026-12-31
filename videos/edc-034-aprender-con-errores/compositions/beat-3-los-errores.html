@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-los-errores" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Johan</div><div class="zone graphic beat-3-los-errores-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="54" y="19" width="730" height="150" rx="22" fill="#1B1E24" stroke="#4E5560"/><path class="trace beat-3-los-errores-trace" d="M98 66l35 27-35 27" stroke="#FF6B21" /><path class="trace beat-3-los-errores-trace" d="M178 93H362" stroke="#FFEDD2" /><path class="error beat-3-los-errores-error" d="M391 69l53 52m0-52-53 52" stroke="#FF6B21" /><path class="solution beat-3-los-errores-solution" d="M524 91H693" stroke="#FFEDD2" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-3-los-errores-phrase" style="font-size:110px">APRENDER</strong></span><span><strong class="phrase accent beat-3-los-errores-phrase" style="font-size:110px">CON ERRORES</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-los-errores-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-los-errores-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-3-los-errores-error", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.94);
+document.querySelectorAll(".beat-3-los-errores-solution").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.78,ease:"power3.out"},6.5+i*0.12);});
+tl.to(".beat-3-los-errores-error", {"opacity":0.14,"duration":0.36,"ease":"sine.inOut"}, 6.25);
+tl.fromTo(".beat-3-los-errores-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 4.3);
+window.__timelines["beat-3-los-errores"]=tl;
+</script>
+</template></body></html>

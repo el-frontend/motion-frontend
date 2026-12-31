@@ -1,0 +1,62 @@
+1
+00:00:00,000 --> 00:00:02,567
+Nunca pensé que fuera
+tanta gente a apoyar esto.
+
+2
+00:00:02,567 --> 00:00:04,267
+Mi nombre es Reinier Hernández.
+
+3
+00:00:04,267 --> 00:00:06,700
+Soy ingeniero de software cubano,
+
+4
+00:00:06,700 --> 00:00:08,633
+radicado en Surinam
+
+5
+00:00:08,633 --> 00:00:11,367
+y fundador de Limbatus.
+
+6
+00:00:11,367 --> 00:00:13,667
+Tenemos también Avangenio,
+que ya estuve hablando de ellos,
+
+7
+00:00:13,667 --> 00:00:17,167
+que nos prestaron las oficinas
+para poder hacer esta charla.
+
+8
+00:00:17,167 --> 00:00:19,667
+Y también tenemos
+a otro patrocinador
+
+9
+00:00:19,667 --> 00:00:21,733
+que se llama Capo Digital,
+
+10
+00:00:21,733 --> 00:00:24,200
+que es una compañía
+que se dedica
+
+11
+00:00:24,200 --> 00:00:26,367
+a desarrollo de software.
+
+12
+00:00:26,367 --> 00:00:28,233
+Los muchachos de Telson Security,
+
+13
+00:00:28,233 --> 00:00:30,400
+que van a estar dando
+asesorías de seguridad.
+
+14
+00:00:30,400 --> 00:00:32,433
+Muchísimas gracias
+a los patrocinadores.

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-cku9" id="root" data-composition-id="subtitulos-1" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-n732" id="cue-1" class="clip caption-cue" data-start="0" data-duration="1.36666667" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-wcc3">Puede que las <em data-hf-id="hf-d00o">pruebas pasen</em>,</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-4uc4" id="cue-2" class="clip caption-cue" data-start="1.36666667" data-duration="1.53333333" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-xr67">pero las pruebas</span><span data-hf-id="hf-vdtb">no las escribiste tú.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-qou8" id="cue-3" class="clip caption-cue" data-start="2.9" data-duration="1.26666667" data-track-index="0">
+          <p data-hf-id="hf-yjv7" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-muzv">Las pruebas las escribió <em data-hf-id="hf-qni6">la IA</em>.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-g1bd" id="cue-4" class="clip caption-cue" data-start="4.3" data-duration="1.9" data-track-index="0">
+          <p data-hf-id="hf-yy68" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-u2cx">Y <em data-hf-id="hf-xzs2">la IA</em> va a escribir las pruebas</span>
+          </p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-1 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-2 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 1.36666667);
+        tl.fromTo("#cue-3 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 2.9);
+        tl.fromTo("#cue-4 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 4.3);
+        window.__timelines["subtitulos-1"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

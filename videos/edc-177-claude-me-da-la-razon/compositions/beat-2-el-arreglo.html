@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-el-arreglo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-2-el-arreglo-person" style="top:827px;font-size:38px">José Alejandro</div><div class="zone graphic beat-2-el-arreglo-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="box beat-2-el-arreglo-box" x="31" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="box beat-2-el-arreglo-box" x="110" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="box beat-2-el-arreglo-box" x="189" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="box beat-2-el-arreglo-box" x="268" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="box beat-2-el-arreglo-box" x="347" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="box beat-2-el-arreglo-box" x="426" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="box beat-2-el-arreglo-box" x="505" y="61" width="69" height="69" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><path class="shift beat-2-el-arreglo-shift" d="M596 95H665l-18-18m18 18-18 18" stroke="#FF6B21" /><rect class="keybox beat-2-el-arreglo-keybox" x="689" y="45" width="101" height="101" rx="18" fill="#1B1E24" stroke="#FF6B21"/><circle class="keybox beat-2-el-arreglo-keybox" cx="739" cy="95" r="15" fill="#FF6B21" stroke="none"/></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-2-el-arreglo-phrase" style="font-size:110px">ARREGLO</strong></span><span><strong class="hash accent beat-2-el-arreglo-hash" style="font-size:110px">HASH MAP</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-el-arreglo-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.61);
+tl.fromTo(".beat-2-el-arreglo-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.55);
+tl.to(".beat-2-el-arreglo-box", {"fill":"#FF6B21","duration":0.23,"stagger":0.26,"ease":"power2.out"}, 0.92);
+document.querySelectorAll(".beat-2-el-arreglo-shift").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.54,ease:"power3.out"},3.13+i*0.12);});
+tl.fromTo(".beat-2-el-arreglo-keybox", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.36);
+tl.fromTo(".beat-2-el-arreglo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.21);
+tl.fromTo(".beat-2-el-arreglo-hash", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.85);
+window.__timelines["beat-2-el-arreglo"]=tl;
+</script>
+</template></body></html>

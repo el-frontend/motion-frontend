@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-hoy" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Raúl Ignacio</div><div class="zone graphic beat-3-hoy-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="54" y="19" width="730" height="150" rx="22" fill="#1B1E24" stroke="#4E5560"/><path class="trace beat-3-hoy-trace" d="M98 66l35 27-35 27" stroke="#FF6B21" /><text class="item beat-3-hoy-item" x="367" y="118" font-size="72" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">IA</text><path class="cursor beat-3-hoy-cursor" d="M444 68v51" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1130px;"><span><strong class="phrase accent beat-3-hoy-phrase" style="font-size:120px">¿Y CON LA IA?</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-hoy-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-hoy-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-3-hoy-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.24);
+tl.to(".beat-3-hoy-cursor", {"opacity":0,"duration":0.51,"repeat":4,"yoyo":true,"ease":"sine.inOut"}, 0.59);
+tl.fromTo(".beat-3-hoy-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.64);
+window.__timelines["beat-3-hoy"]=tl;
+</script>
+</template></body></html>

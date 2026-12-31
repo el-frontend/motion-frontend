@@ -1,0 +1,38 @@
+1
+00:00:00,000 --> 00:00:01,367
+Puede que las pruebas pasen,
+
+2
+00:00:01,367 --> 00:00:02,900
+pero las pruebas
+no las escribiste tú.
+
+3
+00:00:02,900 --> 00:00:04,167
+Las pruebas las escribió la IA.
+
+4
+00:00:04,300 --> 00:00:06,200
+Y la IA va a escribir las pruebas
+
+5
+00:00:06,200 --> 00:00:07,933
+en función de lo que
+escribió en el código.
+
+6
+00:00:07,967 --> 00:00:09,467
+Ella va a decir que
+esto funciona así
+
+7
+00:00:09,467 --> 00:00:11,133
+porque ella lo puso así.
+
+8
+00:00:11,233 --> 00:00:12,967
+Claro, pero eso depende
+
+9
+00:00:12,967 --> 00:00:14,767
+de lo que tú le pongas.

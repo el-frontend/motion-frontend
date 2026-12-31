@@ -1,0 +1,88 @@
+1
+00:00:00,067 --> 00:00:01,967
+Para mí, y es muy controversial,
+
+2
+00:00:01,967 --> 00:00:05,333
+pero si tú estás escribiendo
+código hoy día,
+
+3
+00:00:05,333 --> 00:00:07,633
+y aún más si estás
+leyendo el código,
+
+4
+00:00:07,633 --> 00:00:10,767
+estás desperdiciando los
+recursos y el tiempo de la empresa.
+
+5
+00:00:10,767 --> 00:00:12,567
+En mi caso, yo estoy shippeando
+
+6
+00:00:12,567 --> 00:00:15,167
+unos 32 PR por día.
+
+7
+00:00:15,167 --> 00:00:16,967
+Es una locura
+la cantidad de código
+
+8
+00:00:16,967 --> 00:00:20,000
+y en la cantidad de proyectos
+que estoy trabajando.
+
+9
+00:00:20,000 --> 00:00:22,100
+Y sí, eso no excluye…
+
+10
+00:00:22,100 --> 00:00:24,667
+Usar full IA no excluye
+
+11
+00:00:24,667 --> 00:00:27,967
+abstraerte de la responsabilidad
+de entender lo que estás haciendo.
+
+12
+00:00:27,967 --> 00:00:31,967
+Y ahí es donde yo dedico
+mucho tiempo en entender,
+
+13
+00:00:31,967 --> 00:00:35,167
+hacer los guardrails,
+hacer todos los workflows,
+
+14
+00:00:35,167 --> 00:00:37,200
+dejar eso 100 % fijo,
+
+15
+00:00:37,200 --> 00:00:40,867
+con varios sistemas
+de testing end-to-end,
+
+16
+00:00:40,867 --> 00:00:44,167
+testing, obviamente,
+lo que hace por patrón,
+
+17
+00:00:44,167 --> 00:00:47,067
+por defecto,
+los unitarios y demás.
+
+18
+00:00:47,067 --> 00:00:49,733
+En fin, es construir
+una herramienta bien fuerte,
+
+19
+00:00:49,733 --> 00:00:54,300
+bien fundamental, que después
+te permita ir a esa velocidad.

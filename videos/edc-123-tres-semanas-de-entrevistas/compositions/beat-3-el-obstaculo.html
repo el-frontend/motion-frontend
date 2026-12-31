@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-el-obstaculo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-3-el-obstaculo-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="151" y="7" width="535" height="176" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><g class="item beat-3-el-obstaculo-item"><circle class="" cx="253" cy="93" r="69" fill="#FFEDD2" stroke="none"/><circle class="" cx="253" cy="93" r="62" fill="#1B1E24" stroke="none"/><circle class="" cx="253" cy="77" r="21" fill="#FFEDD2" stroke="none"/><path class="shoulders " d="M220 126q3-40 33-22q30-18 33 22z" stroke="#FFEDD2" fill="#FFEDD2"/></g><path class="trace beat-3-el-obstaculo-trace" d="M357 52h258M357 95h209M357 138h167" stroke="#FFEDD2" /></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-3-el-obstaculo-phrase" style="font-size:88px">ITALIA</strong></span><span><strong class="phrase accent beat-3-el-obstaculo-phrase" style="font-size:88px">COMO ESTUDIANTE</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-el-obstaculo-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-el-obstaculo-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.52,ease:"power3.out"},0.25+i*0.17);});
+tl.fromTo(".beat-3-el-obstaculo-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.19);
+tl.fromTo(".beat-3-el-obstaculo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.81);
+window.__timelines["beat-3-el-obstaculo"]=tl;
+</script>
+</template></body></html>

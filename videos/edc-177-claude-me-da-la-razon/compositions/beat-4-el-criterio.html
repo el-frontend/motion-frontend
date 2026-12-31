@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-el-criterio" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">José Alejandro</div><div class="zone graphic beat-4-el-criterio-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="trace beat-4-el-criterio-trace" d="M419 74V100H197V140" stroke="#FF6B21" /><path class="trace beat-4-el-criterio-trace" d="M419 74V100H419V140" stroke="#FF6B21" /><path class="trace beat-4-el-criterio-trace" d="M419 74V100H641V140" stroke="#FF6B21" /><circle class="item beat-4-el-criterio-item" cx="419" cy="46" r="34" fill="#FF6B21" stroke="none"/><circle class="item beat-4-el-criterio-item" cx="197" cy="147" r="29" fill="#FFEDD2" stroke="none"/><circle class="item beat-4-el-criterio-item" cx="419" cy="147" r="29" fill="#FFEDD2" stroke="none"/><circle class="item beat-4-el-criterio-item" cx="641" cy="147" r="29" fill="#FFEDD2" stroke="none"/></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-4-el-criterio-phrase" style="font-size:100px">PATRONES DE DISEÑO</strong></span><span><strong class="data accent beat-4-el-criterio-data" style="font-size:94px">ESTRUCTURAS DE DATOS</strong></span></div><div class="zone headline " style="top:1112px;"><span><strong class="early beat-4-el-criterio-early" style="font-size:110px">NOS</strong></span><span><strong class="early accent beat-4-el-criterio-early" style="font-size:110px">NECESITAN</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-el-criterio-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-4-el-criterio-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-4-el-criterio-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.24);
+tl.fromTo(".beat-4-el-criterio-early", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 5.57);
+tl.to(".beat-4-el-criterio-early", {"opacity":0,"y":-14,"duration":0.36,"ease":"sine.inOut"}, 11.5);
+tl.fromTo(".beat-4-el-criterio-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 12.87);
+tl.fromTo(".beat-4-el-criterio-data", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 15.26);
+tl.to(".beat-4-el-criterio-item", {"fill":"#FF6B21","stagger":0.86,"duration":0.51,"ease":"sine.inOut"}, 5.48);
+window.__timelines["beat-4-el-criterio"]=tl;
+</script>
+</template></body></html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-las-nominas" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone icono beat-2-las-nominas-icono" style="top:1005px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="84" y="14" width="143" height="155" rx="9" fill="#1B1E24" stroke="#FFEDD2"/><rect class="" x="110" y="34" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="147" y="34" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="184" y="34" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="110" y="73" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="147" y="73" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="184" y="73" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="110" y="112" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="147" y="112" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><rect class="" x="184" y="112" width="15" height="19" rx="3" fill="#FFEDD2" stroke="none"/><path class="llegada beat-2-las-nominas-llegada" d="M260 92h224l-32-32m32 32l-32 32" stroke="#FF6B21" /><g class="staff beat-2-las-nominas-staff"><circle class="" cx="565" cy="68" r="28" fill="#FFEDD2" stroke="none"/><path class="team " d="M522 148q0-78 86 0z" stroke="#FFEDD2" fill="#FFEDD2"/></g><g class="staff beat-2-las-nominas-staff"><circle class="" cx="662" cy="68" r="28" fill="#FFEDD2" stroke="none"/><path class="team " d="M619 148q0-78 86 0z" stroke="#FFEDD2" fill="#FFEDD2"/></g><g class="staff beat-2-las-nominas-staff"><circle class="" cx="759" cy="68" r="28" fill="#FFEDD2" stroke="none"/><path class="team " d="M716 148q0-78 86 0z" stroke="#FFEDD2" fill="#FFEDD2"/></g></svg></div><div class="zone headline beat-2-las-nominas-headline" style="top:1178px;"><span><strong class="phrase beat-2-las-nominas-phrase" style="font-size:85px">DE LA EMPRESA</strong></span><span><strong class="phrase accent beat-2-las-nominas-phrase" style="font-size:85px">AL EQUIPO</strong></span></div><div class="zone plate pie beat-2-las-nominas-pie" style="top:1079px;font-size:68px"><b class="dash beat-2-las-nominas-dash"></b><strong class="call beat-2-las-nominas-call">¿Cómo se paga</strong><strong class="call beat-2-las-nominas-call">la nómina?</strong></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-las-nominas-icono", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.69);
+document.querySelectorAll(".beat-2-las-nominas-llegada").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.8,ease:"power3.out"},1.36+i*0.12);});
+tl.fromTo(".beat-2-las-nominas-staff", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.33,"ease":"power3.out","stagger":0.19}, 2.01);
+tl.fromTo(".beat-2-las-nominas-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.05);
+tl.to(".beat-2-las-nominas-icono",{"duration":0.18,"y":14,"opacity":0,"ease":"power2.in"},5.17);
+tl.to(".beat-2-las-nominas-headline",{"duration":0.18,"y":14,"opacity":0,"ease":"power2.in"},5.17);
+tl.fromTo(".beat-2-las-nominas-pie", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 5.78);
+tl.fromTo(".beat-2-las-nominas-dash", {"scaleX":0}, {"scaleX":1,"duration":0.36,"transformOrigin":"left center","ease":"expo.out"}, 5.82);
+tl.fromTo(".beat-2-las-nominas-call", {"opacity":0,"y":18}, {"opacity":1,"y":0,"duration":0.3,"stagger":0.06,"ease":"power3.out"}, 5.83);
+tl.to(".beat-2-las-nominas-dash",{"scaleX":2.9,"duration":0.72,"repeat":1,"yoyo":true,"ease":"sine.inOut"},9.18);
+window.__timelines["beat-2-las-nominas"]=tl;
+</script>
+</template></body></html>

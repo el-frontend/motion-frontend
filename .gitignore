@@ -21,6 +21,11 @@ studio/node_modules/
 integrations/video-wizard/
 
 # Referencias y material de producción local.
+/videos/edc-*/assets/tomas/
+/videos/pat-*/assets/tomas/
+/videos/edc-*/assets/sonido/
+/videos/reel-encuentro-desarrolladores-2026/assets/footage/
+/videos/reel-encuentro-desarrolladores-2026/assets/sonido/
 /styles/claude-closed/cerraron su cuenta de claude.MP4
 /videos/claude-cuba-venezuela/bloqueo claude/
 /videos/claude-cuba-venezuela/transcripciones/

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-nc27" id="root" data-composition-id="apertura" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-47g2" class="zone" style="top: 409px">
+            <svg data-hf-id="hf-rmkv"
+              class="graph"
+              viewBox="0 0 838 106"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <circle data-hf-id="hf-wpcn" cx="419" cy="53" r="48" stroke="#FF6B21" stroke-width="6" />
+              <path data-hf-id="hf-9hs3" class="minute-hand" d="M419 53V15" stroke="#FFEDD2" />
+              <path data-hf-id="hf-7zg9" class="hour-hand" d="M419 53L445 38" stroke="#FF6B21" />
+            </svg>
+          </div>
+          <div data-hf-id="hf-x70s" class="zone hook intro-text" style="top: 526px; font-size: 108px">ÍBAMOS A HABLAR</div>
+          <div data-hf-id="hf-g201" class="zone hook intro-text accent" style="top: 633px; font-size: 141px">DOS HORAS…</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".intro-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0,
+        );
+        tl.to(".minute-hand", { svgOrigin: "419 53", rotation: 720, duration: 2.86, ease: "sine.inOut" }, 0.12);
+        tl.to(".hour-hand", { svgOrigin: "419 53", rotation: 70, duration: 2.86, ease: "sine.inOut" }, 0.12);
+        window.__timelines["apertura"] = tl;
+      </script></template
+    >
+  </body>
+</html>

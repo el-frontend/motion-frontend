@@ -1,0 +1,91 @@
+1
+00:00:00,067 --> 00:00:02,767
+Yo todos los días me gusta
+intervenir y ver qué estoy haciendo.
+
+2
+00:00:02,767 --> 00:00:04,500
+Y a veces me he topado, ¿no?,
+
+3
+00:00:04,500 --> 00:00:07,167
+con situaciones de que
+le digo a Claude,
+
+4
+00:00:07,167 --> 00:00:09,833
+«Claude, aquí, ¿por qué estás
+iterando el arreglo entero?
+
+5
+00:00:09,833 --> 00:00:11,767
+¿Por qué no utilizas
+un hash map?».
+
+6
+00:00:11,767 --> 00:00:12,967
+«You are right. You are right».
+
+7
+00:00:12,967 --> 00:00:14,333
+Cuando tú sientes que
+todo el tiempo es
+
+8
+00:00:14,333 --> 00:00:15,467
+«You are right. You are right»,
+
+9
+00:00:15,467 --> 00:00:18,100
+ven acá, ¿y cuándo es
+que no voy a estar right, sabes?
+
+10
+00:00:18,100 --> 00:00:20,100
+Entonces, mientras yo sienta
+que la IA me diga a mí
+
+11
+00:00:20,100 --> 00:00:21,500
+«You are right. You are right»,
+
+12
+00:00:21,500 --> 00:00:24,100
+y que no salga ese código
+óptimo desde el inicio,
+
+13
+00:00:24,100 --> 00:00:25,467
+nos necesitan.
+
+14
+00:00:25,467 --> 00:00:27,667
+Necesitan que yo
+tenga conocimiento,
+
+15
+00:00:27,667 --> 00:00:29,467
+necesitan que…
+
+16
+00:00:29,467 --> 00:00:32,433
+Los juniors necesitan
+seguir estudiando
+
+17
+00:00:32,433 --> 00:00:36,033
+patrones de diseño,
+estructuras de datos.
+
+18
+00:00:36,033 --> 00:00:37,567
+Y si tú no tienes ese conocimiento,
+
+19
+00:00:37,567 --> 00:00:39,633
+¿cómo tú le dices a la IA
+qué está mal o qué está bien,
+
+20
+00:00:39,633 --> 00:00:40,867
+o qué usar o qué no usar?

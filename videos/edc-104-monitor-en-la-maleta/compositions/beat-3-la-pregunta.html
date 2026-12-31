@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-la-pregunta" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Dariel</div><div class="zone graphic beat-3-la-pregunta-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="lid beat-3-la-pregunta-lid" d="M419 161H311Q298 161 298 148V24Q298 11 311 11H527Q540 11 540 24V148Q540 161 527 161Z" stroke="#FFEDD2" /><path class="base " d="M282 175h274" stroke="#FFEDD2" /><path class="ready beat-3-la-pregunta-ready" d="M365 84l37 38 73-75" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-3-la-pregunta-phrase" style="font-size:110px">TE DAMOS</strong></span><span><strong class="phrase accent beat-3-la-pregunta-phrase" style="font-size:110px">UNA LAPTOP</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-la-pregunta-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-la-pregunta-lid").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.73,ease:"power3.out"},2.12+i*0.12);});
+document.querySelectorAll(".beat-3-la-pregunta-ready").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.54,ease:"power3.out"},2.86+i*0.12);});
+tl.fromTo(".beat-3-la-pregunta-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.64);
+window.__timelines["beat-3-la-pregunta"]=tl;
+</script>
+</template></body></html>

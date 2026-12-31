@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-4" data-width="1080" data-height="1920">
+<div id="cue-10" class="clip" data-start="0" data-duration="2.5332333" data-track-index="0"><p class="caption" style="font-size:53px"><span>¿O por qué cuando hay</span><span><em>200 usuarios</em></span></p></div>
+<div id="cue-11" class="clip" data-start="2.53333333" data-duration="3.3665667" data-track-index="0"><p class="caption" style="font-size:52px"><span>concurrentemente conectados,</span><span>el <em>Postgres</em> se cae?</span></p></div>
+<div id="cue-12" class="clip" data-start="5.9" data-duration="1.6332333" data-track-index="0"><p class="caption" style="font-size:53px"><span>Y yo digo…</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-10 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-11 p",{y:7},{y:0,duration:.13,ease:"power3.out"},2.53333333);
+tl.fromTo("#cue-12 p",{y:7},{y:0,duration:.13,ease:"power3.out"},5.9);
+window.__timelines["subtitulos-4"]=tl;
+</script>
+</template></body></html>

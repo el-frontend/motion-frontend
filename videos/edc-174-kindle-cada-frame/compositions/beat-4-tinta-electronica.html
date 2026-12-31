@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-tinta-electronica" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-4-tinta-electronica-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="290" y="6" width="258" height="178" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><rect class="" x="309" y="21" width="220" height="133" rx="6" fill="#FFEDD2" stroke="#FFEDD2"/><path class="rule " d="M330 42h168" stroke="#1B1E24" /><path class="rule " d="M330 65h131" stroke="#1B1E24" /><path class="rule " d="M330 88h168" stroke="#1B1E24" /><path class="rule " d="M330 111h131" stroke="#1B1E24" /><path class="rule " d="M330 134h168" stroke="#1B1E24" /><circle class="" cx="419" cy="170" r="6" fill="#FF6B21" stroke="none"/><path class="scan beat-4-tinta-electronica-scan" d="M311 22h214" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-4-tinta-electronica-phrase" style="font-size:88px">TINTA</strong></span><span><strong class="phrase accent beat-4-tinta-electronica-phrase" style="font-size:88px">ELECTRÓNICA</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-tinta-electronica-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+tl.to(".beat-4-tinta-electronica-scan", {"y":127,"duration":2.37,"repeat":3,"yoyo":true,"ease":"sine.inOut"}, 1.01);
+tl.fromTo(".beat-4-tinta-electronica-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.62);
+window.__timelines["beat-4-tinta-electronica"]=tl;
+</script>
+</template></body></html>

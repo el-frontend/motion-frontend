@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-4" data-width="1080" data-height="1920">
+<div id="cue-10" class="clip" data-start="0" data-duration="2.4665667" data-track-index="0"><p class="caption" style="font-size:53px"><span>que es una compañía</span><span>que se dedica</span></p></div>
+<div id="cue-11" class="clip" data-start="2.46666667" data-duration="2.1665667" data-track-index="0"><p class="caption" style="font-size:53px"><span>a <em>desarrollo de software</em>.</span></p></div>
+<div id="cue-12" class="clip" data-start="4.63333333" data-duration="1.8665667" data-track-index="0"><p class="caption" style="font-size:47px"><span>Los muchachos de <em>Telson Security</em>,</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-10 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-11 p",{y:7},{y:0,duration:.13,ease:"power3.out"},2.46666667);
+tl.fromTo("#cue-12 p",{y:7},{y:0,duration:.13,ease:"power3.out"},4.63333333);
+window.__timelines["subtitulos-4"]=tl;
+</script>
+</template></body></html>

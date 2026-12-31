@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-las-decisiones" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-4-las-decisiones-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="option beat-4-las-decisiones-option" d="M144 96H377Q408 96 408 123T440 150H695" stroke="#848A95" /><path class="route beat-4-las-decisiones-route" d="M144 96H377Q408 96 408 69T440 42H695" stroke="#FF6B21" /><circle class="" cx="144" cy="96" r="25" fill="#FFEDD2" stroke="none"/><circle class="" cx="695" cy="150" r="24" fill="#848A95" stroke="none"/><circle class="" cx="695" cy="42" r="38" fill="#FF6B21" stroke="none"/><path class="done beat-4-las-decisiones-done" d="M677 42l13 13 25-27" stroke="#1B1E24" /></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-4-las-decisiones-phrase" style="font-size:88px">GUIAR A LA IA</strong></span><span><strong class="phrase accent beat-4-las-decisiones-phrase" style="font-size:88px">TOMAR DECISIONES</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-las-decisiones-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-4-las-decisiones-option").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:1.35,ease:"power3.out"},0.19+i*0.12);});
+document.querySelectorAll(".beat-4-las-decisiones-route").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:1.45,ease:"power3.out"},3.42+i*0.12);});
+document.querySelectorAll(".beat-4-las-decisiones-done").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.39,ease:"power3.out"},4.78+i*0.12);});
+tl.fromTo(".beat-4-las-decisiones-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.05);
+window.__timelines["beat-4-las-decisiones"]=tl;
+</script>
+</template></body></html>

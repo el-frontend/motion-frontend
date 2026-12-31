@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-uq0f" id="root" data-composition-id="beat-4-el-ejemplo" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-q5m3" class="zone who person beat-4-el-ejemplo-person" style="top: 1030px; font-size: 38px">Abraham</div>
+          <div data-hf-id="hf-5w55" class="zone plate label-plate beat-4-el-ejemplo-label-plate" style="top: 1100px; font-size: 70px">
+            <b data-hf-id="hf-ecak" class="dash beat-4-el-ejemplo-dash"></b
+            ><strong data-hf-id="hf-xdsb" class="last-text beat-4-el-ejemplo-last-text">Configuración y</strong
+            ><strong data-hf-id="hf-72b4" class="last-text beat-4-el-ejemplo-last-text">variables de entorno</strong>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-4-el-ejemplo-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-4-el-ejemplo-label-plate",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-4-el-ejemplo-dash",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.36, transformOrigin: "left center", ease: "expo.out" },
+          0.1,
+        );
+        tl.fromTo(
+          ".beat-4-el-ejemplo-last-text",
+          { y: 20, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.1,
+        );
+        window.__timelines["beat-4-el-ejemplo"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

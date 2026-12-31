@@ -1,0 +1,54 @@
+1
+00:00:00,067 --> 00:00:03,267
+Entonces, de esta manera
+queda el tier list
+
+2
+00:00:03,267 --> 00:00:05,167
+de los agent harness.
+
+3
+00:00:05,167 --> 00:00:08,633
+Que sí, Claude Code,
+que lo apoyo.
+
+4
+00:00:08,633 --> 00:00:10,367
+El harness de Claude Code
+es genial
+
+5
+00:00:10,367 --> 00:00:12,100
+y los modelos, supergeniales.
+
+6
+00:00:12,100 --> 00:00:14,267
+Y bueno, aquí arriba en A
+
+7
+00:00:14,267 --> 00:00:18,367
+queda OpenAI, Antigravity
+y OpenCode.
+
+8
+00:00:18,367 --> 00:00:20,767
+Y luego tenemos Cursor,
+Devin y Pi.
+
+9
+00:00:20,767 --> 00:00:22,533
+Y por último, GitHub Copilot,
+
+10
+00:00:22,533 --> 00:00:24,433
+que para mí es un desastre.
+
+11
+00:00:24,433 --> 00:00:27,133
+Es decir, lo he probado
+en varios lugares
+
+12
+00:00:27,133 --> 00:00:29,367
+y no me gusta el resultado
+que tiene.

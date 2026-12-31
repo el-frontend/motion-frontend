@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-cku9" id="root" data-composition-id="subtitulos-1" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-8puz" id="cue-1" class="clip caption-cue" data-start="0" data-duration="2.33333333" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-xoi2">Este es el spec,</span><span data-hf-id="hf-5bk3">estos son <em data-hf-id="hf-d9z2">los tests</em>.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-nuim" id="cue-2" class="clip caption-cue" data-start="2.8" data-duration="1.86666667" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px"><span data-hf-id="hf-das7">Haz esto. Eso funciona.</span></p>
+        </div>
+        <div data-hf-id="hf-v5xd" id="cue-3" class="clip caption-cue" data-start="4.8" data-duration="2.6" data-track-index="0">
+          <p data-hf-id="hf-yjv7" class="caption" style="font-size: 53px"><span data-hf-id="hf-0gi5">Pero claro, ¿qué pasa cuando</span></p>
+        </div>
+        <div data-hf-id="hf-widb" id="cue-4" class="clip caption-cue" data-start="7.5" data-duration="2.3" data-track-index="0">
+          <p data-hf-id="hf-yy68" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-2r9f">el usuario pierde la <em data-hf-id="hf-lpl6">conexión</em>?</span>
+          </p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-1 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-2 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 2.8);
+        tl.fromTo("#cue-3 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 4.8);
+        tl.fromTo("#cue-4 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 7.5);
+        window.__timelines["subtitulos-1"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

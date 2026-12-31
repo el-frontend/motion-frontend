@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-el-sueldo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Raúl Ignacio</div><div class="zone graphic beat-3-el-sueldo-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="231" y="11" width="376" height="168" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><circle class="" cx="419" cy="94" r="64" fill="#FFEDD2" stroke="none"/><text class="item beat-3-el-sueldo-item" x="419" y="120" font-size="77" font-family="Space" font-weight="700" fill="#1B1E24" text-anchor="middle" stroke="none">$</text><path class="cash beat-3-el-sueldo-cash" d="M276 94l14 14 28-32" stroke="#FF6B21" /><path class="cash beat-3-el-sueldo-cash" d="M524 94l14 14 28-32" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-3-el-sueldo-phrase" style="font-size:105px">¿Y EL SUELDO?</strong></span><span><strong class="answer accent beat-3-el-sueldo-answer" style="font-size:105px">SE PAGA IGUAL</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-el-sueldo-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+tl.fromTo(".beat-3-el-sueldo-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.24);
+document.querySelectorAll(".beat-3-el-sueldo-cash").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.54,ease:"power3.out"},2.67+i*0.12);});
+tl.fromTo(".beat-3-el-sueldo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.38);
+tl.fromTo(".beat-3-el-sueldo-answer", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.13);
+window.__timelines["beat-3-el-sueldo"]=tl;
+</script>
+</template></body></html>

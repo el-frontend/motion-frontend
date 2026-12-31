@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #cierre-fondo { position:absolute; inset:0; background:var(--carbon); }
+    #cierre-logo { width:1420px; height:1420px; flex-shrink:0; opacity:.095; }
+    #cierre-arriba { font-size:122px; }
+    #cierre-union { font-size:126px; line-height:1.05; color:var(--naranja); }
+    #cierre-abajo { font-size:132px; }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="cierre-fondo" class="centrado">
+      <!-- El margen transparente del lienzo cuadrado se extiende fuera del encuadre. -->
+      <img id="cierre-logo" src="assets/brand/logo/ElFrontend-logo.svg" alt="" data-layout-allow-overflow>
+    </div>
+    <div class="centrado">
+      <div class="mascara"><span id="cierre-arriba" class="linea">Programming</span></div>
+      <div class="mascara"><span id="cierre-union" class="linea">x</span></div>
+      <div class="mascara"><span id="cierre-abajo" class="linea">Crossfit</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    // Una pulsación del teclado por renglón.
+    ["#cierre-arriba", "#cierre-union", "#cierre-abajo"].forEach((selector, i) => {
+      tl.fromTo(selector, {yPercent:110}, {yPercent:0,duration:.36,ease:"power3.out"}, [.02, .18, .45][i]);
+    });
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

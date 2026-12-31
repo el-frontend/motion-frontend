@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>EDC-094 · Un buen senior no te daba la respuesta</title>
+<link rel="stylesheet" href="reel.css">
+<script src="assets/vendor/gsap.min.js"></script></head><body>
+<main id="reel" data-composition-id="main" data-duration="28.63333333" data-width="1080" data-height="1920" data-start="0" data-fps="30">
+<div id="footer"><div id="havana" data-layout-allow-overflow></div></div><div id="sky"></div>
+<div id="brand"><img src="assets/brand/logo/ElFrontend-logo.svg" alt="ElFrontend"><span>ENCUENTRO</span><span class="accent">2026</span></div>
+<div id="camera" class="ponente" style="width:660px;height:654px;left:0;top:0">
+<video id="voz-1" class="clip" data-start="0" data-duration="16.43333333" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-1.mp4" playsinline></video>
+<video id="voz-2" class="clip" data-start="16.43333333" data-duration="3.43333333" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-2.mp4" playsinline></video>
+<video id="voz-3" class="clip" data-start="19.86666667" data-duration="8.76666667" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-3.mp4" playsinline></video>
+</div>
+
+<div id="beat-1-el-recuerdo" class="clip" data-start="0" data-duration="7.6" data-track-index="2" data-composition-id="beat-1-el-recuerdo" data-composition-src="compositions/beat-1-el-recuerdo.html" data-width="1080" data-height="1920"></div>
+<div id="beat-2-la-pregunta" class="clip" data-start="7.6" data-duration="8.83333333" data-track-index="2" data-composition-id="beat-2-la-pregunta" data-composition-src="compositions/beat-2-la-pregunta.html" data-width="1080" data-height="1920"></div>
+<div id="beat-3-hoy" class="clip" data-start="16.43333333" data-duration="3.43333333" data-track-index="2" data-composition-id="beat-3-hoy" data-composition-src="compositions/beat-3-hoy.html" data-width="1080" data-height="1920"></div>
+<div id="beat-4-la-condicion" class="clip" data-start="19.86666667" data-duration="8.76666667" data-track-index="2" data-composition-id="beat-4-la-condicion" data-composition-src="compositions/beat-4-la-condicion.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-1" class="clip" data-start="0.06666667" data-duration="5.7" data-track-index="3" data-composition-id="subtitulos-1" data-composition-src="compositions/subtitulos-1.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-2" class="clip" data-start="5.76666667" data-duration="7.4" data-track-index="3" data-composition-id="subtitulos-2" data-composition-src="compositions/subtitulos-2.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-3" class="clip" data-start="13.16666667" data-duration="9.56666667" data-track-index="3" data-composition-id="subtitulos-3" data-composition-src="compositions/subtitulos-3.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-4" class="clip" data-start="22.73333333" data-duration="5.9" data-track-index="3" data-composition-id="subtitulos-4" data-composition-src="compositions/subtitulos-4.html" data-width="1080" data-height="1920"></div>
+</main>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#camera",{"x":213.804,"y":694,"scale":0.8521091},0);
+tl.fromTo("#camera",{"x":213.804,"y":694,"scale":0.8521091},{"x":203,"y":684,"scale":0.8848485,"ease":"sine.inOut","duration":0.72,"immediateRender":false},0);
+tl.fromTo("#camera",{"x":203,"y":684,"scale":0.8848485},{"x":296.5,"y":412,"scale":0.6015152,"ease":"sine.inOut","duration":0.72,"immediateRender":false},7.6);
+tl.set("#camera",{"x":199,"y":417,"scale":0.8969697},19.86666667);
+tl.fromTo("#sky",{x:0},{x:24,duration:28.63333333,ease:"sine.inOut"},0);
+tl.fromTo("#havana",{scale:1},{scale:1.04,transformOrigin:"center bottom",duration:28.63333333,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;
+</script>
+</body></html>

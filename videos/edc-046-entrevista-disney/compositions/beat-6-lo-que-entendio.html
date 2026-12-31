@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div id="root" data-composition-id="beat-6-lo-que-entendio" data-width="1080" data-height="1920">
+        <div class="escena">
+          <div class="zone who" style="top: 827px; font-size: 38px">José Vicente</div>
+          <div class="zone lesson" style="top: 932px; font-size: 74px">Lo que entendió</div>
+          <div class="zone" style="top: 1062px">
+            <svg
+              class="graph"
+              viewBox="0 0 838 90"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <path class="follow" d="M419 6V80M392 53L419 80L446 53" stroke="#FF6B21" />
+            </svg>
+          </div>
+          <div class="zone headline" style="top: 1178px">
+            <span><strong class="ability accent" style="font-size: 139px">SABER USAR IA</strong></span>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".who",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.66,
+        );
+        tl.fromTo(
+          ".lesson",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.38,
+        );
+        document.querySelectorAll(".follow").forEach((el, i) => {
+          const len = el.getTotalLength();
+          el.style.strokeDasharray = String(len);
+          tl.fromTo(
+            el,
+            { strokeDashoffset: len },
+            { strokeDashoffset: 0, ease: "power3.out", duration: 0.54 },
+            0.84 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".ability",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          1.56,
+        );
+
+        window.__timelines["beat-6-lo-que-entendio"] = tl;
+      </script></template
+    >
+  </body>
+</html>

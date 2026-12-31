@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-faltaba-la-oferta" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-2-faltaba-la-oferta-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="item beat-2-faltaba-la-oferta-item" x="96" y="20" width="149" height="149" rx="28" fill="#1B1E24" stroke="#FFEDD2"/><path class="tick beat-2-faltaba-la-oferta-tick" d="M134 94l26 27 46-55" stroke="#FF6B21" /><rect class="item beat-2-faltaba-la-oferta-item" x="344" y="20" width="149" height="149" rx="28" fill="#1B1E24" stroke="#FFEDD2"/><path class="tick beat-2-faltaba-la-oferta-tick" d="M382 94l26 27 46-55" stroke="#FF6B21" /><rect class="item beat-2-faltaba-la-oferta-item" x="592" y="20" width="149" height="149" rx="28" fill="#1B1E24" stroke="#FFEDD2"/><path class="tick beat-2-faltaba-la-oferta-tick" d="M630 94l26 27 46-55" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-2-faltaba-la-oferta-phrase" style="font-size:88px">TRES PROCESOS</strong></span><span><strong class="phrase accent beat-2-faltaba-la-oferta-phrase" style="font-size:88px">SUPERADOS</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-faltaba-la-oferta-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.47);
+tl.fromTo(".beat-2-faltaba-la-oferta-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.61);
+document.querySelectorAll(".beat-2-faltaba-la-oferta-tick").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.27,ease:"power3.out"},0.82+i*0.45);});
+tl.fromTo(".beat-2-faltaba-la-oferta-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.66);
+window.__timelines["beat-2-faltaba-la-oferta"]=tl;
+</script>
+</template></body></html>

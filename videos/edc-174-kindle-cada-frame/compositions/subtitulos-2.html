@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-2" data-width="1080" data-height="1920">
+<div id="cue-4" class="clip" data-start="0" data-duration="3.4999" data-track-index="0"><p class="caption" style="font-size:53px"><span>y vibe coding,</span><span>generación de <em>código</em>, es que</span></p></div>
+<div id="cue-5" class="clip" data-start="3.5" data-duration="2.7999" data-track-index="0"><p class="caption" style="font-size:53px"><span>hemos visto calidad</span><span>desde el punto de vista</span></p></div>
+<div id="cue-6" class="clip" data-start="6.3" data-duration="2.4999" data-track-index="0"><p class="caption" style="font-size:53px"><span>de lo bien y lo lindo</span><span>que te genera las clases,</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-4 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-5 p",{y:7},{y:0,duration:.13,ease:"power3.out"},3.5);
+tl.fromTo("#cue-6 p",{y:7},{y:0,duration:.13,ease:"power3.out"},6.3);
+window.__timelines["subtitulos-2"]=tl;
+</script>
+</template></body></html>

@@ -1,0 +1,19 @@
+<template>
+  <style>
+    #puente-frase { font-size:76px; font-weight:400; letter-spacing:-.035em; }
+    #puente-acento { font-size:90px; color:var(--naranja); }
+  </style>
+  <div id="root" data-composition-id="puente" data-width="1080" data-height="1920">
+    <div class="centrado">
+      <div class="mascara" data-layout-allow-overflow><span id="puente-frase" class="linea">Pero también estoy</span></div>
+      <div class="mascara" data-layout-allow-overflow><span id="puente-acento" class="linea">orgulloso de hacer</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    tl.fromTo("#puente-frase", {yPercent:110}, {yPercent:0,duration:.36,ease:"power3.out"}, .06);
+    tl.fromTo("#puente-acento", {yPercent:110}, {yPercent:0,duration:.36,ease:"power3.out"}, .64);
+    tl.to(".linea", {yPercent:-110,duration:.18,ease:"power2.in",stagger:.06}, 2.14);
+    window.__timelines["puente"] = tl;
+  </script>
+</template>

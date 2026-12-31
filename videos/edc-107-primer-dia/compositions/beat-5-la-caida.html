@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-5hau" id="root" data-composition-id="beat-5-la-caida" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-z0dn" class="zone who person beat-5-la-caida-person" style="top: 827px; font-size: 38px">Frank</div>
+          <div data-hf-id="hf-qw4l" class="zone" style="top: 903px">
+            <svg data-hf-id="hf-lqub"
+              class="graph"
+              viewBox="0 0 838 195"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <g data-hf-id="hf-w6vk" class="module beat-5-la-caida-module">
+                <rect data-hf-id="hf-dnt1" x="157" y="6" rx="12" width="526" height="48" stroke-width="3" fill="#1A1A1D" />
+                <path data-hf-id="hf-l5ll"
+                  stroke-width="4"
+                  stroke="#B9BCC4"
+                  d="M188 21v18 M202 21v18 M216 21v18 M230 21v18 M244 21v18 M258 21v18 M272 21v18 M286 21v18 M300 21v18 M314 21v18"
+                />
+                <circle data-hf-id="hf-2bxc" cx="613" cy="30" r="8" fill="#4E5560" stroke="none" />
+                <circle data-hf-id="hf-nmmh" class="led beat-5-la-caida-led" cx="646" cy="30" r="8" fill="#FF6B21" stroke="none" />
+              </g>
+              <g data-hf-id="hf-btt4" class="module beat-5-la-caida-module">
+                <rect data-hf-id="hf-8ppb" x="157" y="68" rx="12" width="526" height="48" stroke-width="3" fill="#1A1A1D" />
+                <path data-hf-id="hf-4wl1"
+                  stroke-width="4"
+                  stroke="#B9BCC4"
+                  d="M188 83v18 M202 83v18 M216 83v18 M230 83v18 M244 83v18 M258 83v18 M272 83v18 M286 83v18 M300 83v18 M314 83v18"
+                />
+                <circle data-hf-id="hf-22zo" cx="613" cy="92" r="8" fill="#4E5560" stroke="none" />
+                <circle data-hf-id="hf-8brd" class="led beat-5-la-caida-led" cx="646" cy="92" r="8" fill="#FF6B21" stroke="none" />
+              </g>
+              <g data-hf-id="hf-amw1" class="module beat-5-la-caida-module">
+                <rect data-hf-id="hf-i5d3" x="157" y="130" rx="12" width="526" height="48" stroke-width="3" fill="#1A1A1D" />
+                <path data-hf-id="hf-5lvj"
+                  stroke-width="4"
+                  stroke="#B9BCC4"
+                  d="M188 145v18 M202 145v18 M216 145v18 M230 145v18 M244 145v18 M258 145v18 M272 145v18 M286 145v18 M300 145v18 M314 145v18"
+                />
+                <circle data-hf-id="hf-wtk3" cx="613" cy="154" r="8" fill="#4E5560" stroke="none" />
+                <circle data-hf-id="hf-yjjo" class="led beat-5-la-caida-led" cx="646" cy="154" r="8" fill="#FF6B21" stroke="none" />
+              </g>
+            </svg>
+          </div>
+          <div data-hf-id="hf-hz4c" class="zone headline" style="top: 1107px">
+            <span data-hf-id="hf-uckh"><strong data-hf-id="hf-w4rr" class="phrase beat-5-la-caida-phrase" style="font-size: 114px">SERVIDOR</strong></span
+            ><span data-hf-id="hf-l73p"
+              ><strong data-hf-id="hf-xici" class="phrase accent beat-5-la-caida-phrase" style="font-size: 114px"
+                >DE PRUEBAS</strong
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-5-la-caida-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.61,
+        );
+        tl.fromTo(
+          ".beat-5-la-caida-module",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", stagger: 0.1 },
+          0.54,
+        );
+        tl.fromTo(
+          ".beat-5-la-caida-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          3.88,
+        );
+        tl.fromTo(
+          ".beat-5-la-caida-led",
+          { fill: "#FF6B21" },
+          { fill: "#4E5560", stagger: 0.29, duration: 0.18, ease: "power2.in" },
+          1.71,
+        );
+        tl.fromTo(
+          ".beat-5-la-caida-module",
+          { x: 0 },
+          {
+            x: 13,
+            repeat: 1,
+            yoyo: true,
+            duration: 0.3,
+            stagger: 0.07,
+            ease: "sine.inOut",
+            immediateRender: false,
+          },
+          11.75,
+        );
+        window.__timelines["beat-5-la-caida"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

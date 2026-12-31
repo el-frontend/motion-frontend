@@ -1,0 +1,114 @@
+1
+00:00:00,167 --> 00:00:02,600
+La experiencia que hemos tenido
+con esto es que
+
+2
+00:00:02,600 --> 00:00:05,467
+una de las mayores problemáticas
+que le hemos visto
+
+3
+00:00:05,467 --> 00:00:07,267
+a este vibe coding,
+
+4
+00:00:07,267 --> 00:00:10,767
+y vibe coding,
+generación de código, es que
+
+5
+00:00:10,767 --> 00:00:13,567
+hemos visto calidad
+desde el punto de vista
+
+6
+00:00:13,567 --> 00:00:16,067
+de lo bien y lo lindo
+que te genera las clases,
+
+7
+00:00:16,067 --> 00:00:18,900
+las interfaces, las pruebas.
+Pero luego,
+
+8
+00:00:18,900 --> 00:00:20,833
+yendo a producción
+en este dominio,
+
+9
+00:00:20,833 --> 00:00:22,333
+hemos visto pérdidas
+de performance.
+
+10
+00:00:22,333 --> 00:00:24,233
+No hemos visto optimizaciones
+en los frames.
+
+11
+00:00:24,233 --> 00:00:26,467
+Nosotros, en ese dominio,
+cada frame es importante.
+
+12
+00:00:26,467 --> 00:00:28,400
+En cada iteración
+
+13
+00:00:28,400 --> 00:00:29,900
+tenemos que resolver
+todo el estado
+
+14
+00:00:29,900 --> 00:00:32,033
+que se va a renderizar
+en la pantalla y tal.
+
+15
+00:00:32,033 --> 00:00:34,133
+Porque si no, los dispositivos
+estos de tinta
+
+16
+00:00:34,133 --> 00:00:37,667
+hacen flashes incómodos
+en esos dispositivos.
+
+17
+00:00:37,667 --> 00:00:41,100
+Hemos visto que por la ausencia
+
+18
+00:00:41,100 --> 00:00:43,733
+de patrones de optimización
+de código,
+
+19
+00:00:43,733 --> 00:00:45,800
+para aquellos que
+«vibecodearon», ¿sí?
+
+20
+00:00:45,800 --> 00:00:47,267
+Nos dio al traste con problemas
+
+21
+00:00:47,267 --> 00:00:48,900
+dos, tres meses después de esto,
+
+22
+00:00:48,900 --> 00:00:50,700
+una vez que íbamos sacando
+los releases,
+
+23
+00:00:50,700 --> 00:00:53,367
+o una vez que la cantidad
+de usuarios concurrentes
+
+24
+00:00:53,367 --> 00:00:56,333
+accedían a ciertas partes
+de la aplicación.

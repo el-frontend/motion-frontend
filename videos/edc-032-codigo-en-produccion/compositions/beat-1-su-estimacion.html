@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-470n" id="root" data-composition-id="beat-1-su-estimacion" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-kgxj" class="zone headline" style="top: 398px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-gjs5" class="phrase beat-1-su-estimacion-phrase" style="font-size: 126px"
+                >SU EQUIPO ESTIMA</strong
+              ></span
+            ><span data-hf-id="hf-l73p"
+              ><strong data-hf-id="hf-97ad" class="phrase accent beat-1-su-estimacion-phrase" style="font-size: 131px"
+                >98 % CON IA</strong
+              ></span
+            >
+          </div>
+          <div data-hf-id="hf-871z" class="zone who person beat-1-su-estimacion-person" style="top: 1290px; font-size: 38px">
+            Abraham Calas
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-1-su-estimacion-phrase",
+          { y: 74 },
+          { y: 0, duration: 0.36, stagger: 0.06, ease: "power3.out" },
+          0,
+        );
+        tl.fromTo(
+          ".beat-1-su-estimacion-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.18,
+        );
+        window.__timelines["beat-1-su-estimacion"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

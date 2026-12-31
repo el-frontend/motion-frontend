@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-empate" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone vote " style="top:974px;"><svg class="grid " viewBox="0 0 838 360" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><g class="poll0 beat-2-empate-poll0"><text class="word " x="142" y="64" font-size="54" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">Híbrido</text><rect class="" x="304" y="26" width="405" height="39" rx="9" fill="#38383A" stroke="none"/><rect class="fill0 beat-2-empate-fill0" x="304" y="26" width="203" height="39" rx="9" fill="#FF6B21" stroke="none"/><text class="number " x="783" y="66" font-size="63" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">10</text></g><g class="poll1 beat-2-empate-poll1"><text class="word " x="142" y="186" font-size="54" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">Remoto</text><rect class="" x="304" y="148" width="405" height="39" rx="9" fill="#38383A" stroke="none"/><rect class="fill1 beat-2-empate-fill1" x="304" y="148" width="203" height="39" rx="9" fill="#FF6B21" stroke="none"/><text class="number " x="783" y="188" font-size="63" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">10</text></g></svg></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-empate-poll0", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.22,"ease":"power3.out","stagger":0.06}, 0.27);
+tl.fromTo(".beat-2-empate-fill0", {"scaleX":0}, {"scaleX":1,"duration":0.36,"transformOrigin":"left center","ease":"expo.out"}, 0.43);
+tl.fromTo(".beat-2-empate-poll1", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.22,"ease":"power3.out","stagger":0.06}, 1.04);
+tl.fromTo(".beat-2-empate-fill1", {"scaleX":0}, {"scaleX":1,"duration":0.36,"transformOrigin":"left center","ease":"expo.out"}, 1.2);
+window.__timelines["beat-2-empate"]=tl;
+</script>
+</template></body></html>

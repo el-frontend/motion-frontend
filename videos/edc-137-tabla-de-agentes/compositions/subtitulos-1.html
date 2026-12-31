@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-1" data-width="1080" data-height="1920">
+<div id="cue-1" class="clip" data-start="0" data-duration="3.1999" data-track-index="0"><p class="caption" style="font-size:53px"><span>Entonces, de esta manera</span><span>queda el tier list</span></p></div>
+<div id="cue-2" class="clip" data-start="3.2" data-duration="1.8999" data-track-index="0"><p class="caption" style="font-size:53px"><span>de los agent harness.</span></p></div>
+<div id="cue-3" class="clip" data-start="5.1" data-duration="3.4665667" data-track-index="0"><p class="caption" style="font-size:53px"><span>Que sí, <em>Claude Code</em>,</span><span>que lo apoyo.</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-1 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-2 p",{y:7},{y:0,duration:.13,ease:"power3.out"},3.2);
+tl.fromTo("#cue-3 p",{y:7},{y:0,duration:.13,ease:"power3.out"},5.1);
+window.__timelines["subtitulos-1"]=tl;
+</script>
+</template></body></html>

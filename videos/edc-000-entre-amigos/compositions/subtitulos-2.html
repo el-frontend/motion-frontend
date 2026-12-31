@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-udms" id="root" data-composition-id="subtitulos-2" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-fx9u" id="cue-5" class="clip caption-cue" data-start="0" data-duration="1.93333333" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px"><span data-hf-id="hf-2gdq">Un placer compartir aquí</span></p>
+        </div>
+        <div data-hf-id="hf-vgrw" id="cue-6" class="clip caption-cue" data-start="1.93333333" data-duration="1.8" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-0aia">con algunas de las personas</span><span data-hf-id="hf-7whb">que más admiro</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-pxkl"
+          id="cue-7"
+          class="clip caption-cue"
+          data-start="3.73333333"
+          data-duration="1.76666667"
+          data-track-index="0"
+        >
+          <p data-hf-id="hf-yjv7" class="caption" style="font-size: 53px"><span data-hf-id="hf-we6n">de la comunidad cubana,</span></p>
+        </div>
+        <div data-hf-id="hf-m8by" id="cue-8" class="clip caption-cue" data-start="5.5" data-duration="2.2" data-track-index="0">
+          <p data-hf-id="hf-yy68" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-tp6n">que por ahora solo conocía</span><span data-hf-id="hf-vshg">en <em data-hf-id="hf-t4np">LinkedIn</em>.</span>
+          </p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-5 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-6 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 1.93333333);
+        tl.fromTo("#cue-7 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 3.73333333);
+        tl.fromTo("#cue-8 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 5.5);
+        window.__timelines["subtitulos-2"] = tl;
+      </script></template
+    >
+  </body>
+</html>

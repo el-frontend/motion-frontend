@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-la-sorpresa" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Dariel</div><div class="zone graphic beat-4-la-sorpresa-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="301" y="10" width="236" height="135" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="stand " d="M419 146v29m-52 0h104" stroke="#FFEDD2" /><path class="trace beat-4-la-sorpresa-trace" d="M419 117Q344 58 380 41Q401 32 419 60Q436 32 458 41Q493 58 419 117" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1130px;"><span><strong class="phrase accent beat-4-la-sorpresa-phrase" style="font-size:111px">PARA MIS COSAS</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-la-sorpresa-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-4-la-sorpresa-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-4-la-sorpresa-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 5.56);
+window.__timelines["beat-4-la-sorpresa"]=tl;
+</script>
+</template></body></html>

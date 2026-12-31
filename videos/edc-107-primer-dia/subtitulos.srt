@@ -1,0 +1,98 @@
+1
+00:00:00,000 --> 00:00:02,500
+Era mi primer día de trabajo.
+
+2
+00:00:02,500 --> 00:00:05,200
+Estaba trabajando en la UCI.
+
+3
+00:00:05,233 --> 00:00:10,967
+Entramos al laboratorio
+de trabajo.
+
+4
+00:00:11,100 --> 00:00:13,967
+Y nos dicen que escojamos
+una computadora,
+
+5
+00:00:13,967 --> 00:00:15,300
+menos estas tres computadoras,
+
+6
+00:00:15,300 --> 00:00:17,133
+que son servidores.
+
+7
+00:00:17,367 --> 00:00:20,733
+Yo escogí una computadora
+que no era ninguna de esas
+
+8
+00:00:20,733 --> 00:00:22,167
+para trabajar.
+
+9
+00:00:22,167 --> 00:00:24,067
+Y me pongo a formatear.
+
+10
+00:00:24,067 --> 00:00:27,167
+Le pongo las políticas
+de seguridad y todas esas cosas.
+
+11
+00:00:27,467 --> 00:00:30,267
+Y de momento, veo que entran
+por la puerta del laboratorio
+
+12
+00:00:30,267 --> 00:00:32,433
+varias personas
+a la misma vez.
+
+13
+00:00:32,433 --> 00:00:34,067
+¿Qué pasó? ¿Qué pasó?
+
+14
+00:00:34,067 --> 00:00:35,900
+Se habían caído
+todos los servicios.
+
+15
+00:00:35,900 --> 00:00:38,067
+Yo había cogido
+una computadora
+
+16
+00:00:38,067 --> 00:00:39,933
+que era un servidor de prueba.
+
+17
+00:00:40,000 --> 00:00:42,233
+Ahí tenían todo el código
+de desarrollo
+
+18
+00:00:42,233 --> 00:00:45,200
+de todas las aplicaciones
+que estaban probando.
+
+19
+00:00:45,433 --> 00:00:47,533
+Y me cargué el servidor completo.
+
+20
+00:00:47,567 --> 00:00:49,400
+Es clásico. Siempre que
+se habla de Frank,
+
+21
+00:00:49,400 --> 00:00:51,100
+se habla del servidor.
+
+22
+00:00:51,100 --> 00:00:53,700
+Casi tu primer y último día.

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-los-controles" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Reinier</div><div class="zone graphic beat-4-los-controles-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><g class="item beat-4-los-controles-item"><rect class="" x="340" y="21" width="158" height="147" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="rule " d="M366 46h102" stroke="#B9BCC4" /><path class="rule " d="M366 70h85" stroke="#B9BCC4" /><path class="rule " d="M366 94h68" stroke="#FF6B21" /><path class="rule " d="M366 118h102" stroke="#B9BCC4" /><path class="rule " d="M366 142h85" stroke="#B9BCC4" /></g><path class="trace beat-4-los-controles-trace" d="M275 15h-37v160h37" stroke="#FF6B21" /><path class="trace beat-4-los-controles-trace" d="M564 15h37v160h-37" stroke="#FF6B21" /><rect class="" x="61" y="39" width="114" height="114" rx="13" fill="#1B1E24" stroke="#777D82"/><rect class="" x="663" y="39" width="114" height="114" rx="13" fill="#1B1E24" stroke="#777D82"/><path class="tick beat-4-los-controles-tick" d="M99 96l14 14 28-32" stroke="#FF6B21" /><path class="tick beat-4-los-controles-tick" d="M700 96l14 14 28-32" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1130px;"><span><strong class="limits accent beat-4-los-controles-limits" style="font-size:112px">PONER LÍMITES</strong></span></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-4-los-controles-phrase" style="font-size:107px">PRUEBAS</strong></span><span><strong class="linter accent beat-4-los-controles-linter" style="font-size:107px">Y LINTER</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-los-controles-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-4-los-controles-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-4-los-controles-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.24);
+tl.fromTo(".beat-4-los-controles-limits", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.8);
+tl.to(".beat-4-los-controles-limits", {"opacity":0,"y":-12,"duration":0.36,"ease":"sine.inOut"}, 6.77);
+document.querySelectorAll(".beat-4-los-controles-tick").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.45,ease:"power3.out"},7.83+i*1.91);});
+tl.fromTo(".beat-4-los-controles-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 7.37);
+tl.fromTo(".beat-4-los-controles-linter", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 9.69);
+window.__timelines["beat-4-los-controles"]=tl;
+</script>
+</template></body></html>

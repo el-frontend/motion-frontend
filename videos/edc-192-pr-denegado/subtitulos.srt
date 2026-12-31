@@ -1,0 +1,75 @@
+1
+00:00:00,033 --> 00:00:02,500
+Denegado, simplemente.
+
+2
+00:00:02,500 --> 00:00:04,500
+Y ahí dice «No, pero ¿por qué,
+si ha pasado las pruebas?».
+
+3
+00:00:04,500 --> 00:00:05,533
+No sé qué… Y yo, no.
+
+4
+00:00:05,533 --> 00:00:08,067
+Hay dos vertientes ahora.
+
+5
+00:00:08,067 --> 00:00:11,733
+Muchos PR
+con poco código cambiado
+
+6
+00:00:11,733 --> 00:00:15,100
+y pocos PR
+con gran cantidad de código.
+
+7
+00:00:15,100 --> 00:00:17,700
+Yo soy de los que prefiero
+al revés.
+
+8
+00:00:17,700 --> 00:00:20,233
+Es decir, muchos PR
+con poco código,
+
+9
+00:00:20,233 --> 00:00:22,633
+porque es como englobar
+el cambio.
+
+10
+00:00:22,633 --> 00:00:25,100
+Y si es con PR stack,
+mejor todavía.
+
+11
+00:00:25,100 --> 00:00:26,367
+Porque literalmente le digo,
+
+12
+00:00:26,367 --> 00:00:28,500
+«Yo no voy a revisar eso».
+
+13
+00:00:28,500 --> 00:00:29,567
+[Risas]
+
+14
+00:00:29,567 --> 00:00:32,533
+No me da la vida para revisar
+todo el código que tú hiciste ahí.
+
+15
+00:00:32,533 --> 00:00:33,900
+Por tanto, paso por paso,
+
+16
+00:00:33,900 --> 00:00:35,500
+con pruebas y demás,
+
+17
+00:00:35,500 --> 00:00:38,100
+y se van adaptando poco a poco.

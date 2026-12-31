@@ -1,0 +1,59 @@
+1
+00:00:00,067 --> 00:00:02,233
+Cuando se te acaban los tokens
+o que se te acabe el dinero
+
+2
+00:00:02,233 --> 00:00:04,167
+o pase cualquier cosa,
+tú te quedes como un bobo.
+
+3
+00:00:04,167 --> 00:00:05,467
+Como diciendo «¡Oh!
+
+4
+00:00:05,467 --> 00:00:06,633
+No voy a trabajar más».
+
+5
+00:00:06,633 --> 00:00:07,433
+¿Por qué?
+
+6
+00:00:07,433 --> 00:00:09,100
+Porque el humano
+
+7
+00:00:09,100 --> 00:00:11,633
+de por sí es vago.
+
+8
+00:00:11,633 --> 00:00:13,367
+Y cuando ya tú te adaptaste
+
+9
+00:00:13,367 --> 00:00:15,567
+a que hacer una feature son
+
+10
+00:00:15,567 --> 00:00:18,333
+tres instrucciones en un LLM,
+
+11
+00:00:18,333 --> 00:00:20,133
+y tú digas
+«Ah, no, pero hoy no».
+
+12
+00:00:20,133 --> 00:00:21,433
+No, no trabajo.
+
+13
+00:00:21,433 --> 00:00:23,400
+¡Na! Yo para volver a pasar
+el trabajo ese,
+
+14
+00:00:23,400 --> 00:00:24,967
+lo paso para mañana.

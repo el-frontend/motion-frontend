@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,333
+Este es el spec,
+estos son los tests.
+
+2
+00:00:02,800 --> 00:00:04,667
+Haz esto. Eso funciona.
+
+3
+00:00:04,800 --> 00:00:07,400
+Pero claro, ¿qué pasa cuando
+
+4
+00:00:07,500 --> 00:00:09,800
+el usuario pierde la conexión?
+
+5
+00:00:09,833 --> 00:00:11,133
+Tiene que funcionar sin conexión.
+
+6
+00:00:11,133 --> 00:00:13,767
+¿Y qué pasa cuando
+escribió un archivo
+
+7
+00:00:13,967 --> 00:00:15,667
+y en otro dispositivo
+ese mismo usuario
+
+8
+00:00:15,667 --> 00:00:17,333
+recuperó la conexión?
+
+9
+00:00:17,333 --> 00:00:19,333
+Entonces, ¿con qué versión
+te quedas?

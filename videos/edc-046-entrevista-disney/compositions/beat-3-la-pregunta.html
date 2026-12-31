@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-73ya" id="root" data-composition-id="beat-3-la-pregunta" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-42bb" class="zone who person" style="top: 827px; font-size: 38px">José Vicente</div>
+          <div data-hf-id="hf-uhri" class="zone headline" style="top: 935px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-5hmc" class="phrase beat-3-la-pregunta-phrase" style="font-size: 152px">¿CÓMO USAS</strong></span
+            ><span data-hf-id="hf-l73p"
+              ><strong data-hf-id="hf-9axd" class="phrase accent beat-3-la-pregunta-phrase" style="font-size: 152px"
+                >LA IA?</strong
+              ></span
+            >
+          </div>
+          <div data-hf-id="hf-86cg" class="zone" style="top: 1262px">
+            <b data-hf-id="hf-ej48"
+              class="underline beat-3-la-pregunta-underline"
+              style="height: 9px; display: block; width: 202px; background: #ff6b21; margin-left: 392px"
+            ></b>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-3-la-pregunta-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0,
+        );
+        tl.fromTo(
+          ".beat-3-la-pregunta-underline",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.36, transformOrigin: "left center", ease: "expo.out" },
+          1.7,
+        );
+        window.__timelines["beat-3-la-pregunta"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

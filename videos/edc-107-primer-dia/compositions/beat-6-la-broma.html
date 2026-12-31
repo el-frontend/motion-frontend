@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-1ina" id="root" data-composition-id="beat-6-la-broma" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-oyb0" class="zone pair who person beat-6-la-broma-person" style="top: 1024px">
+            <span data-hf-id="hf-lbpj">Frank</span><span data-hf-id="hf-dzqp">Alex</span>
+          </div>
+          <div data-hf-id="hf-s22y" class="zone plate label-plate beat-6-la-broma-label-plate" style="top: 1160px; font-size: 70px">
+            <b data-hf-id="hf-pzkl" class="dash beat-6-la-broma-dash"></b
+            ><strong data-hf-id="hf-etr6" class="last-text beat-6-la-broma-last-text">Casi tu primer</strong
+            ><strong data-hf-id="hf-gtyg" class="last-text beat-6-la-broma-last-text">y último día.</strong>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-6-la-broma-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-6-la-broma-label-plate",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          3.4,
+        );
+        tl.fromTo(
+          ".beat-6-la-broma-dash",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.36, transformOrigin: "left center", ease: "expo.out" },
+          3.48,
+        );
+        tl.fromTo(
+          ".beat-6-la-broma-last-text",
+          { y: 20, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.36, ease: "power3.out", stagger: 0.94 },
+          3.48,
+        );
+        window.__timelines["beat-6-la-broma"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

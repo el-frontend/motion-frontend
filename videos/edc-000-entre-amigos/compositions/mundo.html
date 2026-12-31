@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-c774" id="root" data-composition-id="mundo" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-bvas" class="zone hook gente-a" style="top: 951px; font-size: 88px">EN CUBA Y POR EL MUNDO</div>
+          <div data-hf-id="hf-ck0k" class="zone counter gente-b" style="top: 1072px; font-size: 124px">
+            <span data-hf-id="hf-zimv" class="accent">44</span> inscritos
+          </div>
+          <div data-hf-id="hf-y67k" class="zone counter gente-b" style="top: 1211px; font-size: 121px">
+            de <span data-hf-id="hf-0gto" class="accent">16</span> países
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".gente-a",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.04,
+        );
+        tl.to(".gente-a", { opacity: 0, y: 24, duration: 0.18, ease: "power2.in" }, 1.31);
+        tl.fromTo(
+          ".gente-b",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          1.72,
+        );
+
+        window.__timelines["mundo"] = tl;
+      </script></template
+    >
+  </body>
+</html>

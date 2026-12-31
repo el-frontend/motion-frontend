@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-5-dos-usos" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-5-dos-usos-person" style="top:1030px;font-size:38px">Johan</div><div class="zone plate label-plate beat-5-dos-usos-label-plate" style="top:1100px;font-size:70px"><b class="dash beat-5-dos-usos-dash"></b><strong class="last-text beat-5-dos-usos-last-text">Para aprender,</strong><strong class="last-text beat-5-dos-usos-last-text">lo escribo yo.</strong></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-5-dos-usos-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.02);
+tl.fromTo(".beat-5-dos-usos-label-plate", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+tl.fromTo(".beat-5-dos-usos-dash", {"scaleX":0}, {"scaleX":1,"duration":0.36,"transformOrigin":"left center","ease":"expo.out"}, 0.13);
+tl.fromTo(".beat-5-dos-usos-last-text", {"y":20,"opacity":0}, {"y":0,"opacity":1,"duration":0.36,"ease":"power3.out","stagger":0.07}, 0.13);
+window.__timelines["beat-5-dos-usos"]=tl;
+</script>
+</template></body></html>

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-agradecimiento" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone headline " style="top:387px;"><span><strong class="phrase beat-4-agradecimiento-phrase" style="font-size:98px">GRACIAS</strong></span><span><strong class="phrase accent beat-4-agradecimiento-phrase" style="font-size:98px">QVAPAY</strong></span></div><div class="zone qva beat-4-agradecimiento-qva" style="top:1268px;"><img src="assets/marcas/qvapay.png" width="111" height="81" alt=""><strong>QvaPay</strong></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-agradecimiento-phrase", {"y":112}, {"y":0,"duration":0.36,"stagger":0.06,"ease":"power3.out"}, 0.59);
+tl.fromTo(".beat-4-agradecimiento-qva", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.78);
+window.__timelines["beat-4-agradecimiento"]=tl;
+</script>
+</template></body></html>

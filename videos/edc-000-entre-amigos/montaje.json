@@ -1,0 +1,500 @@
+{
+  "fps": 30,
+  "duracion": 1800,
+  "tomas": [
+    {
+      "nombre": "reloj",
+      "desde": 0,
+      "hasta": 120,
+      "original": 415995,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "miguel",
+      "desde": 120,
+      "hasta": 219,
+      "original": 1135,
+      "ventana": [
+        1004,
+        286,
+        184,
+        254
+      ]
+    },
+    {
+      "nombre": "pedro",
+      "desde": 219,
+      "hasta": 462,
+      "original": 2886,
+      "ventana": [
+        172,
+        652,
+        272,
+        260
+      ]
+    },
+    {
+      "nombre": "roberto",
+      "desde": 462,
+      "hasta": 693,
+      "original": 22315,
+      "ventana": [
+        170,
+        284,
+        270,
+        262
+      ]
+    },
+    {
+      "nombre": "guitarra",
+      "desde": 693,
+      "hasta": 963,
+      "original": 412611,
+      "ventana": [
+        698,
+        642,
+        232,
+        260
+      ]
+    },
+    {
+      "nombre": "banda",
+      "desde": 963,
+      "hasta": 1080,
+      "original": 413013,
+      "ventana": [
+        506,
+        272,
+        284,
+        260
+      ]
+    },
+    {
+      "nombre": "sorteo",
+      "desde": 1080,
+      "hasta": 1200,
+      "original": 154806,
+      "ventana": [
+        1062,
+        306,
+        828,
+        426
+      ]
+    },
+    {
+      "nombre": "gracias",
+      "desde": 1320,
+      "hasta": 1407,
+      "original": 415926,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "patrocinio",
+      "desde": 1407,
+      "hasta": 1485,
+      "original": 416317,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "apoyo",
+      "desde": 1485,
+      "hasta": 1620,
+      "original": 416683,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "saludo",
+      "desde": 1620,
+      "hasta": 1800,
+      "original": 419250,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "cuba1",
+      "desde": 510,
+      "hasta": 693,
+      "original": 2970,
+      "ventana": [
+        166,
+        276,
+        230,
+        262
+      ]
+    },
+    {
+      "nombre": "cuba2",
+      "desde": 520,
+      "hasta": 693,
+      "original": 26910,
+      "ventana": [
+        842,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "cuba3",
+      "desde": 528,
+      "hasta": 693,
+      "original": 22410,
+      "ventana": [
+        504,
+        328,
+        244,
+        230
+      ]
+    },
+    {
+      "nombre": "r1",
+      "desde": 798,
+      "hasta": 914,
+      "original": 326204,
+      "ventana": [
+        504,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "r2",
+      "desde": 812,
+      "hasta": 937,
+      "original": 326211,
+      "ventana": [
+        1174,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "r3",
+      "desde": 838,
+      "hasta": 963,
+      "original": 26915,
+      "ventana": [
+        432,
+        636,
+        244,
+        248
+      ]
+    },
+    {
+      "nombre": "r4",
+      "desde": 869,
+      "hasta": 1004,
+      "original": 26897,
+      "ventana": [
+        842,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "r5",
+      "desde": 893,
+      "hasta": 994,
+      "original": 326192,
+      "ventana": [
+        170,
+        264,
+        272,
+        270
+      ]
+    },
+    {
+      "nombre": "r6",
+      "desde": 913,
+      "hasta": 1027,
+      "original": 233829,
+      "ventana": [
+        410,
+        326,
+        222,
+        222
+      ]
+    },
+    {
+      "nombre": "r7",
+      "desde": 963,
+      "hasta": 1080,
+      "original": 244519,
+      "ventana": [
+        710,
+        320,
+        340,
+        230
+      ]
+    },
+    {
+      "nombre": "r8",
+      "desde": 966,
+      "hasta": 1080,
+      "original": 326214,
+      "ventana": [
+        706,
+        630,
+        238,
+        246
+      ]
+    },
+    {
+      "nombre": "r9",
+      "desde": 964,
+      "hasta": 1080,
+      "original": 412992,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "r10",
+      "desde": 984,
+      "hasta": 1080,
+      "original": 326470,
+      "ventana": [
+        842,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "r11",
+      "desde": 997,
+      "hasta": 1080,
+      "original": 417549,
+      "ventana": [
+        504,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "r12",
+      "desde": 1012,
+      "hasta": 1080,
+      "original": 244530,
+      "ventana": [
+        706,
+        630,
+        238,
+        246
+      ]
+    },
+    {
+      "nombre": "r13",
+      "desde": 1006,
+      "hasta": 1080,
+      "original": 413059,
+      "ventana": [
+        668,
+        630,
+        238,
+        250
+      ]
+    },
+    {
+      "nombre": "r14",
+      "desde": 1018,
+      "hasta": 1080,
+      "original": 326226,
+      "ventana": [
+        504,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "comunidad1",
+      "desde": 1200,
+      "hasta": 1320,
+      "original": 322563,
+      "ventana": [
+        870,
+        272,
+        260,
+        258
+      ]
+    },
+    {
+      "nombre": "comunidad2",
+      "desde": 1200,
+      "hasta": 1320,
+      "original": 322569,
+      "ventana": [
+        526,
+        270,
+        298,
+        266
+      ]
+    },
+    {
+      "nombre": "comunidad3",
+      "desde": 1200,
+      "hasta": 1320,
+      "original": 244497,
+      "ventana": [
+        1456,
+        690,
+        352,
+        270
+      ]
+    },
+    {
+      "nombre": "bye1",
+      "desde": 1620,
+      "hasta": 1800,
+      "original": 26910,
+      "ventana": [
+        842,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "bye2",
+      "desde": 1620,
+      "hasta": 1800,
+      "original": 326181,
+      "ventana": [
+        504,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "bye3",
+      "desde": 1620,
+      "hasta": 1800,
+      "original": 412920,
+      "ventana": [
+        504,
+        262,
+        292,
+        274
+      ]
+    },
+    {
+      "nombre": "bye4",
+      "desde": 1620,
+      "hasta": 1800,
+      "original": 26910,
+      "ventana": [
+        432,
+        636,
+        244,
+        248
+      ]
+    },
+    {
+      "nombre": "bye5",
+      "desde": 1620,
+      "hasta": 1800,
+      "original": 244506,
+      "ventana": [
+        706,
+        630,
+        238,
+        246
+      ]
+    }
+  ],
+  "voz": [
+    {
+      "inicio": 0.06,
+      "original": 13866.55,
+      "duracion": 3.63
+    },
+    {
+      "inicio": 4.08,
+      "original": 37.92,
+      "duracion": 2.46
+    },
+    {
+      "inicio": 7.35,
+      "original": 96.23,
+      "duracion": 7.62
+    },
+    {
+      "inicio": 15.45,
+      "original": 743.86,
+      "duracion": 7.44
+    },
+    {
+      "inicio": 23.12,
+      "original": 13753.72,
+      "duracion": 8.6
+    },
+    {
+      "inicio": 32.09,
+      "original": 13766.16,
+      "duracion": 0.83
+    },
+    {
+      "inicio": 33,
+      "original": 13768.2,
+      "duracion": 2.68
+    },
+    {
+      "inicio": 35.88,
+      "original": 10874.44,
+      "duracion": 1.87
+    },
+    {
+      "inicio": 44.11,
+      "original": 13864.34,
+      "duracion": 2.26
+    },
+    {
+      "inicio": 46.94,
+      "original": 13877.27,
+      "duracion": 1.885
+    },
+    {
+      "inicio": 49.54,
+      "original": 13889.46,
+      "duracion": 2.6
+    },
+    {
+      "inicio": 53.81,
+      "original": 13975.18,
+      "duracion": 6.05
+    }
+  ]
+}

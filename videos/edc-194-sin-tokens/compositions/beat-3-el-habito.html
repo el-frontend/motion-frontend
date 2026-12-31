@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-el-habito" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-3-el-habito-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><g class="item beat-3-el-habito-item"><path class="chev " d="M162 18l24 16-24 16" stroke="#FF6B21" /><path class="rule " d="M249 34h415" stroke="#FFEDD2" /></g><g class="item beat-3-el-habito-item"><path class="chev " d="M162 79l24 16-24 16" stroke="#FF6B21" /><path class="rule " d="M249 95h367" stroke="#FFEDD2" /></g><g class="item beat-3-el-habito-item"><path class="chev " d="M162 140l24 16-24 16" stroke="#FF6B21" /><path class="rule " d="M249 156h319" stroke="#FFEDD2" /></g></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-3-el-habito-phrase" style="font-size:88px">3 INSTRUCCIONES</strong></span><span><strong class="phrase accent beat-3-el-habito-phrase" style="font-size:88px">UNA FUNCIONALIDAD</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-el-habito-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+tl.fromTo(".beat-3-el-habito-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.19);
+tl.to(".beat-3-el-habito-item", {"x":44,"stagger":0.4,"duration":0.38,"ease":"sine.inOut"}, 2.9);
+tl.fromTo(".beat-3-el-habito-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.84);
+window.__timelines["beat-3-el-habito"]=tl;
+</script>
+</template></body></html>

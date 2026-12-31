@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-jzp1" id="root" data-composition-id="beat-2-el-laboratorio" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-bodm" class="zone who person beat-2-el-laboratorio-person" style="top: 827px; font-size: 38px">Frank</div>
+          <div data-hf-id="hf-uj0y" class="zone deck beat-2-el-laboratorio-deck" style="top: 949px">
+            <svg data-hf-id="hf-axsw"
+              class="graph"
+              viewBox="0 0 838 215"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <g data-hf-id="hf-2jm1" class="pc beat-2-el-laboratorio-pc">
+                <rect data-hf-id="hf-2362" x="8" y="25" width="181" height="131" rx="14" fill="#1B1E24" />
+                <path data-hf-id="hf-jx9y" d="M98 158v30m-46 0h92" />
+              </g>
+              <path data-hf-id="hf-fbe6" class="chosen beat-2-el-laboratorio-chosen" d="M62 90l26 26 55-55" stroke="#FF6B21" />
+              <g data-hf-id="hf-xcql" class="pc beat-2-el-laboratorio-pc">
+                <rect data-hf-id="hf-bq42" x="219" y="25" width="181" height="131" rx="14" fill="#1B1E24" />
+                <path data-hf-id="hf-x1p1" d="M309 158v30m-46 0h92" />
+              </g>
+              <path data-hf-id="hf-xch1" class="ban beat-2-el-laboratorio-ban" d="M285 66l50 50m0-50l-50 50" stroke="#FF6B21" />
+              <g data-hf-id="hf-yjno" class="pc beat-2-el-laboratorio-pc">
+                <rect data-hf-id="hf-2g3l" x="430" y="25" width="181" height="131" rx="14" fill="#1B1E24" />
+                <path data-hf-id="hf-bt5k" d="M520 158v30m-46 0h92" />
+              </g>
+              <path data-hf-id="hf-rp0j" class="ban beat-2-el-laboratorio-ban" d="M496 66l50 50m0-50l-50 50" stroke="#FF6B21" />
+              <g data-hf-id="hf-y5cn" class="pc beat-2-el-laboratorio-pc">
+                <rect data-hf-id="hf-3ctr" x="641" y="25" width="181" height="131" rx="14" fill="#1B1E24" />
+                <path data-hf-id="hf-53tc" d="M731 158v30m-46 0h92" />
+              </g>
+              <path data-hf-id="hf-ym9q" class="ban beat-2-el-laboratorio-ban" d="M707 66l50 50m0-50l-50 50" stroke="#FF6B21" />
+            </svg>
+          </div>
+          <div data-hf-id="hf-sl0z" class="zone headline" style="top: 1180px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-69d0" class="phrase beat-2-el-laboratorio-phrase" style="font-size: 105px"
+                >¿CUÁL ESCOGERÍAS?</strong
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-2-el-laboratorio-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.61,
+        );
+        tl.fromTo(
+          ".beat-2-el-laboratorio-pc",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.09 },
+          0.62,
+        );
+        tl.fromTo(
+          ".beat-2-el-laboratorio-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          1.08,
+        );
+        document.querySelectorAll(".beat-2-el-laboratorio-ban").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.31, ease: "power3.out" },
+            8.31 + i * 0.24,
+          );
+        });
+        document.querySelectorAll(".beat-2-el-laboratorio-chosen").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.54, ease: "power3.out" },
+            11.25 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".beat-2-el-laboratorio-deck",
+          { y: 0 },
+          { y: -14, duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" },
+          3.7,
+        );
+        window.__timelines["beat-2-el-laboratorio"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-1r8o" id="root" data-composition-id="beat-3-la-eleccion" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-wtfu" class="zone who person" style="top: 827px; font-size: 38px">Frank</div>
+          <div data-hf-id="hf-o57b" class="zone monitor beat-3-la-eleccion-monitor" style="top: 925px">
+            <svg data-hf-id="hf-lxy0"
+              class="graph"
+              viewBox="0 0 838 390"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <rect data-hf-id="hf-pdwx" x="92" y="4" width="654" height="306" rx="32" fill="#1A1A1D" />
+              <path data-hf-id="hf-iocl" d="M419 312V369 M317 370H521" />
+              <path data-hf-id="hf-6qb5" class="prompt beat-3-la-eleccion-prompt" d="M140 67l27 19-27 19m48 1h36" stroke="#FF6B21" />
+            </svg>
+          </div>
+          <div data-hf-id="hf-noa6"
+            class="zone action beat-3-la-eleccion-action"
+            style="top: 1061px; font-size: 63px; text-align: left; padding-left: 140px"
+          >
+            Formateando…
+          </div>
+          <div data-hf-id="hf-24ov" class="zone meter beat-3-la-eleccion-meter" style="top: 1166px">
+            <div data-hf-id="hf-ehrd" style="width: 558px; height: 17px; background: #4e5560; border-radius: 10px; margin: auto">
+              <b data-hf-id="hf-j98g"
+                class="progress beat-3-la-eleccion-progress"
+                style="
+                  display: block;
+                  background: #ff6b21;
+                  border-radius: 10px;
+                  height: 100%;
+                  width: 100%;
+                  transform-origin: left center;
+                "
+              ></b>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-3-la-eleccion-monitor",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0,
+        );
+        document.querySelectorAll(".beat-3-la-eleccion-prompt").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.54, ease: "power3.out" },
+            0.25 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".beat-3-la-eleccion-action",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          3.52,
+        );
+        tl.fromTo(
+          ".beat-3-la-eleccion-meter",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          3.6,
+        );
+        tl.fromTo(
+          ".beat-3-la-eleccion-progress",
+          { scaleX: 0 },
+          { scaleX: 0.78, duration: 4.62, ease: "sine.inOut" },
+          3.71,
+        );
+        window.__timelines["beat-3-la-eleccion"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

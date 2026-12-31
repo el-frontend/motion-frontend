@@ -1,0 +1,132 @@
+{
+  "id": "PAT-03",
+  "origen": "Flive 2026-12-29 11-20-52.mp4",
+  "fps": 30,
+  "duracion": 973,
+  "cortes": [
+    {
+      "entrada": 416685,
+      "salida": 416762,
+      "destino": 0,
+      "texto": "La sorpresa al final del directo",
+      "ventana": [
+        1446,
+        686,
+        372,
+        274
+      ]
+    },
+    {
+      "entrada": 5855,
+      "salida": 6118,
+      "destino": 77,
+      "texto": "El fundador de Limbatus se presenta",
+      "ventana": [
+        494,
+        654,
+        304,
+        282
+      ]
+    },
+    {
+      "entrada": 42326,
+      "salida": 42500,
+      "destino": 340,
+      "texto": "Avangenio prestó las oficinas",
+      "ventana": [
+        1446,
+        686,
+        372,
+        274
+      ]
+    },
+    {
+      "entrada": 42505,
+      "salida": 42781,
+      "destino": 514,
+      "texto": "Capo Digital y el desarrollo de software",
+      "ventana": [
+        1446,
+        686,
+        372,
+        274
+      ]
+    },
+    {
+      "entrada": 45374,
+      "salida": 45496,
+      "destino": 790,
+      "texto": "Las asesorías de Telson Security",
+      "ventana": [
+        1446,
+        686,
+        372,
+        274
+      ],
+      "cola": 0
+    },
+    {
+      "entrada": 416319,
+      "salida": 416380,
+      "destino": 912,
+      "texto": "Gracias a los patrocinadores",
+      "ventana": [
+        1446,
+        686,
+        372,
+        274
+      ],
+      "cola": 1
+    }
+  ],
+  "escenas": [
+    {
+      "nombre": "El cierre",
+      "desde": 0,
+      "hasta": 77,
+      "voz": "Carlos recuerda cuánto apoyo recibió.",
+      "pantalla": "TANTA GENTE / APOYANDO",
+      "visual": "Una charla entre amigos · El cierre del encuentro"
+    },
+    {
+      "nombre": "Limbatus",
+      "desde": 77,
+      "hasta": 340,
+      "voz": "Reinier se presenta desde Surinam como fundador de Limbatus.",
+      "pantalla": "DESDE / SURINAM",
+      "visual": "Limbatus · Reinier se presenta"
+    },
+    {
+      "nombre": "Avangenio",
+      "desde": 340,
+      "hasta": 514,
+      "voz": "Carlos cuenta quién prestó las oficinas.",
+      "pantalla": "UN ESPACIO / PARA HABLAR",
+      "visual": "Avangenio · Las oficinas del encuentro"
+    },
+    {
+      "nombre": "Capo Digital",
+      "desde": 514,
+      "hasta": 790,
+      "voz": "Presenta a Capo Digital y su trabajo de desarrollo de software.",
+      "pantalla": "DESARROLLO / DE SOFTWARE",
+      "visual": "Capo Digital · Otro equipo que se sumó"
+    },
+    {
+      "nombre": "Telson Security",
+      "desde": 790,
+      "hasta": 912,
+      "voz": "Recuerda las asesorías de seguridad.",
+      "pantalla": "ASESORÍAS / DE SEGURIDAD",
+      "visual": "Telson Security · Apoyo a los proyectos"
+    },
+    {
+      "nombre": "Gracias",
+      "desde": 912,
+      "hasta": 973,
+      "voz": "Agradece a los patrocinadores.",
+      "pantalla": "GRACIAS / POR ESTAR",
+      "visual": "Encuentro 2026 · De parte de la comunidad"
+    }
+  ]
+}

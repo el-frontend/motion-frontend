@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-3" data-width="1080" data-height="1920">
+<div id="cue-7" class="clip" data-start="0" data-duration="1.9665667" data-track-index="0"><p class="caption" style="font-size:53px"><span>Pero es un <em>mes y medio</em></span><span>que no voy a cobrar.</span></p></div>
+<div id="cue-8" class="clip" data-start="1.96666667" data-duration="1.9999" data-track-index="0"><p class="caption" style="font-size:53px"><span>Y me dicen «No, sí, sí, sí.</span><span>Eso se te paga igual».</span></p></div>
+<div id="cue-9" class="clip" data-start="3.96666667" data-duration="2.7332333" data-track-index="0"><p class="caption" style="font-size:53px"><span>Ah, ¿porque me pagan</span><span><em>vacaciones</em>?</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-7 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-8 p",{y:7},{y:0,duration:.13,ease:"power3.out"},1.96666667);
+tl.fromTo("#cue-9 p",{y:7},{y:0,duration:.13,ease:"power3.out"},3.96666667);
+window.__timelines["subtitulos-3"]=tl;
+</script>
+</template></body></html>

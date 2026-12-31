@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-vxmo" id="root" data-composition-id="beat-4-entran-al-laboratorio" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-2s2o" class="zone who person" style="top: 1127px; font-size: 38px">Frank</div>
+          <div data-hf-id="hf-z968" class="zone headline" style="top: 1200px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-3jqs" class="phrase accent beat-4-entran-al-laboratorio-phrase" style="font-size: 151px"
+                >¿QUÉ PASÓ?</strong
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-4-entran-al-laboratorio-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.21, ease: "power3.out", stagger: 0.06 },
+          4.72,
+        );
+        tl.fromTo(
+          ".beat-4-entran-al-laboratorio-phrase",
+          { scale: 1 },
+          { scale: 1.055, yoyo: true, repeat: 1, duration: 0.18, ease: "sine.inOut", immediateRender: false },
+          5.61,
+        );
+        window.__timelines["beat-4-entran-al-laboratorio"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

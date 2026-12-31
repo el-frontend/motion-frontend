@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-2" data-width="1080" data-height="1920">
+<div id="cue-4" class="clip" data-start="0" data-duration="2.1332333" data-track-index="0"><p class="caption" style="font-size:53px"><span>¿Pero qué sucede? Que ahora</span><span>con <em>la IA</em> todo se acelera.</span></p></div>
+<div id="cue-5" class="clip" data-start="2.13333333" data-duration="2.0332333" data-track-index="0"><p class="caption" style="font-size:48px"><span>Entonces todas las empresas</span><span>quieren producir, quieren acelerar,</span></p></div>
+<div id="cue-6" class="clip" data-start="4.16666667" data-duration="1.8665667" data-track-index="0"><p class="caption" style="font-size:53px"><span>quieren, quieren, quieren.</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-4 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-5 p",{y:7},{y:0,duration:.13,ease:"power3.out"},2.13333333);
+tl.fromTo("#cue-6 p",{y:7},{y:0,duration:.13,ease:"power3.out"},4.16666667);
+window.__timelines["subtitulos-2"]=tl;
+</script>
+</template></body></html>

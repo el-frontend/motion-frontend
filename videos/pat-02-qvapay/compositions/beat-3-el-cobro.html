@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-el-cobro" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone icono beat-3-el-cobro-icono" style="top:1001px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="trace beat-3-el-cobro-trace" d="M419 171q-74-72-74-103a74 63 0 1 1 148 0q0 31-74 103z" stroke="#FF6B21" /><circle class="" cx="419" cy="68" r="24" fill="#FFEDD2" stroke="none"/></svg></div><div class="zone headline beat-3-el-cobro-headline" style="top:1178px;"><span><strong class="phrase beat-3-el-cobro-phrase" style="font-size:85px">¿Y EL COBRO</strong></span><span><strong class="phrase accent beat-3-el-cobro-phrase" style="font-size:85px">EN EFECTIVO?</strong></span></div><div class="zone plate pie beat-3-el-cobro-pie" style="top:1053px;font-size:68px"><b class="dash beat-3-el-cobro-dash"></b><strong class="call beat-3-el-cobro-call">Según la provincia</strong><strong class="call beat-3-el-cobro-call">y la disponibilidad</strong></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-el-cobro-icono", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.69);
+document.querySelectorAll(".beat-3-el-cobro-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.49,ease:"power3.out"},0.9199999999999999+i*0.14);});
+tl.fromTo(".beat-3-el-cobro-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.67);
+tl.to(".beat-3-el-cobro-icono",{"duration":0.18,"y":14,"opacity":0,"ease":"power2.in"},4.47);
+tl.to(".beat-3-el-cobro-headline",{"duration":0.18,"y":14,"opacity":0,"ease":"power2.in"},4.47);
+tl.fromTo(".beat-3-el-cobro-pie", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 4.71);
+tl.fromTo(".beat-3-el-cobro-dash", {"scaleX":0}, {"scaleX":1,"duration":0.36,"transformOrigin":"left center","ease":"expo.out"}, 4.75);
+tl.fromTo(".beat-3-el-cobro-call", {"opacity":0,"y":18}, {"opacity":1,"y":0,"duration":0.3,"stagger":0.06,"ease":"power3.out"}, 4.76);
+window.__timelines["beat-3-el-cobro"]=tl;
+</script>
+</template></body></html>

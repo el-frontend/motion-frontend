@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-dos-ubicaciones" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-2-dos-ubicaciones-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><g class="item beat-2-dos-ubicaciones-item"><path class="pin " d="M136 163q-59-63-59-96a59 59 0 1 1 118 0q0 33-59 96z" stroke="#FF6B21" /><circle class="" cx="136" cy="67" r="20" fill="#FFEDD2" stroke="none"/></g><g class="item beat-2-dos-ubicaciones-item"><path class="pin " d="M702 163q-59-63-59-96a59 59 0 1 1 118 0q0 33-59 96z" stroke="#FF6B21" /><circle class="" cx="702" cy="67" r="20" fill="#FFEDD2" stroke="none"/></g><g class="mail beat-2-dos-ubicaciones-mail"><rect class="" x="329" y="38" width="180" height="116" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="fold " d="M337 48l82 61 82-61" stroke="#FF6B21" /></g></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-2-dos-ubicaciones-phrase" style="font-size:88px">URUGUAY</strong></span><span><strong class="phrase accent beat-2-dos-ubicaciones-phrase" style="font-size:88px">MÉXICO</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-dos-ubicaciones-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.47);
+tl.fromTo(".beat-2-dos-ubicaciones-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.61);
+tl.fromTo(".beat-2-dos-ubicaciones-mail", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.31);
+tl.to(".beat-2-dos-ubicaciones-mail", {"y":-20,"duration":0.4,"repeat":3,"yoyo":true,"ease":"sine.inOut"}, 3.58);
+tl.fromTo(".beat-2-dos-ubicaciones-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.63);
+window.__timelines["beat-2-dos-ubicaciones"]=tl;
+</script>
+</template></body></html>

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "audio": "assets/clips/musica.wav",
+  "beats": [
+    {
+      "time": 0.035,
+      "strength": 0.985
+    },
+    {
+      "time": 0.535,
+      "strength": 0.911
+    },
+    {
+      "time": 1.035,
+      "strength": 0.915
+    },
+    {
+      "time": 1.535,
+      "strength": 0.907
+    },
+    {
+      "time": 2.035,
+      "strength": 0.899
+    },
+    {
+      "time": 2.535,
+      "strength": 0.842
+    },
+    {
+      "time": 3.035,
+      "strength": 0.835
+    },
+    {
+      "time": 3.535,
+      "strength": 0.858
+    },
+    {
+      "time": 4.035,
+      "strength": 0.895
+    },
+    {
+      "time": 4.535,
+      "strength": 0.828
+    },
+    {
+      "time": 5.035,
+      "strength": 0.845
+    },
+    {
+      "time": 5.535,
+      "strength": 0.818
+    },
+    {
+      "time": 6.035,
+      "strength": 0.859
+    },
+    {
+      "time": 6.535,
+      "strength": 0.845
+    },
+    {
+      "time": 7.035,
+      "strength": 0.806
+    },
+    {
+      "time": 7.535,
+      "strength": 0.83
+    },
+    {
+      "time": 8.035,
+      "strength": 0.836
+    },
+    {
+      "time": 8.535,
+      "strength": 0.833
+    },
+    {
+      "time": 9.035,
+      "strength": 0.812
+    },
+    {
+      "time": 9.535,
+      "strength": 0.887
+    },
+    {
+      "time": 10.035,
+      "strength": 0.836
+    },
+    {
+      "time": 10.535,
+      "strength": 0.833
+    },
+    {
+      "time": 11.035,
+      "strength": 0.812
+    },
+    {
+      "time": 11.535,
+      "strength": 0.918
+    },
+    {
+      "time": 12.035,
+      "strength": 0.895
+    },
+    {
+      "time": 12.535,
+      "strength": 0.914
+    },
+    {
+      "time": 13.035,
+      "strength": 0.905
+    },
+    {
+      "time": 13.535,
+      "strength": 1
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-miwh" id="root" data-composition-id="beat-3-el-otro-extremo" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-0pjm" class="zone who person" style="top: 827px; font-size: 38px">Abraham</div>
+          <div data-hf-id="hf-hq3r" class="zone" style="top: 893px">
+            <div data-hf-id="hf-6p1w" class="amount">
+              <strong data-hf-id="hf-l1yi" class="digit beat-3-el-otro-extremo-digit">2 %</strong
+              ><span data-hf-id="hf-zrk2" class="digit beat-3-el-otro-extremo-digit">a mano</span>
+            </div>
+            <div data-hf-id="hf-ufsv" class="bar"><b data-hf-id="hf-xujp"></b></div>
+          </div>
+          <div data-hf-id="hf-886s" class="zone label beat-3-el-otro-extremo-label" style="top: 1255px; text-align: left">
+            Estimación del equipo
+          </div>
+          <div data-hf-id="hf-zcuu" class="zone" style="top: 1196px">
+            <svg data-hf-id="hf-y0co"
+              class="graph"
+              viewBox="0 0 838 93"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <path data-hf-id="hf-ulsd"
+                class="trace beat-3-el-otro-extremo-trace"
+                d="M829 6V83H757"
+                stroke="#FFEDD2"
+                stroke-width="4"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-3-el-otro-extremo-digit",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0,
+        );
+        document.querySelectorAll(".beat-3-el-otro-extremo-trace").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.54, ease: "power3.out" },
+            0.22 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".beat-3-el-otro-extremo-label",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.47,
+        );
+        window.__timelines["beat-3-el-otro-extremo"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

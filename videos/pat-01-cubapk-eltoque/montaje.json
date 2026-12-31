@@ -1,0 +1,248 @@
+{
+  "id": "PAT-01",
+  "origen": "Flive 2026-12-29 11-20-52.mp4",
+  "fps": 30,
+  "duracion": 1411,
+  "cortes": [
+    {
+      "entrada": 33300,
+      "salida": 33334,
+      "destino": 0,
+      "texto": "Cubapk abre la presentación",
+      "ventana": [
+        1034,
+        168,
+        722,
+        516
+      ],
+      "diapositiva": 34110
+    },
+    {
+      "entrada": 33721,
+      "salida": 34267,
+      "destino": 34,
+      "texto": "De repositorio a guía de apps",
+      "ventana": [
+        1034,
+        168,
+        722,
+        516
+      ],
+      "diapositiva": 34110
+    },
+    {
+      "entrada": 34379,
+      "salida": 34490,
+      "destino": 580,
+      "texto": "Cómo sugerir un proyecto",
+      "ventana": [
+        1034,
+        168,
+        722,
+        516
+      ],
+      "diapositiva": 34110,
+      "cola": 2
+    },
+    {
+      "entrada": 34531,
+      "salida": 34656,
+      "destino": 691,
+      "texto": "Qué tipo de herramienta sirve",
+      "ventana": [
+        876,
+        296,
+        304,
+        270
+      ]
+    },
+    {
+      "entrada": 35131,
+      "salida": 35241,
+      "destino": 816,
+      "texto": "La API de tasas de elTOQUE",
+      "ventana": [
+        876,
+        296,
+        304,
+        270
+      ]
+    },
+    {
+      "entrada": 36254,
+      "salida": 36739,
+      "destino": 926,
+      "texto": "Una cuenta de hace dos semanas",
+      "ventana": [
+        876,
+        296,
+        304,
+        270
+      ],
+      "cursor": [
+        [
+          300,
+          99,
+          180,
+          180
+        ],
+        [
+          296,
+          101,
+          181,
+          188
+        ],
+        [
+          295,
+          99,
+          189,
+          190
+        ],
+        [
+          295,
+          90,
+          191,
+          191
+        ],
+        [
+          296,
+          86,
+          192,
+          192
+        ],
+        [
+          296,
+          84,
+          193,
+          193
+        ],
+        [
+          297,
+          84,
+          194,
+          205
+        ],
+        [
+          239,
+          -3,
+          240,
+          240
+        ],
+        [
+          192,
+          56,
+          241,
+          241
+        ],
+        [
+          149,
+          90,
+          242,
+          242
+        ],
+        [
+          97,
+          109,
+          243,
+          243
+        ],
+        [
+          86,
+          112,
+          244,
+          249
+        ],
+        [
+          86,
+          111,
+          250,
+          250
+        ],
+        [
+          99,
+          109,
+          251,
+          251
+        ],
+        [
+          107,
+          104,
+          252,
+          252
+        ],
+        [
+          112,
+          103,
+          253,
+          253
+        ],
+        [
+          113,
+          103,
+          254,
+          433
+        ],
+        [
+          122,
+          74,
+          434,
+          434
+        ],
+        [
+          139,
+          28,
+          435,
+          435
+        ],
+        [
+          143,
+          0,
+          436,
+          436
+        ]
+      ]
+    }
+  ],
+  "escenas": [
+    {
+      "nombre": "Cubapk",
+      "desde": 0,
+      "hasta": 294,
+      "voz": "Abraham explica en qué se convirtió Cubapk.",
+      "pantalla": "¿DESARROLLAS / PARA CUBA?",
+      "visual": "Cubapk · Una guía de aplicaciones"
+    },
+    {
+      "nombre": "Sin conexión",
+      "desde": 294,
+      "hasta": 580,
+      "voz": "Aplicaciones útiles en Cuba, sin conexión o sin VPN.",
+      "pantalla": "¿FUNCIONA / SIN VPN?",
+      "visual": "Conexiones lentas · Apps que funcionan sin conexión"
+    },
+    {
+      "nombre": "Sugerencias",
+      "desde": 580,
+      "hasta": 816,
+      "voz": "Se pueden proponer herramientas y páginas web.",
+      "pantalla": "¿CREASTE / UNA APP?",
+      "visual": "Sugerencias · Una web también cuenta"
+    },
+    {
+      "nombre": "API de tasas",
+      "desde": 816,
+      "hasta": 1088,
+      "voz": "Presenta la API de tasas de elTOQUE y el histórico.",
+      "pantalla": "ELTOQUE / API DE TASAS",
+      "visual": "El histórico · ¿Qué tasa había ese día?"
+    },
+    {
+      "nombre": "El histórico",
+      "desde": 1088,
+      "hasta": 1411,
+      "voz": "Plantea cómo terminar una cuenta con una tasa de hace dos semanas.",
+      "pantalla": "¿QUÉ TASA / USA TU APP?",
+      "visual": "Hace dos semanas · Una cuenta pendiente"
+    }
+  ]
+}

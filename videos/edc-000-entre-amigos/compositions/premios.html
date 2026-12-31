@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div data-hf-id="hf-5zvo" id="root" data-composition-id="premios" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-krsu" class="zone counter accent premios-text" style="top: 954px; font-size: 185px">+500 USD</div>
+          <div data-hf-id="hf-4o6g" class="zone hook premios-text" style="top: 1158px; font-size: 136px">EN PREMIOS</div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".premios-text",
+          { y: 26, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.06, duration: 0.36, ease: "power3.out" },
+          0.29,
+        );
+
+        window.__timelines["premios"] = tl;
+      </script></template
+    >
+  </body>
+</html>

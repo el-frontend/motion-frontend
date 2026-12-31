@@ -1,0 +1,14 @@
+<template>
+  <div data-hf-id="hf-5q6y" id="root" data-composition-id="walk" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-78h1" class="banda-ejercicio" style="--tamano:73px">
+      <div data-hf-id="hf-12io" id="walk-movimiento" class="desplazamiento">
+        <div data-hf-id="hf-649x" class="placa vidrio"><span class="acento" aria-hidden="true"></span><span data-hf-id="hf-drma" class="nombre">HANDSTAND WALK</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    window.animarEjercicio(tl, document.querySelector("#walk-movimiento"), .31);
+    window.__timelines["walk"] = tl;
+  </script>
+</template>

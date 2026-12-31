@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-la-pregunta" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person beat-2-la-pregunta-person" style="top:827px;font-size:38px">Raúl Ignacio</div><div class="zone graphic beat-2-la-pregunta-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="17" y="38" width="271" height="114" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><text class="item beat-2-la-pregunta-item" x="153" y="112" font-size="52" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">JUNIOR</text><rect class="" x="550" y="38" width="271" height="114" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><text class="item beat-2-la-pregunta-item" x="686" y="112" font-size="52" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">SENIOR</text><path class="trace beat-2-la-pregunta-trace" d="M327 65H511l-25-24m25 24-25 24" stroke="#FF6B21" /><path class="reply beat-2-la-pregunta-reply" d="M511 130H327l25-24m-25 24 25 24" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1112px;"><span><strong class="phrase beat-2-la-pregunta-phrase" style="font-size:110px">¿CÓMO LO</strong></span><span><strong class="phrase accent beat-2-la-pregunta-phrase" style="font-size:110px">RESOLVERÍAS?</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-la-pregunta-person", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.61);
+tl.fromTo(".beat-2-la-pregunta-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.55);
+document.querySelectorAll(".beat-2-la-pregunta-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.77+i*0.19);});
+tl.fromTo(".beat-2-la-pregunta-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.08}, 0.74);
+document.querySelectorAll(".beat-2-la-pregunta-reply").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.54,ease:"power3.out"},2.67+i*0.12);});
+tl.fromTo(".beat-2-la-pregunta-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 3.27);
+window.__timelines["beat-2-la-pregunta"]=tl;
+</script>
+</template></body></html>

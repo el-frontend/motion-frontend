@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-i1av" id="root" data-composition-id="beat-2-sin-conexion" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-l2h3" class="zone who person beat-2-sin-conexion-person" style="top: 827px; font-size: 38px">
+            José Alejandro
+          </div>
+          <div data-hf-id="hf-qw4l" class="zone" style="top: 903px">
+            <svg data-hf-id="hf-50ft"
+              class="graph"
+              viewBox="0 0 838 283"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <g data-hf-id="hf-klbj" class="devices beat-2-sin-conexion-devices">
+                <rect data-hf-id="hf-l1ae" x="50" y="37" width="276" height="181" rx="16" />
+                <path data-hf-id="hf-lbl4" d="M21 246H355" stroke-width="14" />
+                <rect data-hf-id="hf-6owt" x="598" y="7" width="172" height="267" rx="26" />
+                <path data-hf-id="hf-rnuq" d="M666 33H703" stroke-width="5" />
+              </g>
+              <path data-hf-id="hf-q12b" d="M352 137H559" stroke="#4E5560" stroke-dasharray="9 16" />
+              <path data-hf-id="hf-bxg9" class="trace beat-2-sin-conexion-trace" d="M418 99L494 175M494 99L418 175" stroke="#FF6B21" />
+            </svg>
+          </div>
+          <div data-hf-id="hf-4bp6" class="zone headline letters beat-2-sin-conexion-letters" style="top: 972px; font-size: 107px">
+            <span data-hf-id="hf-njkq" style="position: absolute; left: 153px; width: 70px">A</span>
+          </div>
+          <div data-hf-id="hf-ukjn" class="zone headline" style="top: 1210px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-pr7z" class="phrase accent beat-2-sin-conexion-phrase" style="font-size: 114px"
+                >SIN CONEXIÓN</strong
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-2-sin-conexion-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.61,
+        );
+        tl.fromTo(
+          ".beat-2-sin-conexion-devices",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.6,
+        );
+        tl.fromTo(
+          ".beat-2-sin-conexion-letters",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.63,
+        );
+        document.querySelectorAll(".beat-2-sin-conexion-trace").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.54, ease: "power3.out" },
+            2.48 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".beat-2-sin-conexion-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          2.82,
+        );
+        window.__timelines["beat-2-sin-conexion"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

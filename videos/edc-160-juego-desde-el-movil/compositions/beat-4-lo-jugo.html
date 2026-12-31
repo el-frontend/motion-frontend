@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-4-lo-jugo" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone who person " style="top:827px;font-size:38px">Andy</div><div class="zone graphic beat-4-lo-jugo-graphic" style="top:897px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="242" y="14" width="352" height="151" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><path class="trace beat-4-lo-jugo-trace" d="M397 52L467 88L397 127Z" stroke="#FF6B21" /><circle class="" cx="292" cy="89" r="9" fill="#FFEDD2" stroke="none"/><circle class="" cx="544" cy="89" r="9" fill="#FFEDD2" stroke="none"/></svg></div><div class="zone headline " style="top:1120px;"><span><strong class="phrase accent beat-4-lo-jugo-phrase" style="font-size:128px">LO JUGUÉ</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-4-lo-jugo-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-4-lo-jugo-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.56,ease:"power3.out"},0.27+i*0.19);});
+tl.fromTo(".beat-4-lo-jugo-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.44);
+window.__timelines["beat-4-lo-jugo"]=tl;
+</script>
+</template></body></html>

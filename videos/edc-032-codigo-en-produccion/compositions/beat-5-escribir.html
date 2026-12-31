@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template
+      ><div id="root" data-composition-id="beat-5-escribir" data-width="1080" data-height="1920">
+        <div class="escena">
+          <div class="zone who" style="top: 827px; font-size: 38px">Abraham</div>
+          <div class="zone" style="top: 926px">
+            <svg
+              class="graph"
+              viewBox="0 0 838 110"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <path class="code-sign" d="M344 14L292 55L344 96M494 14L546 55L494 96" stroke="#FF6B21" />
+              <path class="code-sign" d="M439 9L399 101" stroke="#ffedd2" />
+            </svg>
+          </div>
+          <div class="zone headline" style="top: 1053px">
+            <span><strong class="code-title" style="font-size: 132px">¿Y SI LO ESCRIBO</strong></span
+            ><span><strong class="code-title accent" style="font-size: 132px">A MANO?</strong></span>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".who",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.64,
+        );
+        document.querySelectorAll(".code-sign").forEach((el, i) => {
+          const len = el.getTotalLength();
+          el.style.strokeDasharray = String(len);
+          tl.fromTo(
+            el,
+            { strokeDashoffset: len },
+            { strokeDashoffset: 0, ease: "power3.out", duration: 0.54 },
+            0.38 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".code-title",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.77,
+        );
+
+        window.__timelines["beat-5-escribir"] = tl;
+      </script></template
+    >
+  </body>
+</html>

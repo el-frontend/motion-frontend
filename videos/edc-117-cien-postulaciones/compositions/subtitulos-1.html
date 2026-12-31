@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="subtitulos-1" data-width="1080" data-height="1920">
+<div id="cue-1" class="clip" data-start="0" data-duration="2.6332333" data-track-index="0"><p class="caption" style="font-size:53px"><span>Esa sensación de instalar</span><span>diez aplicaciones de trabajo,</span></p></div>
+<div id="cue-2" class="clip" data-start="2.63333333" data-duration="1.6332333" data-track-index="0"><p class="caption" style="font-size:48px"><span>de postularse a todo lo que exista.</span></p></div>
+<div id="cue-3" class="clip" data-start="4.26666667" data-duration="2.9999" data-track-index="0"><p class="caption" style="font-size:51px"><span>Ni tiene que ser de programador,</span><span>porque uno cuando llega</span></p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#cue-1 p",{y:7},{y:0,duration:.13,ease:"power3.out"},0);
+tl.fromTo("#cue-2 p",{y:7},{y:0,duration:.13,ease:"power3.out"},2.63333333);
+tl.fromTo("#cue-3 p",{y:7},{y:0,duration:.13,ease:"power3.out"},4.26666667);
+window.__timelines["subtitulos-1"]=tl;
+</script>
+</template></body></html>

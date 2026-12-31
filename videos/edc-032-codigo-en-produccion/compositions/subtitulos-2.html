@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-udms" id="root" data-composition-id="subtitulos-2" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-ts63" id="cue-5" class="clip caption-cue" data-start="0" data-duration="2.4" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-4y3b">El <em data-hf-id="hf-xgqg">2 %</em> que está escrito a mano</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-e71a" id="cue-6" class="clip caption-cue" data-start="2.4" data-duration="2.2" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-8937">son <em data-hf-id="hf-ho0o">variables de entorno</em>,</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-imj2" id="cue-7" class="clip caption-cue" data-start="4.6" data-duration="2.26666667" data-track-index="0">
+          <p data-hf-id="hf-yjv7" class="caption" style="font-size: 53px"><span data-hf-id="hf-axbx">configuraciones y cosas así.</span></p>
+        </div>
+        <div data-hf-id="hf-469j" id="cue-8" class="clip caption-cue" data-start="6.96666667" data-duration="2.03333333" data-track-index="0">
+          <p data-hf-id="hf-40l7" class="caption" style="font-size: 52px"><span data-hf-id="hf-320d">Voy a agregar esta variable acá.</span></p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-5 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-6 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 2.4);
+        tl.fromTo("#cue-7 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 4.6);
+        tl.fromTo("#cue-8 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 6.96666667);
+        window.__timelines["subtitulos-2"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -40,7 +40,8 @@ npm run styles
 | `swiss-kinetic` | Tipografía suiza, un rojo, grid, cortes secos. Explicadores y datos. |
 | `neon-night` | Nocturno 9:16, cian/magenta con glow, cortes en el beat. Reels/TikTok. |
 | `warm-film` | Documental cálido, serif, grano, disoluciones lentas. Historias. |
-| `el-frontend` | Marca del canal: morado #9641FA, paneles inclinados 20°, tarjeta play, Saira + código. |
+| `el-frontend-v2` | Identidad actual de ElFrontend para reels. Naranja #FC5F01, blanco, carbón, Inter y placas de vidrio claro. |
+| `el-frontend` | Identidad anterior en morado y Saira, conservada para las plantillas clásicas de Studio. |
 | `noticias-liquid-glass` | Vidrio translúcido, reflejos, tonos suaves y paneles flotantes. |
 | `noticias-elfrontend-web` | Identidad actual de elfrontend.com: marfil, coral, tarjetas bento y Bricolage Grotesque. |
 | `noticias-modern-editorial` | Negro y lima, titulares monumentales y movimiento editorial rápido. |

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>PAT-01 · Dos herramientas para quien desarrolla para Cuba</title>
+<link rel="stylesheet" href="reel.css">
+<script src="assets/vendor/gsap.min.js"></script></head><body>
+<main id="reel" data-composition-id="main" data-duration="47.03333333" data-width="1080" data-height="1920" data-start="0" data-fps="30">
+<div id="footer"><div id="havana" data-layout-allow-overflow></div></div><div id="sky"></div>
+<div id="brand"><img src="assets/brand/logo/ElFrontend-logo.svg" alt="ElFrontend"><span>ENCUENTRO</span><span class="accent">2026</span></div>
+<div class="toma" id="ventana-1" style="width:660px;height:472px"><img id="toma-1" class="clip" data-start="0" data-duration="23.03333233" data-track-index="0" src="assets/tomas/cubapk.png" alt="Diapositiva de Cubapk"></div>
+<div class="toma" id="ventana-4" style="width:660px;height:586px"><video id="toma-4" class="clip" data-start="23.03333333" data-duration="4.1666656699999995" data-track-index="0" src="assets/tomas/plano-4.mp4" muted playsinline></video></div>
+<div class="toma" id="ventana-5" style="width:660px;height:586px"><video id="toma-5" class="clip" data-start="27.2" data-duration="3.66666567" data-track-index="0" src="assets/tomas/plano-5.mp4" muted playsinline></video></div>
+<div class="toma" id="ventana-6" style="width:660px;height:586px"><video id="toma-6" class="clip" data-start="30.86666667" data-duration="16.16666667" data-track-index="0" src="assets/tomas/plano-6.mp4" muted playsinline></video></div>
+<audio id="directo" class="clip" data-start="0" data-duration="47.03333333" data-track-index="1" src="assets/tomas/directo.wav"></audio>
+<div id="beat-1-cubapk" class="clip" data-start="0" data-duration="9.8" data-track-index="2" data-composition-id="beat-1-cubapk" data-composition-src="compositions/beat-1-cubapk.html" data-width="1080" data-height="1920"></div>
+<div id="beat-2-sin-conexion" class="clip" data-start="9.8" data-duration="9.53333333" data-track-index="2" data-composition-id="beat-2-sin-conexion" data-composition-src="compositions/beat-2-sin-conexion.html" data-width="1080" data-height="1920"></div>
+<div id="beat-3-sugerencias" class="clip" data-start="19.33333333" data-duration="7.86666667" data-track-index="2" data-composition-id="beat-3-sugerencias" data-composition-src="compositions/beat-3-sugerencias.html" data-width="1080" data-height="1920"></div>
+<div id="beat-4-api-de-tasas" class="clip" data-start="27.2" data-duration="9.06666667" data-track-index="2" data-composition-id="beat-4-api-de-tasas" data-composition-src="compositions/beat-4-api-de-tasas.html" data-width="1080" data-height="1920"></div>
+<div id="beat-5-el-historico" class="clip" data-start="36.26666667" data-duration="10.76666667" data-track-index="2" data-composition-id="beat-5-el-historico" data-composition-src="compositions/beat-5-el-historico.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-1" class="clip" data-start="0" data-duration="6.16666667" data-track-index="3" data-composition-id="subtitulos-1" data-composition-src="compositions/subtitulos-1.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-2" class="clip" data-start="6.16666667" data-duration="6.96666667" data-track-index="3" data-composition-id="subtitulos-2" data-composition-src="compositions/subtitulos-2.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-3" class="clip" data-start="13.13333333" data-duration="6.2" data-track-index="3" data-composition-id="subtitulos-3" data-composition-src="compositions/subtitulos-3.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-4" class="clip" data-start="19.33333333" data-duration="6.06666667" data-track-index="3" data-composition-id="subtitulos-4" data-composition-src="compositions/subtitulos-4.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-5" class="clip" data-start="25.4" data-duration="7.7" data-track-index="3" data-composition-id="subtitulos-5" data-composition-src="compositions/subtitulos-5.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-6" class="clip" data-start="33.1" data-duration="7.33333333" data-track-index="3" data-composition-id="subtitulos-6" data-composition-src="compositions/subtitulos-6.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-7" class="clip" data-start="40.43333333" data-duration="6.6" data-track-index="3" data-composition-id="subtitulos-7" data-composition-src="compositions/subtitulos-7.html" data-width="1080" data-height="1920"></div>
+</main>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#ventana-1",{"x":62,"y":620,"scale":1.3121212},0);
+tl.fromTo("#ventana-1",{"x":62,"y":620,"scale":1.3121212},{"x":42,"y":606,"scale":1.3712121,"duration":4.5,"ease":"sine.inOut","immediateRender":false},0);
+tl.fromTo("#ventana-1",{"x":42,"y":606,"scale":1.3712121},{"x":75,"y":395,"scale":1.2727273,"duration":0.72,"ease":"sine.inOut","immediateRender":false},9.8);
+tl.fromTo("#ventana-1",{"x":75,"y":395,"scale":1.2727273},{"x":27,"y":403,"scale":1.4181818,"duration":0.72,"ease":"sine.inOut","immediateRender":false},19.34);
+tl.set("#ventana-4",{"x":118,"y":403,"scale":1.1409091},0);
+tl.set("#ventana-5",{"x":130,"y":605,"scale":1.1060606},0);
+tl.set("#ventana-6",{"x":130,"y":605,"scale":1.1060606},0);
+tl.fromTo("#ventana-6",{"x":130,"y":605,"scale":1.1060606},{"x":157,"y":395,"scale":1.0242424,"duration":0.72,"ease":"sine.inOut","immediateRender":false},36.2666667);
+tl.fromTo("#ventana-6",{"x":157,"y":395,"scale":1.0242424},{"x":103,"y":398,"scale":1.1863636,"duration":0.72,"ease":"sine.inOut","immediateRender":false},42.18);
+tl.fromTo("#sky",{x:0},{x:24,duration:47.03333333,ease:"sine.inOut"},0);
+tl.fromTo("#havana",{scale:1},{scale:1.04,transformOrigin:"center bottom",duration:47.03333333,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;
+</script>
+</body></html>

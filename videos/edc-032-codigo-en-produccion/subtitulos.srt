@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:02,067
+Yo creo que nosotros,
+ahora mismo,
+
+2
+00:00:02,067 --> 00:00:04,133
+el 98 % del código
+
+3
+00:00:04,133 --> 00:00:05,600
+que desplegamos a producción
+
+4
+00:00:05,600 --> 00:00:07,133
+está hecho con IA.
+
+5
+00:00:07,567 --> 00:00:09,967
+El 2 % que está escrito a mano
+
+6
+00:00:09,967 --> 00:00:12,167
+son variables de entorno,
+
+7
+00:00:12,167 --> 00:00:14,433
+configuraciones y cosas así.
+
+8
+00:00:14,533 --> 00:00:16,567
+Voy a agregar esta variable acá.
+
+9
+00:00:16,567 --> 00:00:18,467
+Reviso si hay algún error.
+
+10
+00:00:18,500 --> 00:00:19,900
+Pero así, entrar al código
+como tal
+
+11
+00:00:19,900 --> 00:00:21,467
+y ponerte a escribir…
+
+12
+00:00:21,467 --> 00:00:23,133
+Yo creo que… no sé,
+
+13
+00:00:23,133 --> 00:00:24,933
+sería un suicidio,
+
+14
+00:00:25,400 --> 00:00:27,433
+poner en riesgo
+
+15
+00:00:27,433 --> 00:00:28,667
+la aplicación,
+
+16
+00:00:29,100 --> 00:00:30,500
+creería yo,
+
+17
+00:00:30,500 --> 00:00:32,100
+ponerse ahora a programar,
+
+18
+00:00:32,100 --> 00:00:34,100
+a cambiar muchas cosas
+a mano, ¿no?
+
+19
+00:00:34,567 --> 00:00:35,600
+Esa es la pregunta.
+
+20
+00:00:35,600 --> 00:00:37,467
+El 98 % del código
+que nosotros desplegamos
+
+21
+00:00:37,467 --> 00:00:39,033
+está escrito con IA
+
+22
+00:00:39,033 --> 00:00:40,833
+y el 2 % son configuraciones
+
+23
+00:00:40,833 --> 00:00:42,400
+y variables de entorno.

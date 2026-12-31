@@ -1,0 +1,98 @@
+1
+00:00:00,000 --> 00:00:01,300
+El primero es Cubapk.
+
+2
+00:00:01,300 --> 00:00:03,400
+Y entonces nosotros
+transformamos ese proyecto
+
+3
+00:00:03,400 --> 00:00:06,167
+en una guía de aplicaciones
+para cubanos.
+
+4
+00:00:06,167 --> 00:00:09,133
+Pueden ser aplicaciones
+extranjeras, pero que sirvan
+
+5
+00:00:09,133 --> 00:00:11,033
+para la gente que está
+dentro de Cuba.
+
+6
+00:00:11,033 --> 00:00:13,133
+Aplicaciones que funcionen
+offline, sin conexión…
+
+7
+00:00:13,133 --> 00:00:14,267
+Dije lo mismo.
+
+8
+00:00:14,267 --> 00:00:16,733
+Que funcionen sin VPN
+
+9
+00:00:16,733 --> 00:00:19,333
+y que les sirvan de alguna forma
+a los cubanos.
+
+10
+00:00:19,333 --> 00:00:22,467
+Entren al sitio. Hay una parte
+que se llama Sugerencias.
+
+11
+00:00:22,467 --> 00:00:24,200
+Y ahí ustedes hacen
+recomendaciones
+
+12
+00:00:24,200 --> 00:00:25,400
+de los proyectos
+que están haciendo.
+
+13
+00:00:25,400 --> 00:00:27,200
+Puede ser un sitio web,
+una herramienta, lo que sea.
+
+14
+00:00:27,200 --> 00:00:30,900
+El segundo es la API
+de las tasas de elTOQUE.
+
+15
+00:00:30,900 --> 00:00:33,100
+Y agregamos dos endpoints nuevos.
+
+16
+00:00:33,100 --> 00:00:35,367
+Uno que es con el histórico
+de todas las tasas
+
+17
+00:00:35,367 --> 00:00:37,900
+del mercado informal
+en los últimos tres meses.
+
+18
+00:00:37,900 --> 00:00:40,433
+Es decir, que sirva a gente
+que necesita hacer contabilidad,
+
+19
+00:00:40,433 --> 00:00:42,567
+necesita ponerlo
+en su plataforma interna.
+
+20
+00:00:42,567 --> 00:00:44,800
+¿Y cuánto estuvo hace dos semanas?
+
+21
+00:00:44,800 --> 00:00:47,033
+Para poder sacar alguna cuenta.

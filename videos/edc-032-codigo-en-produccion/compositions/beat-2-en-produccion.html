@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-sydr" id="root" data-composition-id="beat-2-en-produccion" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-w8w4" class="zone who person beat-2-en-produccion-person" style="top: 827px; font-size: 38px">
+            Abraham
+          </div>
+          <div data-hf-id="hf-hq3r" class="zone" style="top: 893px">
+            <div data-hf-id="hf-6p1w" class="amount">
+              <strong data-hf-id="hf-i96t" class="digit accent beat-2-en-produccion-digit">98 %</strong
+              ><span data-hf-id="hf-084u" class="digit beat-2-en-produccion-digit">con IA</span>
+            </div>
+            <div data-hf-id="hf-6vjl" class="bar beat-2-en-produccion-bar"><b data-hf-id="hf-xujp"></b></div>
+          </div>
+          <div data-hf-id="hf-yiba" class="zone label beat-2-en-produccion-label" style="top: 1255px; text-align: left">
+            Código en producción
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-2-en-produccion-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.61,
+        );
+        tl.fromTo(
+          ".beat-2-en-produccion-digit",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.56,
+        );
+        tl.fromTo(
+          ".beat-2-en-produccion-bar",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.64,
+        );
+        tl.fromTo(
+          ".beat-2-en-produccion-label",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.85,
+        );
+        window.__timelines["beat-2-en-produccion"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

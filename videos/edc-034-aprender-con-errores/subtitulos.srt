@@ -1,0 +1,89 @@
+1
+00:00:00,100 --> 00:00:02,800
+Ahora, cuando quiero
+aprender algo nuevo,
+
+2
+00:00:02,800 --> 00:00:05,667
+cualquier cosa que sea,
+un lenguaje nuevo,
+
+3
+00:00:05,667 --> 00:00:08,067
+por así decirlo, algún feature,
+algún concepto,
+
+4
+00:00:08,067 --> 00:00:09,567
+sí lo codeo yo,
+
+5
+00:00:09,567 --> 00:00:12,667
+porque creo que es la única
+forma que se te quede
+
+6
+00:00:12,667 --> 00:00:15,400
+conceptualmente
+la manera de escribir.
+
+7
+00:00:15,400 --> 00:00:17,100
+O sea, todos nosotros
+aprendimos,
+
+8
+00:00:17,100 --> 00:00:20,167
+y creo que es el mayor problema
+que tiene la IA para aprender,
+
+9
+00:00:20,167 --> 00:00:21,467
+con errores.
+
+10
+00:00:21,467 --> 00:00:24,867
+Hoy por hoy la IA no te da
+ese chance de que te equivoques.
+
+11
+00:00:24,867 --> 00:00:28,133
+Siempre, como va a predecir
+y lo va a probar,
+
+12
+00:00:28,133 --> 00:00:30,200
+te lo va a dar siempre.
+
+13
+00:00:30,200 --> 00:00:32,133
+Puede ser, como dice Luis,
+que esté mal
+
+14
+00:00:32,133 --> 00:00:34,033
+desde el punto de vista
+de clean code,
+
+15
+00:00:34,033 --> 00:00:35,633
+pero va a funcionar.
+
+16
+00:00:35,633 --> 00:00:40,067
+Entonces, lo único que yo codeo
+es lo que quiero aprender.
+
+17
+00:00:40,067 --> 00:00:42,100
+Cualquier cosa nueva que salga,
+
+18
+00:00:42,100 --> 00:00:44,700
+ese sí lo codeo yo
+para aprenderlo.
+
+19
+00:00:44,700 --> 00:00:47,200
+Pero en productivo
+sí va 100 % con IA.

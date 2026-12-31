@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>EDC-156 · ¿Leer código ya es perder el tiempo de la empresa?</title>
+<link rel="stylesheet" href="reel.css">
+<script src="assets/vendor/gsap.min.js"></script></head><body>
+<main id="reel" data-composition-id="main" data-duration="54.3" data-width="1080" data-height="1920" data-start="0" data-fps="30">
+<div id="footer"><div id="havana" data-layout-allow-overflow></div></div><div id="sky"></div>
+<div id="brand"><img src="assets/brand/logo/ElFrontend-logo.svg" alt="ElFrontend"><span>ENCUENTRO</span><span class="accent">2026</span></div>
+<div id="camera" class="avatar" style="width:660px;height:660px;left:0;top:0">
+<video id="voz-1" class="clip" data-start="0" data-duration="10.73333333" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-1.mp4" playsinline></video>
+<video id="voz-2" class="clip" data-start="10.73333333" data-duration="36.33333333" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-2.mp4" playsinline></video>
+<video id="voz-3" class="clip" data-start="47.06666667" data-duration="7.23333333" data-track-index="0" data-has-audio="true" src="assets/tomas/voz-3.mp4" playsinline></video>
+</div>
+
+<div id="beat-1-la-polemica" class="clip" data-start="0" data-duration="10.73333333" data-track-index="2" data-composition-id="beat-1-la-polemica" data-composition-src="compositions/beat-1-la-polemica.html" data-width="1080" data-height="1920"></div>
+<div id="beat-2-el-volumen" class="clip" data-start="10.73333333" data-duration="9.16666667" data-track-index="2" data-composition-id="beat-2-el-volumen" data-composition-src="compositions/beat-2-el-volumen.html" data-width="1080" data-height="1920"></div>
+<div id="beat-3-responsabilidad" class="clip" data-start="19.9" data-duration="10.1" data-track-index="2" data-composition-id="beat-3-responsabilidad" data-composition-src="compositions/beat-3-responsabilidad.html" data-width="1080" data-height="1920"></div>
+<div id="beat-4-los-controles" class="clip" data-start="30" data-duration="17.06666667" data-track-index="2" data-composition-id="beat-4-los-controles" data-composition-src="compositions/beat-4-los-controles.html" data-width="1080" data-height="1920"></div>
+<div id="beat-5-el-criterio" class="clip" data-start="47.06666667" data-duration="7.23333333" data-track-index="2" data-composition-id="beat-5-el-criterio" data-composition-src="compositions/beat-5-el-criterio.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-1" class="clip" data-start="0.06666667" data-duration="7.56666667" data-track-index="3" data-composition-id="subtitulos-1" data-composition-src="compositions/subtitulos-1.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-2" class="clip" data-start="7.63333333" data-duration="7.53333333" data-track-index="3" data-composition-id="subtitulos-2" data-composition-src="compositions/subtitulos-2.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-3" class="clip" data-start="15.16666667" data-duration="6.93333333" data-track-index="3" data-composition-id="subtitulos-3" data-composition-src="compositions/subtitulos-3.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-4" class="clip" data-start="22.1" data-duration="9.86666667" data-track-index="3" data-composition-id="subtitulos-4" data-composition-src="compositions/subtitulos-4.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-5" class="clip" data-start="31.96666667" data-duration="8.9" data-track-index="3" data-composition-id="subtitulos-5" data-composition-src="compositions/subtitulos-5.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-6" class="clip" data-start="40.86666667" data-duration="8.86666667" data-track-index="3" data-composition-id="subtitulos-6" data-composition-src="compositions/subtitulos-6.html" data-width="1080" data-height="1920"></div>
+<div id="subtitulos-7" class="clip" data-start="49.73333333" data-duration="4.56666667" data-track-index="3" data-composition-id="subtitulos-7" data-composition-src="compositions/subtitulos-7.html" data-width="1080" data-height="1920"></div>
+</main>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.set("#camera",{"x":267.732,"y":750,"scale":0.6886909},0);
+tl.fromTo("#camera",{"x":267.732,"y":750,"scale":0.6886909},{"x":259,"y":740,"scale":0.7151515,"ease":"sine.inOut","duration":0.72,"immediateRender":false},0);
+tl.fromTo("#camera",{"x":259,"y":740,"scale":0.7151515},{"x":298.5,"y":412,"scale":0.5954545,"ease":"sine.inOut","duration":0.72,"immediateRender":false},10.73333333);
+tl.set("#camera",{"x":250,"y":482,"scale":0.7424242},47.06666667);
+tl.fromTo("#sky",{x:0},{x:24,duration:54.3,ease:"sine.inOut"},0);
+tl.fromTo("#havana",{scale:1},{scale:1.04,transformOrigin:"center bottom",duration:54.3,ease:"sine.inOut"},0);
+window.__timelines["main"]=tl;
+</script>
+</body></html>

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-2-el-recorrido" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-2-el-recorrido-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="timeline beat-2-el-recorrido-timeline" d="M103 97h632" stroke="#FF6B21" /><g class="phase beat-2-el-recorrido-phase"><circle class="" cx="103" cy="97" r="44" fill="#FFEDD2" stroke="none"/><circle class="" cx="103" cy="97" r="37" fill="#1B1E24" stroke="none"/><circle class="" cx="103" cy="97" r="15" fill="#FF6B21" stroke="none"/></g><g class="phase beat-2-el-recorrido-phase"><circle class="" cx="313" cy="97" r="44" fill="#FFEDD2" stroke="none"/><circle class="" cx="313" cy="97" r="37" fill="#1B1E24" stroke="none"/><circle class="" cx="313" cy="97" r="15" fill="#FF6B21" stroke="none"/></g><g class="phase beat-2-el-recorrido-phase"><circle class="" cx="523" cy="97" r="44" fill="#FFEDD2" stroke="none"/><circle class="" cx="523" cy="97" r="37" fill="#1B1E24" stroke="none"/><circle class="" cx="523" cy="97" r="15" fill="#FF6B21" stroke="none"/></g><g class="phase beat-2-el-recorrido-phase"><circle class="" cx="733" cy="97" r="44" fill="#FFEDD2" stroke="none"/><circle class="" cx="733" cy="97" r="37" fill="#1B1E24" stroke="none"/><circle class="" cx="733" cy="97" r="15" fill="#FF6B21" stroke="none"/></g></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-2-el-recorrido-phrase" style="font-size:88px">ARQUITECTURA</strong></span><span><strong class="phrase accent beat-2-el-recorrido-phrase" style="font-size:88px">DISEÑO DE SOFTWARE</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-2-el-recorrido-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.47);
+document.querySelectorAll(".beat-2-el-recorrido-timeline").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:7.6,ease:"power3.out"},0.59+i*0.12);});
+tl.fromTo(".beat-2-el-recorrido-phase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.38,"ease":"power3.out","stagger":1.43}, 0.59);
+tl.fromTo(".beat-2-el-recorrido-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 2.93);
+window.__timelines["beat-2-el-recorrido"]=tl;
+</script>
+</template></body></html>

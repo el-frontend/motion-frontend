@@ -1,0 +1,14 @@
+<template>
+  <div data-hf-id="hf-gz7a" id="root" data-composition-id="butterfly" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-ikmi" class="banda-ejercicio" style="--tamano:70px">
+      <div data-hf-id="hf-xces" id="butterfly-movimiento" class="desplazamiento">
+        <div data-hf-id="hf-649x" class="placa vidrio"><span class="acento" aria-hidden="true"></span><span data-hf-id="hf-zanr" class="nombre">BUTTERFLY PULL-UPS</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    window.animarEjercicio(tl, document.querySelector("#butterfly-movimiento"), .49);
+    window.__timelines["butterfly"] = tl;
+  </script>
+</template>

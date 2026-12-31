@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-irgv" id="root" data-composition-id="subtitulos-3" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-m7wp" id="cue-9" class="clip caption-cue" data-start="0" data-duration="1.9" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-vqhk">Y me pongo a <em data-hf-id="hf-wpso">formatear</em>.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-nlfb" id="cue-10" class="clip caption-cue" data-start="1.9" data-duration="3.1" data-track-index="0">
+          <p data-hf-id="hf-gk4p" class="caption" style="font-size: 50px">
+            <span data-hf-id="hf-9ypf">Le pongo las políticas</span><span data-hf-id="hf-ay9r">de seguridad y todas esas cosas.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-gvi0" id="cue-11" class="clip caption-cue" data-start="5.3" data-duration="2.8" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-a8x9">Y de momento, veo que entran</span><span data-hf-id="hf-1jeb">por la puerta del laboratorio</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-1ymy" id="cue-12" class="clip caption-cue" data-start="8.1" data-duration="2.16666667" data-track-index="0">
+          <p data-hf-id="hf-yjv7" class="caption" style="font-size: 53px"><span data-hf-id="hf-8hvu">varias personas</span><span data-hf-id="hf-0ml7">a la misma vez.</span></p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-9 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-10 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 1.9);
+        tl.fromTo("#cue-11 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 5.3);
+        tl.fromTo("#cue-12 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 8.1);
+        window.__timelines["subtitulos-3"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

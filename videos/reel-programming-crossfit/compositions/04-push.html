@@ -1,0 +1,14 @@
+<template>
+  <div data-hf-id="hf-rql3" id="root" data-composition-id="push" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-fg0w" class="banda-ejercicio" style="--tamano:69px">
+      <div data-hf-id="hf-rts1" id="push-movimiento" class="desplazamiento">
+        <div data-hf-id="hf-649x" class="placa vidrio"><span class="acento" aria-hidden="true"></span><span data-hf-id="hf-nb6v" class="nombre">HANDSTAND PUSH-UP</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    window.animarEjercicio(tl, document.querySelector("#push-movimiento"), .46);
+    window.__timelines["push"] = tl;
+  </script>
+</template>

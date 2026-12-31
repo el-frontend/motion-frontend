@@ -1,0 +1,96 @@
+1
+00:00:00,033 --> 00:00:02,300
+Principalmente, yo pienso
+que ya no es tanto
+
+2
+00:00:02,300 --> 00:00:04,200
+como tal especializarse
+en un área,
+
+3
+00:00:04,200 --> 00:00:07,400
+sino aprender sobre arquitectura,
+
+4
+00:00:07,400 --> 00:00:09,100
+sobre diseño de software,
+
+5
+00:00:09,100 --> 00:00:11,233
+sobre ser un supervisor de la IA,
+
+6
+00:00:11,233 --> 00:00:13,800
+pero sabiendo todas las fases
+de un proyecto
+
+7
+00:00:13,800 --> 00:00:15,733
+desde el principio hasta el final.
+
+8
+00:00:15,733 --> 00:00:18,533
+Incluso, la seguridad
+es muy importante.
+
+9
+00:00:18,533 --> 00:00:20,167
+Aprender, saber de seguridad
+
+10
+00:00:20,167 --> 00:00:22,133
+y poder saber que la IA está
+
+11
+00:00:22,133 --> 00:00:24,367
+realizando una correcta
+seguridad en tu sistema,
+
+12
+00:00:24,367 --> 00:00:26,600
+para mí es una de las cosas
+más importantes que existen.
+
+13
+00:00:26,600 --> 00:00:28,667
+Entonces, uno ya como tal
+
+14
+00:00:28,667 --> 00:00:31,367
+sería un analista de proyectos
+
+15
+00:00:31,367 --> 00:00:33,700
+que sepa tomar
+correctas decisiones
+
+16
+00:00:33,700 --> 00:00:36,000
+ante cualquier decisión
+o problema
+
+17
+00:00:36,000 --> 00:00:37,400
+que ocurra en el proyecto
+
+18
+00:00:37,400 --> 00:00:38,467
+y pueda guiar a la IA.
+
+19
+00:00:38,467 --> 00:00:41,833
+La IA no es más ahora mismo
+que un desarrollador
+
+20
+00:00:41,833 --> 00:00:43,067
+que tira código
+
+21
+00:00:43,067 --> 00:00:44,533
+y sigue tus decisiones.
+
+22
+00:00:44,533 --> 00:00:46,167
+Esa es mi opinión.

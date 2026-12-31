@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-la-preferencia" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-3-la-preferencia-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><path class="trace beat-3-la-preferencia-trace" d="M148 97h542" stroke="#FF6B21" /><rect class="item beat-3-la-preferencia-item" x="66" y="19" width="155" height="155" rx="29" fill="#1B1E24" stroke="#FFEDD2"/><path class="trace beat-3-la-preferencia-trace" d="M123 97l14 14 28-32" stroke="#FF6B21" /><rect class="item beat-3-la-preferencia-item" x="342" y="19" width="155" height="155" rx="29" fill="#1B1E24" stroke="#FFEDD2"/><path class="trace beat-3-la-preferencia-trace" d="M399 97l14 14 28-32" stroke="#FF6B21" /><rect class="item beat-3-la-preferencia-item" x="618" y="19" width="155" height="155" rx="29" fill="#1B1E24" stroke="#FFEDD2"/><path class="trace beat-3-la-preferencia-trace" d="M675 97l14 14 28-32" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1177px;"><span><strong class="phrase beat-3-la-preferencia-phrase" style="font-size:88px">UN CAMBIO</strong></span><span><strong class="phrase accent beat-3-la-preferencia-phrase" style="font-size:88px">POR PASO</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-la-preferencia-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-la-preferencia-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.52,ease:"power3.out"},0.25+i*0.17);});
+tl.fromTo(".beat-3-la-preferencia-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.19);
+tl.fromTo(".beat-3-la-preferencia-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 1.11);
+window.__timelines["beat-3-la-preferencia"]=tl;
+</script>
+</template></body></html>

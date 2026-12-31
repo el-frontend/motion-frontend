@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-d3x4" id="root" data-composition-id="beat-4-los-proyectos" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-42bb" class="zone who person" style="top: 827px; font-size: 38px">José Vicente</div>
+          <div data-hf-id="hf-tcmm" class="zone folderbox beat-4-los-proyectos-folderbox" style="top: 900px">
+            <svg data-hf-id="hf-rdkw"
+              class="graph"
+              viewBox="0 0 838 88"
+              fill="none"
+              stroke="#FFEDD2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="7"
+              aria-hidden="true"
+            >
+              <path data-hf-id="hf-p19h" d="M67 79V8H128L145 29H218V79Z" stroke-width="5" class="folder beat-4-los-proyectos-folder" />
+            </svg>
+          </div>
+          <div data-hf-id="hf-9y2o"
+            class="zone project beat-4-los-proyectos-project"
+            style="top: 914px; padding-left: 130px; font-size: 59px"
+          >
+            Mis proyectos
+          </div>
+          <div data-hf-id="hf-k0rj" class="zone headline" style="top: 1012px">
+            <span data-hf-id="hf-uckh"
+              ><strong data-hf-id="hf-cvly" class="phrase beat-4-los-proyectos-phrase" style="font-size: 152px"
+                >¿CÓMO USAS</strong
+              ></span
+            ><span data-hf-id="hf-l73p"
+              ><strong data-hf-id="hf-u8af" class="phrase accent beat-4-los-proyectos-phrase" style="font-size: 152px"
+                >LA IA?</strong
+              ></span
+            >
+          </div>
+          <div data-hf-id="hf-l7ya" class="zone" style="top: 1332px">
+            <b data-hf-id="hf-e7k6"
+              class="underline beat-4-los-proyectos-underline"
+              style="height: 9px; display: block; width: 202px; background: #ff6b21; margin-left: 392px"
+            ></b>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        document.querySelectorAll(".beat-4-los-proyectos-folder").forEach((path, i) => {
+          const length = path.getTotalLength();
+          path.style.strokeDasharray = String(length);
+          tl.fromTo(
+            path,
+            { strokeDashoffset: length },
+            { strokeDashoffset: 0, duration: 0.54, ease: "power3.out" },
+            0.05 + i * 0.12,
+          );
+        });
+        tl.fromTo(
+          ".beat-4-los-proyectos-project",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.09,
+        );
+        tl.fromTo(
+          ".beat-4-los-proyectos-folderbox",
+          { opacity: 1, y: 0 },
+          { opacity: 0, y: 20, duration: 0.18, ease: "power2.in", immediateRender: false },
+          2.85,
+        );
+        tl.fromTo(
+          ".beat-4-los-proyectos-project",
+          { opacity: 1, y: 0 },
+          { opacity: 0, y: 20, duration: 0.18, ease: "power2.in", immediateRender: false },
+          2.85,
+        );
+        tl.fromTo(
+          ".beat-4-los-proyectos-phrase",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.35,
+        );
+        tl.fromTo(
+          ".beat-4-los-proyectos-underline",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.36, transformOrigin: "left center", ease: "expo.out" },
+          3.66,
+        );
+        window.__timelines["beat-4-los-proyectos"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

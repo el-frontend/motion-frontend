@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>Encuentro de Desarrolladores Cubanos 2026</title>
+  <link rel="stylesheet" href="reel.css" />
+  <script src="assets/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <main id="reel" data-composition-id="encuentro-2026" data-start="0"
+        data-duration="44" data-width="1080" data-height="1920" data-fps="24">
+    <div class="backdrop havana" aria-hidden="true"></div>
+
+    <div id="camera-reframe">
+      <video id="presentador" class="clip" src="assets/footage/presentador.mp4" playsinline muted
+             data-start="0" data-duration="7.416666667" data-track-index="0"></video>
+    </div>
+
+    <div id="opening" class="clip" data-start="0" data-duration="7.416666667" data-track-index="2">
+      <div id="open-title" class="glass">
+        <div class="title-mask"><p id="open-kicker" class="kicker orange">Vuelve</p></div>
+        <h1 id="event-name">
+          <span>Encuentro de</span>
+          <span>Desarrolladores</span>
+          <span class="orange">Cubanos</span>
+        </h1>
+        <img class="opening-logo" src="assets/brand/logo.svg" alt="ElFrontend" />
+      </div>
+      <div id="nerds" class="glass">
+        <span class="signal" aria-hidden="true"></span>
+        <p>Nerds hablando de informática</p>
+      </div>
+    </div>
+
+    <div id="room-reframe" class="glass">
+      <div class="window-header">
+        <span class="signal" aria-hidden="true"></span>
+        <span>Sala del encuentro</span>
+      </div>
+      <div class="room-crop">
+        <video id="sala" class="clip" src="assets/footage/sala.mp4" playsinline muted
+               data-start="7.416666667" data-duration="8" data-track-index="0"></video>
+      </div>
+    </div>
+
+    <section id="year" class="clip scene" data-start="7.416666667" data-duration="2.958333333" data-track-index="2">
+      <div id="year-heading" class="safe">
+        <p class="kicker">Este año</p>
+        <h2 class="orange">2026</h2>
+        <p id="special">Será especial</p>
+      </div>
+    </section>
+
+    <section id="community" class="clip scene" data-start="10.375" data-duration="5.041666667" data-track-index="2">
+      <div class="safe community-stats">
+        <div id="developers" class="glass small-stat">
+          <strong class="orange">+40</strong>
+          <span>Desarrolladores</span>
+        </div>
+        <div id="countries" class="glass small-stat">
+          <strong class="orange">16</strong>
+          <span>Países</span>
+        </div>
+      </div>
+      <div id="cubanos" class="glass safe">
+        <img src="assets/art/avatares-fila.webp" alt="" />
+        <span>Todos cubanos</span>
+      </div>
+    </section>
+
+    <section id="prizes" class="clip scene" data-start="15.416666667" data-duration="2.375" data-track-index="0">
+      <div class="backdrop podium" aria-hidden="true"></div>
+      <div id="prize-card" class="glass safe">
+        <h2 class="orange">+$500</h2>
+        <p>En premios</p>
+      </div>
+    </section>
+
+    <section id="premium" class="clip scene" data-start="17.791666667" data-duration="8.375" data-track-index="0">
+      <div class="backdrop havana sponsors-art" aria-hidden="true"></div>
+      <div class="safe sponsors">
+        <div id="premium-heading" class="section-heading">
+          <p class="kicker orange">Patrocinadores premium</p>
+          <h2>Gracias por<br />hacerlo posible</h2>
+        </div>
+        <div class="premium-brand-list">
+          <div id="eltoque-card" class="brand glass">
+            <div class="brand-light">
+              <img src="assets/brand/sponsors/eltoque-color.png" alt="elTOQUE" />
+            </div>
+          </div>
+          <div id="cubapk-card" class="brand glass">
+            <div class="brand-light">
+              <img src="assets/brand/sponsors/cubapk-oficial.png" alt="Cubapk" />
+            </div>
+          </div>
+          <div id="qvapay-card" class="brand glass qvapay">
+            <img src="assets/brand/sponsors/qvapay.png" alt="" />
+            <span>QvaPay</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="clip scene" data-start="26.166666667" data-duration="6.208333333" data-track-index="0">
+      <div class="backdrop learning sponsors-art" aria-hidden="true"></div>
+      <div class="safe sponsors">
+        <div id="partners-heading" class="section-heading">
+          <p class="kicker orange">Patrocinadores</p>
+          <h2>También nos<br />acompañan</h2>
+        </div>
+        <div class="partners-grid">
+          <div id="limbatus-card" class="brand glass">
+            <img src="assets/brand/sponsors/limbatus.png" alt="Limbatus" />
+          </div>
+          <div id="avangenio-card" class="brand glass">
+            <img src="assets/brand/sponsors/avangenio-horizontal.svg" alt="Avangenio" />
+          </div>
+          <div id="capo-card" class="brand glass">
+            <img src="assets/brand/sponsors/capo-digital.png" alt="Capo Digital" />
+          </div>
+          <div id="telson-card" class="brand glass telson">
+            <span>Telson Security</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live" class="clip scene" data-start="32.375" data-duration="6.375" data-track-index="0">
+      <div class="backdrop city-light" aria-hidden="true"></div>
+      <div id="live-heading" class="section-heading safe">
+        <img class="event-mark" src="assets/brand/logo.svg" alt="ElFrontend" />
+        <h2>Nos vemos<br />en el encuentro</h2>
+      </div>
+      <div id="platforms" class="safe">
+        <p class="kicker"><span class="signal" aria-hidden="true"></span> En directo</p>
+        <div class="platform-grid">
+          <div id="youtube-card" class="glass platform">YouTube</div>
+          <div id="instagram-card" class="glass platform">Instagram</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="closing" class="clip scene" data-start="38.75" data-duration="5.25" data-track-index="0">
+      <div class="backdrop havana closer-art" aria-hidden="true"></div>
+      <div id="closing-card" class="glass safe">
+        <img class="event-mark" src="assets/brand/logo.svg" alt="ElFrontend" />
+        <p class="kicker orange">Encuentro 2026</p>
+        <h2>Detalles del evento</h2>
+        <p class="site">encuentro.elfrontend.com</p>
+      </div>
+    </section>
+
+    <audio id="voz-camara" src="assets/footage/audio-original.m4a"
+           data-start="0" data-duration="7.416666667" data-track-index="3" data-volume="0.53"
+           data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.53},{&quot;t&quot;:7.33,&quot;v&quot;:0.53},{&quot;t&quot;:7.416666667,&quot;v&quot;:0}]}]}"></audio>
+    <audio id="voz" src="assets/sonido/locucion-elevenlabs.mp3"
+           data-start="7.416666667" data-media-start="6.875" data-duration="35.495562" data-track-index="3"
+           data-fx-chain="{&quot;version&quot;:1,&quot;nodes&quot;:[{&quot;type&quot;:&quot;compressor&quot;,&quot;id&quot;:&quot;compresion&quot;,&quot;params&quot;:{&quot;threshold&quot;:-20,&quot;ratio&quot;:2.5,&quot;attack&quot;:3,&quot;release&quot;:95,&quot;makeup&quot;:4}}]}"></audio>
+    <audio id="musica" src="assets/sonido/musica.wav"
+           data-start="0" data-duration="44" data-track-index="4" data-volume="0.5"
+           data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0},{&quot;t&quot;:0.22,&quot;v&quot;:0.5},{&quot;t&quot;:42.92,&quot;v&quot;:0.5},{&quot;t&quot;:43.16,&quot;v&quot;:0.76},{&quot;t&quot;:43.38,&quot;v&quot;:0.76},{&quot;t&quot;:44,&quot;v&quot;:0}]}]}"></audio>
+
+    <audio id="sfx-titulo" src="assets/sonido/tarjeta.wav"
+           data-start="1.57" data-duration="0.32" data-track-index="5" data-volume="0.43"></audio>
+    <audio id="sfx-zoom" src="assets/sonido/zoom.wav"
+           data-start="6.66" data-duration="1.4" data-track-index="5" data-volume="0.64"></audio>
+    <audio id="sfx-desarrolladores" src="assets/sonido/tarjeta.wav"
+           data-start="11.20" data-duration="0.32" data-track-index="5" data-volume="0.4"></audio>
+    <audio id="sfx-paises" src="assets/sonido/tarjeta.wav"
+           data-start="13.07" data-duration="0.32" data-track-index="5" data-volume="0.34"></audio>
+    <audio id="sfx-premio" src="assets/sonido/premio.wav"
+           data-start="16.15" data-duration="0.84" data-track-index="5" data-volume="0.39"></audio>
+    <audio id="sfx-cierre" src="assets/sonido/cierre.wav"
+           data-start="38.72" data-duration="0.65" data-track-index="5" data-volume="0.52"></audio>
+  </main>
+  <script>
+    const timeline = gsap.timeline({ paused: true });
+    const enter = "power3.out";
+    const exit = "power2.in";
+
+    function rise(target, time, distance = 30, duration = 0.36) {
+      timeline.fromTo(
+        target,
+        { y: distance, opacity: 0 },
+        { y: 0, opacity: 1, duration, ease: enter },
+        time,
+      );
+    }
+
+    function leave(target, time) {
+      timeline.to(target, { y: -20, opacity: 0, duration: 0.18, ease: exit }, time);
+    }
+
+    function panArtwork(target, start, duration, x) {
+      timeline.fromTo(
+        target,
+        { scale: 1.023, x: 0 },
+        { scale: 1.065, x, duration, ease: "sine.inOut" },
+        start,
+      );
+    }
+
+    timeline.addLabel("vuelve", 0.06);
+    rise("#open-title", "vuelve", 24);
+    rise("#open-kicker", 0.12, 43, 0.30);
+    rise("#event-name", 1.60, 24, 0.38);
+    leave("#open-title", 4.12);
+
+    rise("#nerds", 5.37, 25);
+    leave("#nerds", 7.02);
+    timeline.fromTo(
+      "#camera-reframe",
+      { scale: 1, x: 0, y: 0, borderRadius: 0 },
+      { scale: 0.70, x: -104, y: -8, borderRadius: 61, duration: 0.72, ease: enter },
+      6.696666667,
+    );
+
+    timeline.addLabel("sala", 7.416666667);
+    timeline.set("#room-reframe", { opacity: 1, y: 38, scale: 0.92 }, "sala");
+    timeline.to("#room-reframe", { y: 0, scale: 1, duration: 0.50, ease: enter }, "sala");
+    rise("#year-heading", 7.95, 42, 0.46);
+    rise("#special", 9.15, 26);
+    leave("#year-heading", 10.18);
+
+    timeline.to("#room-reframe", { y: 66, scale: 0.948, duration: 0.42, ease: enter }, 10.375);
+    rise("#developers", 11.23);
+    rise("#countries", 13.10);
+    rise("#cubanos", 14.30, 20);
+    timeline.set("#room-reframe", { opacity: 0 }, 15.416666667);
+
+    rise("#prize-card", 16.19, 36, 0.4);
+    panArtwork("#prizes .backdrop", 15.416666667, 2.375, 17);
+
+    rise("#premium-heading", 17.791666667, 25);
+    rise("#eltoque-card", 20.97, 30, 0.28);
+    rise("#cubapk-card", 21.52, 30, 0.28);
+    rise("#qvapay-card", 22.11, 30, 0.28);
+    panArtwork("#premium .backdrop", 17.791666667, 8.375, 16);
+
+    rise("#partners-heading", 26.19, 25);
+    rise("#limbatus-card", 28.56, 30, 0.28);
+    rise("#avangenio-card", 29.20, 30, 0.28);
+    rise("#capo-card", 30.33, 30, 0.28);
+    rise("#telson-card", 31.19, 30, 0.28);
+    panArtwork("#partners .backdrop", 26.166666667, 6.208333333, -18);
+
+    rise("#live-heading", 32.40, 30);
+    rise("#platforms", 35.87, 18);
+    rise("#youtube-card", 36.94, 24);
+    rise("#instagram-card", 37.62, 24);
+    panArtwork("#live .backdrop", 32.375, 6.375, 16);
+
+    rise("#closing-card", 38.77, 30, 0.43);
+    panArtwork("#closing .backdrop", 38.75, 5.25, -14);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["encuentro-2026"] = timeline;
+  </script>
+</body>
+</html>

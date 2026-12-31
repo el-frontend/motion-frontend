@@ -1,0 +1,14 @@
+<template>
+  <div data-hf-id="hf-je3z" id="root" data-composition-id="anillas" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-areb" class="banda-ejercicio" style="--tamano:73px">
+      <div data-hf-id="hf-itvt" id="anillas-movimiento" class="desplazamiento">
+        <div data-hf-id="hf-649x" class="placa vidrio"><span class="acento" aria-hidden="true"></span><span data-hf-id="hf-rgxj" class="nombre">RING MUSCLE-UP</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({paused:true});
+    window.animarEjercicio(tl, document.querySelector("#anillas-movimiento"), 1.12, 2.5);
+    window.__timelines["anillas"] = tl;
+  </script>
+</template>

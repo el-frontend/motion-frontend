@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div
+        data-hf-id="hf-evxb"
+        id="root"
+        data-composition-id="beat-5-su-respuesta"
+        data-width="1080"
+        data-height="1920"
+      >
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div
+            data-hf-id="hf-zqhw"
+            class="zone who person beat-5-su-respuesta-person"
+            style="top: 1030px; font-size: 38px"
+          >
+            José Vicente
+          </div>
+          <div
+            data-hf-id="hf-kmo9"
+            class="zone plate label-plate beat-5-su-respuesta-label-plate"
+            style="top: 1100px; font-size: 70px"
+          >
+            <b data-hf-id="hf-0tvg" class="dash beat-5-su-respuesta-dash"></b
+            ><strong data-hf-id="hf-ckmn" class="last-text beat-5-su-respuesta-last-text">Su respuesta</strong
+            ><strong data-hf-id="hf-204m" class="last-text beat-5-su-respuesta-last-text">sobre la IA</strong>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-5-su-respuesta-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-5-su-respuesta-label-plate",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-5-su-respuesta-dash",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.36, transformOrigin: "left center", ease: "expo.out" },
+          0.1,
+        );
+        tl.fromTo(
+          ".beat-5-su-respuesta-last-text",
+          { y: 20, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.1,
+        );
+        window.__timelines["beat-5-su-respuesta"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

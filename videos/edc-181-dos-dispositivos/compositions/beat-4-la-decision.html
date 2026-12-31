@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-9cmz" id="root" data-composition-id="beat-4-la-decision" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-xwdn" class="escena">
+          <div data-hf-id="hf-yyx6" class="zone who person beat-4-la-decision-person" style="top: 1030px; font-size: 38px">
+            José Alejandro
+          </div>
+          <div data-hf-id="hf-545l" class="zone plate label-plate beat-4-la-decision-label-plate" style="top: 1100px; font-size: 70px">
+            <b data-hf-id="hf-wj80" class="dash beat-4-la-decision-dash"></b
+            ><strong data-hf-id="hf-gwqv" class="last-text beat-4-la-decision-last-text">¿Con qué versión</strong
+            ><strong data-hf-id="hf-ek6q" class="last-text beat-4-la-decision-last-text">te quedas?</strong>
+          </div>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          ".beat-4-la-decision-person",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-4-la-decision-label-plate",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.02,
+        );
+        tl.fromTo(
+          ".beat-4-la-decision-dash",
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.36, transformOrigin: "left center", ease: "expo.out" },
+          0.1,
+        );
+        tl.fromTo(
+          ".beat-4-la-decision-last-text",
+          { y: 20, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.36, ease: "power3.out", stagger: 0.06 },
+          0.1,
+        );
+        window.__timelines["beat-4-la-decision"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

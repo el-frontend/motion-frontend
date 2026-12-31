@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <body>
+    <template>
+      <div data-hf-id="hf-udms" id="root" data-composition-id="subtitulos-2" data-width="1080" data-height="1920">
+        <div data-hf-id="hf-7a8a" id="cue-5" class="clip caption-cue" data-start="0" data-duration="3.33333333" data-track-index="0">
+          <p data-hf-id="hf-m1c2" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-8ry5">me preguntaba mucho por</span><span data-hf-id="hf-ia8m">mi experiencia <em data-hf-id="hf-51ex">usando IA</em>.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-lo77" id="cue-6" class="clip caption-cue" data-start="3.43333333" data-duration="1.73333333" data-track-index="0">
+          <p data-hf-id="hf-y5k6" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-nu6x">Le demostré todo</span><span data-hf-id="hf-6na1">lo que había hecho.</span>
+          </p>
+        </div>
+        <div data-hf-id="hf-ic41" id="cue-7" class="clip caption-cue" data-start="5.2" data-duration="1.53333333" data-track-index="0">
+          <p data-hf-id="hf-40l7" class="caption" style="font-size: 52px"><span data-hf-id="hf-tdms">Pero no le interesaba esa parte.</span></p>
+        </div>
+        <div data-hf-id="hf-e3dh" id="cue-8" class="clip caption-cue" data-start="6.73333333" data-duration="2.63333333" data-track-index="0">
+          <p data-hf-id="hf-yjv7" class="caption" style="font-size: 53px">
+            <span data-hf-id="hf-3984">Le interesaba cómo</span><span data-hf-id="hf-8ou2">yo iba a utilizar <em data-hf-id="hf-qni6">la IA</em>.</span>
+          </p>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cue-5 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 0);
+        tl.fromTo("#cue-6 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 3.43333333);
+        tl.fromTo("#cue-7 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 5.2);
+        tl.fromTo("#cue-8 p", { y: 7 }, { y: 0, duration: 0.13, ease: "power3.out" }, 6.73333333);
+        window.__timelines["subtitulos-2"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

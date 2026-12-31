@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><body><template>
+<div id="root" data-composition-id="beat-3-desde-cuba" data-width="1080" data-height="1920">
+<div class="escena"><div class="zone graphic beat-3-desde-cuba-graphic" style="top:1008px;"><svg class="graph " viewBox="0 0 838 190" fill="none" stroke="#FFEDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" aria-hidden="true"><rect class="" x="148" y="10" width="542" height="170" rx="13" fill="#1B1E24" stroke="#FFEDD2"/><g class="item beat-3-desde-cuba-item"><circle class="" cx="245" cy="95" r="69" fill="#FFEDD2" stroke="none"/><circle class="" cx="245" cy="95" r="62" fill="#1B1E24" stroke="none"/><circle class="" cx="245" cy="79" r="21" fill="#FFEDD2" stroke="none"/><path class="shoulders " d="M212 128q3-40 33-22q30-18 33 22z" stroke="#FFEDD2" fill="#FFEDD2"/></g><text class="item beat-3-desde-cuba-item" x="482" y="118" font-size="66" font-family="Space" font-weight="700" fill="#FFEDD2" text-anchor="middle" stroke="none">CUBA</text><path class="trace beat-3-desde-cuba-trace" d="M368 142h235" stroke="#FF6B21" /></svg></div><div class="zone headline " style="top:1213px;"><span><strong class="phrase accent beat-3-desde-cuba-phrase" style="font-size:101px">MI EXPERIENCIA</strong></span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".beat-3-desde-cuba-graphic", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.05);
+document.querySelectorAll(".beat-3-desde-cuba-trace").forEach((path,i)=>{const length=path.getTotalLength();path.style.strokeDasharray=String(length);tl.fromTo(path,{strokeDashoffset:length},{strokeDashoffset:0,duration:0.52,ease:"power3.out"},0.25+i*0.17);});
+tl.fromTo(".beat-3-desde-cuba-item", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.32,"ease":"power3.out","stagger":0.07}, 0.19);
+tl.fromTo(".beat-3-desde-cuba-phrase", {"opacity":0,"y":26}, {"opacity":1,"y":0,"duration":0.36,"ease":"power3.out","stagger":0.06}, 0.7);
+window.__timelines["beat-3-desde-cuba"]=tl;
+</script>
+</template></body></html>
