@@ -1,0 +1,92 @@
+{
+  "id": "EDC-184",
+  "lote": 2,
+  "slug": "edc-184-entrevista-en-produccion",
+  "fps": 30,
+  "duracion": 1479,
+  "ponente": "José Alejandro Concepción Álvarez",
+  "encuadre": "Primera cámara de arriba a la izquierda. Mantener las manos de José Alejandro visibles en el gesto de la entrevista. Volver al rostro para la conclusión.",
+  "ventana": [
+    162,
+    289,
+    300,
+    268
+  ],
+  "cortes": [
+    {
+      "entrada": 374810,
+      "salida": 376289,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 152,
+      "nombre": "La entrevista",
+      "voz": "Le plantean un ejercicio que simula código de producción.",
+      "pantalla": "¿PASARÍAS ESTA ENTREVISTA?",
+      "visual": "Mantener su gesto de comillas al cambiar la escala.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 152,
+      "hasta": 534,
+      "nombre": "El agente",
+      "voz": "Le dan un fragmento y le preguntan qué le pediría al agente.",
+      "pantalla": "¿QUÉ LE PREGUNTAS?",
+      "visual": "Abrir un campo de consulta con cursor naranja. Dejarlo en blanco.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 534,
+      "hasta": 852,
+      "nombre": "El fallo",
+      "voz": "La aplicación rinde menos y Postgres cae con 200 usuarios a la vez.",
+      "pantalla": "200 USUARIOS / A LA VEZ",
+      "visual": "Reunir los puntos sobre la base de datos. Apagar el enlace al oír «se cae».",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 852,
+      "hasta": 1215,
+      "nombre": "El nivel",
+      "voz": "Dice que sube el nivel de las entrevistas y toca estudiar.",
+      "pantalla": "Hay que seguir estudiando",
+      "visual": "Cortar a la cara y sostener la reflexión sobre seguir aprendiendo.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1215,
+      "hasta": 1479,
+      "nombre": "Tu respuesta",
+      "voz": "Matiza que depende del dominio y la complejidad de lo que se pregunta.",
+      "pantalla": "¿Qué preguntarías primero al agente?",
+      "visual": "Retirar el campo y dejar la pregunta en la placa hasta el cierre.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 374871,
+      "reel": 61,
+      "descripcion": "José Alejandro hace comillas con los dedos."
+    },
+    {
+      "original": 375210,
+      "reel": 400,
+      "descripcion": "Un cursor espera la primera pregunta al agente."
+    },
+    {
+      "original": 375618,
+      "reel": 808,
+      "descripcion": "Los puntos llegan a la base de datos y la conexión se interrumpe."
+    },
+    {
+      "original": 376255,
+      "reel": 1445,
+      "descripcion": "La pregunta queda sobre la placa al concluir su reflexión."
+    }
+  ],
+  "descripcion": "En esta entrevista te dan código, un agente y un problema. Cuando se conectan 200 usuarios a la vez, Postgres se cae. ¿Qué le preguntarías al agente para empezar a investigar?"
+}

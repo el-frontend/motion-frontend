@@ -1,0 +1,118 @@
+{
+  "id": "EDC-032",
+  "slug": "edc-032-codigo-en-produccion",
+  "fps": 30,
+  "duracion": 1278,
+  "ponente": "Abraham Calas",
+  "encuadre": "Abraham está en la tercera ventana de arriba. Dejo espacio a la derecha para su mirada y conservo la mano cuando señala el pequeño margen.",
+  "ventana": [
+    828,
+    297,
+    305,
+    263
+  ],
+  "cortes": [
+    {
+      "entrada": 71378,
+      "salida": 72656,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 93,
+      "nombre": "Su estimación",
+      "voz": "Abraham empieza con «yo creo» y se refiere a su equipo.",
+      "pantalla": "SU EQUIPO ESTIMA / 98 % CON IA",
+      "visual": "Abrir con la atribución visible junto a la cifra. Mantener la mirada en el tercio derecho de su ventana.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 93,
+      "hasta": 228,
+      "nombre": "En producción",
+      "voz": "Estima la parte de código hecho con IA que despliegan en producción.",
+      "pantalla": "98 % / con IA / Código en producción",
+      "visual": "Abrir en 0,72 s. Mostrar la barra con la proporción completa desde el primer instante, sin contador ascendente.",
+      "transicion": "Continuidad"
+    },
+    {
+      "desde": 228,
+      "hasta": 342,
+      "nombre": "El otro extremo",
+      "voz": "Precisa la proporción que escriben a mano.",
+      "pantalla": "2 % / a mano / Estimación del equipo",
+      "visual": "Señalar el extremo pequeño con una guía. Conservar exactamente el mismo largo total y el reparto de color.",
+      "transicion": "Corte al gesto"
+    },
+    {
+      "desde": 342,
+      "hasta": 555,
+      "nombre": "El ejemplo",
+      "voz": "Agrega una variable y revisa si hay errores.",
+      "pantalla": "Configuración y variables de entorno",
+      "visual": "Recuperar su mano al señalar. Dejar que complete el ejemplo de la revisión.",
+      "transicion": "Abrir la toma"
+    },
+    {
+      "desde": 555,
+      "hasta": 750,
+      "nombre": "Escribir a mano",
+      "voz": "Se pregunta qué pasaría si modificara el código.",
+      "pantalla": "¿Y SI LO ESCRIBO / A MANO?",
+      "visual": "Abrir el plano en 0,72 s. Trazar los signos del código y hacer aparecer la pregunta editorial.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 750,
+      "hasta": 873,
+      "nombre": "El riesgo",
+      "voz": "Le preocupa poner en riesgo la aplicación.",
+      "pantalla": "RIESGO PARA / LA APLICACIÓN",
+      "visual": "Dibujar el triángulo de aviso al mencionar el riesgo. Revelar la aplicación cuando la nombra.",
+      "transicion": "Corte al gesto"
+    },
+    {
+      "desde": 873,
+      "hasta": 1068,
+      "nombre": "Los cambios",
+      "voz": "Explica su reparo a hacer muchos cambios a mano.",
+      "pantalla": "¿Qué cambiarías tú a mano?",
+      "visual": "Volver a la expresión de Abraham. Hacer entrar la pregunta al público en la placa clara.",
+      "transicion": "Abrir la toma"
+    },
+    {
+      "desde": 1068,
+      "hasta": 1278,
+      "nombre": "Su conclusión",
+      "voz": "Resume el reparto y vuelve a los ajustes manuales.",
+      "pantalla": "98 % con IA / 2 % a mano",
+      "visual": "Mostrar la barra completa. Alinear las cifras en sus extremos con las etiquetas y sostener la pausa final.",
+      "transicion": "Sostener el gráfico"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 71402,
+      "reel": 24,
+      "descripcion": "El 98 % y su atribución al equipo aparecen juntos."
+    },
+    {
+      "original": 71524,
+      "reel": 146,
+      "descripcion": "Una barra naranja ocupa el 98 % del ancho útil. El resto queda en crema."
+    },
+    {
+      "original": 71661,
+      "reel": 283,
+      "descripcion": "Se amplía la etiqueta del 2 %, sin modificar la geometría de la barra."
+    },
+    {
+      "original": 72599,
+      "reel": 1221,
+      "descripcion": "La barra y las dos cifras reúnen la estimación de Abraham al final de su explicación."
+    }
+  ],
+  "descripcion": "Abraham estima que la IA escribe el 98 % del código que su equipo lleva a producción. Cuenta qué revisa a mano y por qué le preocupa cambiar muchas cosas directamente en la aplicación. ¿Qué parte del código sigues escribiendo tú?"
+}

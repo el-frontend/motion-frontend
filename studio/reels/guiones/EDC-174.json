@@ -1,0 +1,112 @@
+{
+  "id": "EDC-174",
+  "lote": 3,
+  "slug": "edc-174-kindle-cada-frame",
+  "cursor": {
+    "x": 346,
+    "y": 436,
+    "end": 362086
+  },
+  "fps": 30,
+  "duracion": 1690,
+  "ponente": "José Alejandro Concepción Álvarez",
+  "encuadre": "José Alejandro está arriba a la izquierda. Quitar el cursor fijo sobre la cara hasta que se mueve y conservar el giro de cabeza del cierre.",
+  "ventana": [
+    152,
+    294,
+    318,
+    272
+  ],
+  "cortes": [
+    {
+      "entrada": 360530,
+      "salida": 361199,
+      "destino": 0
+    },
+    {
+      "entrada": 361273,
+      "salida": 361734,
+      "destino": 669
+    },
+    {
+      "entrada": 361856,
+      "salida": 362094,
+      "destino": 1130
+    },
+    {
+      "entrada": 362125,
+      "salida": 362447,
+      "destino": 1368
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 312,
+      "nombre": "El hallazgo",
+      "voz": "Presenta una dificultad del código generado con IA.",
+      "pantalla": "EL FALLO QUE TARDÓ / MESES EN VERSE",
+      "visual": "Acercarse al ponente mientras plantea el problema.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 312,
+      "hasta": 564,
+      "nombre": "Buena impresión",
+      "voz": "Las clases, las interfaces y las pruebas parecían bien generadas.",
+      "pantalla": "CLASES / INTERFACES / PRUEBAS",
+      "visual": "Ordenar tres hojas de código y marcar sus pestañas.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 564,
+      "hasta": 948,
+      "nombre": "En producción",
+      "voz": "Aparece la pérdida de rendimiento. Cada fotograma importa.",
+      "pantalla": "CADA FOTOGRAMA / CUENTA",
+      "visual": "Convertir las hojas en una sucesión de páginas de un lector.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 948,
+      "hasta": 1368,
+      "nombre": "Tinta electrónica",
+      "voz": "Un mal refresco puede producir destellos incómodos en el dispositivo.",
+      "pantalla": "TINTA ELECTRÓNICA",
+      "visual": "Deslizar una fina línea de actualización por la página, sin parpadeos.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1368,
+      "hasta": 1690,
+      "nombre": "El plazo",
+      "voz": "Sitúa los problemas dos o tres meses después, con nuevas versiones y más usuarios.",
+      "pantalla": "2 O 3 MESES DESPUÉS / ¿Dónde lo habrías detectado?",
+      "visual": "Cerrar el calendario y recuperar su rostro para la pregunta.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 360689,
+      "reel": 159,
+      "descripcion": "José Alejandro recuerda un fallo que tardó en aparecer."
+    },
+    {
+      "original": 360935,
+      "reel": 405,
+      "descripcion": "Clases, interfaces y pruebas pasan ordenadas ante la cámara."
+    },
+    {
+      "original": 361533,
+      "reel": 929,
+      "descripcion": "Una línea recorre el lector para sugerir la actualización de la página."
+    },
+    {
+      "original": 362364,
+      "reel": 1607,
+      "descripcion": "Después del plazo, recuperar el gesto de la conclusión."
+    }
+  ],
+  "descripcion": "¿Cuánto puede molestar un solo fotograma? Imagínate que la pantalla de tu Kindle da un destello cada vez que intentas seguir leyendo.\n\nJosé Alejandro contó en el Encuentro que, al generar código con IA, las clases, las interfaces y las pruebas le habían dejado una buena impresión. En producción empezaron a notar pérdidas de rendimiento. Algunos problemas aparecieron dos o tres meses después, a medida que publicaban versiones y más personas usaban ciertas partes de la aplicación.\n\nCada vez que cambia una pantalla de tinta electrónica hay que decidir qué se vuelve a dibujar. Una decisión que pasa inadvertida al leer el código puede interrumpir la lectura de un libro.\n\n¿Qué fallo de rendimiento solo pudiste reproducir cuando tu código llegó al dispositivo real?\n\n#ElFrontend #IngenieríaDeSoftware #Rendimiento #Kindle #DesarrolladoresCubanos"
+}

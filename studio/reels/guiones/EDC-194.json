@@ -1,0 +1,95 @@
+{
+  "id": "EDC-194",
+  "lote": 3,
+  "avatarFijo": true,
+  "slug": "edc-194-sin-tokens",
+  "fps": 30,
+  "duracion": 749,
+  "ponente": "Luis Felipe Domínguez Vega",
+  "encuadre": "Reutilizar el avatar real de Luis Felipe en la fila inferior. Sobre el cierre, añadir el gesto de Manuel desde la esquina superior derecha como reacción.",
+  "ventana": [
+    166,
+    670,
+    224,
+    224
+  ],
+  "reaccion": [
+    1164,
+    296,
+    304,
+    264
+  ],
+  "cortes": [
+    {
+      "entrada": 393808,
+      "salida": 394412,
+      "destino": 0
+    },
+    {
+      "entrada": 394583,
+      "salida": 394728,
+      "destino": 604
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 123,
+      "nombre": "Se acabaron",
+      "voz": "Imagina que se le han acabado los tokens o el dinero.",
+      "pantalla": "SE ACABARON / LOS TOKENS",
+      "visual": "Avatar en el centro y una barra de saldo casi vacía.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 123,
+      "hasta": 349,
+      "nombre": "Bloqueo",
+      "voz": "Se queda mirando y dice que ya no va a trabajar más.",
+      "pantalla": "¿Y AHORA QUÉ?",
+      "visual": "Vaciar la barra y dejar un cursor a la espera.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 349,
+      "hasta": 598,
+      "nombre": "El hábito",
+      "voz": "Se acostumbró a sacar una funcionalidad con tres instrucciones.",
+      "pantalla": "3 INSTRUCCIONES / UNA FUNCIONALIDAD",
+      "visual": "Encender tres líneas al nombrarlas y dejar el cursor al final.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 598,
+      "hasta": 749,
+      "nombre": "Para mañana",
+      "voz": "Bromea con posponer la tarea para ahorrarse el trabajo.",
+      "pantalla": "¿Lo haces a mano o mañana?",
+      "visual": "Dar entrada a el gesto de Manuel. Revelar «mañana» con la última palabra.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 393899,
+      "reel": 91,
+      "descripcion": "Luis Felipe imagina qué pasa al agotar el saldo."
+    },
+    {
+      "original": 394086,
+      "reel": 278,
+      "descripcion": "La barra se vacía. El cursor queda esperando."
+    },
+    {
+      "original": 394316,
+      "reel": 508,
+      "descripcion": "Tres instrucciones para sacar una funcionalidad."
+    },
+    {
+      "original": 394701,
+      "reel": 722,
+      "descripcion": "El gesto de Manuel acompaña el chiste de Luis Felipe."
+    }
+  ],
+  "descripcion": "«Lo paso para mañana». 😂\n\nA Luis Felipe le bastó imaginar que se le acababan los tokens para describir una jornada que a más de uno le sonó familiar.\n\nYa te acostumbraste a sacar una funcionalidad con tres instrucciones. Tienes el editor abierto, sabes qué falta por hacer y, de pronto, llegas al límite del asistente. Ahí arranca la negociación contigo mismo. ¿Lo escribo yo? ¿Me pongo a adelantar otra cosa? ¿A qué hora se renueva esto?\n\nVamos a sincerarnos. La última vez que te quedaste sin tokens a mitad de una tarea, ¿cómo terminó el día?\n\n#ElFrontend #HumorDev #ProgramaciónConIA #DesarrolladoresCubanos"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "EDC-177",
+  "lote": 2,
+  "slug": "edc-177-claude-me-da-la-razon",
+  "fps": 30,
+  "duracion": 1226,
+  "ponente": "José Alejandro Concepción Álvarez",
+  "encuadre": "Arriba a la izquierda, camiseta clara y gafas. Volver a su sonrisa al imitar la respuesta de Claude. Preservar el movimiento de las manos al hacer la pregunta final.",
+  "ventana": [
+    168,
+    280,
+    294,
+    276
+  ],
+  "cortes": [
+    {
+      "entrada": 366390,
+      "salida": 367471,
+      "destino": 0
+    },
+    {
+      "entrada": 367793,
+      "salida": 367938,
+      "destino": 1081
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 192,
+      "nombre": "La revisión",
+      "voz": "José mira cada día lo que hacen los agentes.",
+      "pantalla": "CLAUDE SIEMPRE / ME DA LA RAZÓN",
+      "visual": "Abrir con el gesto de José Alejandro y el titular en dos líneas.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 192,
+      "hasta": 353,
+      "nombre": "El arreglo",
+      "voz": "Le pregunta a Claude por qué recorre todo el arreglo en vez de usar un hash map.",
+      "pantalla": "ARREGLO / HASH MAP",
+      "visual": "Encender las celdas en sucesión y desviar una flecha hacia una clave.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 353,
+      "hasta": 546,
+      "nombre": "La imitación",
+      "voz": "Repite «You are right» y se pregunta cuándo dejará de tener razón.",
+      "pantalla": "YOU ARE RIGHT",
+      "visual": "Repetir el mensaje en dos posiciones. Cortar al gesto y sostener su reacción.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 546,
+      "hasta": 1081,
+      "nombre": "El criterio",
+      "voz": "Explica por qué hay que estudiar patrones de diseño y estructuras de datos.",
+      "pantalla": "Patrones y estructuras de datos",
+      "visual": "Replegar los mensajes. Mantener las dos materias junto a la cámara.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1081,
+      "hasta": 1226,
+      "nombre": "La pregunta",
+      "voz": "Pregunta cómo reconocerías qué hace bien o mal la IA sin esos conocimientos.",
+      "pantalla": "¿Cómo sabes si se equivoca?",
+      "visual": "Regresar al rostro y esperar la última pregunta sobre qué usar.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 366440,
+      "reel": 50,
+      "descripcion": "José explica por qué sigue mirando lo que hacen los agentes."
+    },
+    {
+      "original": 366707,
+      "reel": 317,
+      "descripcion": "Un cursor recorre el arreglo y se desvía hacia un hash map."
+    },
+    {
+      "original": 366867,
+      "reel": 477,
+      "descripcion": "Dos respuestas idénticas acompañan la imitación en inglés."
+    },
+    {
+      "original": 367905,
+      "reel": 1193,
+      "descripcion": "La pregunta concluye mientras José se dirige a la sala."
+    }
+  ],
+  "descripcion": "José Alejandro le preguntó a Claude por qué recorría todo el arreglo. «You are right», otra vez. Si no conoces las alternativas, ¿cómo sabes cuándo corregir al agente?"
+}

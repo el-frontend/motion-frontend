@@ -4,10 +4,11 @@ import {stat,readFile} from 'node:fs/promises';
 import {resolve,join,extname} from 'node:path';
 import {createStore,safePath,validateId} from './store.mjs';
 import {createJobs} from './jobs.mjs';
+import {createReelLibrary} from './reels.mjs';
 import {createCompanionBridge} from './companion.mjs';
 import {createPreviewHtml,writeComposition} from '../shared/render.mjs';
 const problem=(message,status=400)=>Object.assign(new Error(message),{status});
-const TYPES={'.mp4':'video/mp4','.mp3':'audio/mpeg','.wav':'audio/wav','.m4a':'audio/mp4','.aac':'audio/aac','.ogg':'audio/ogg','.flac':'audio/flac','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.woff2':'font/woff2','.woff':'font/woff','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.html':'text/html; charset=utf-8'};
+const TYPES={'.mp4':'video/mp4','.mp3':'audio/mpeg','.wav':'audio/wav','.m4a':'audio/mp4','.aac':'audio/aac','.ogg':'audio/ogg','.flac':'audio/flac','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.ttf':'font/ttf','.woff2':'font/woff2','.woff':'font/woff','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.html':'text/html; charset=utf-8'};
 const json=(res,status,data)=>{res.writeHead(status,{'content-type':'application/json; charset=utf-8','cache-control':'no-store'});res.end(JSON.stringify(data));};
 const local=host=>['127.0.0.1','localhost','[::1]'].includes(host);
 function checkOrigin(req){
@@ -21,10 +22,10 @@ async function body(req){
  const chunks=[];let size=0;for await(const chunk of req){size+=chunk.length;if(size>142000000)throw problem('La petición supera el límite de 100 MB de audio.',413);chunks.push(chunk);}
  try{const data=JSON.parse(Buffer.concat(chunks).toString());if(!data||typeof data!=='object'||Array.isArray(data))throw new Error();return data;}catch{throw problem('JSON inválido.');}
 }
-async function sendFile(req,res,file){
+async function sendFile(req,res,file,type=TYPES[extname(file).toLowerCase()]){
  let info;try{info=await stat(file);}catch(e){if(e.code==='ENOENT')throw problem('Archivo no encontrado.',404);throw e;}
  if(!info.isFile())throw problem('Archivo no encontrado.',404);
- const type=TYPES[extname(file).toLowerCase()];if(!type)throw problem('Tipo de archivo no disponible.',403);
+ if(!type)throw problem('Tipo de archivo no disponible.',403);
  const headers={'content-type':type,'accept-ranges':'bytes','cache-control':'no-cache','x-content-type-options':'nosniff'};
  let start=0,end=info.size-1,status=200;
  if(req.headers.range){const match=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range);if(!match||(!match[1]&&!match[2])){res.writeHead(416,{'content-range':`bytes */${info.size}`});res.end();return;}
@@ -44,6 +45,7 @@ function previewInput(input){
  return input;
 }
 export function createStudioServer({root=resolve(import.meta.dirname,'../..'),store=createStore(root),bridge,voice,jobs}={}){
+ const reels=createReelLibrary(root);
  const viewers=new Set(),observed=new Map();let closed=false,polling=false;
  const emit=event=>{const message=`data: ${JSON.stringify(event)}\n\n`;for(const res of viewers)res.write(message);};
  bridge??=createCompanionBridge({root,store,onEvent:emit});
@@ -57,13 +59,25 @@ export function createStudioServer({root=resolve(import.meta.dirname,'../..'),st
   checkOrigin(req);res.setHeader('x-content-type-options','nosniff');res.setHeader('referrer-policy','no-referrer');
   const decoded=decodeURIComponent(req.url.split('?')[0]);if(decoded.includes('\\')||decoded.split('/').some(p=>p==='..'||p==='.')||decoded.includes('\0'))throw problem('Ruta inválida.');
   const parts=decoded.split('/').filter(Boolean),method=req.method;
+  if(parts[0]==='api' && parts[1]==='reels'){
+   if(parts.length===2 && method==='GET'){json(res,200,await reels.list());return;}
+   if(parts.length===3 && method==='PUT'){json(res,200,await reels.save(parts[2],await body(req)));return;}
+   if(parts.length===4 && ['GET','HEAD'].includes(method)){
+    await sendFile(req,res,await reels.media(parts[2],parts[3]));return;
+   }
+   throw problem('Ruta de reels no disponible.',404);
+  }
   if(parts[0]==='files'&&(method==='GET'||method==='HEAD')){
    let file;const [,kind,id,...rest]=parts;
    if(kind==='runtime'&&id==='gsap.min.js'&&rest.length===0)file=await safePath(root,'videos','noticias-ia-2026-11-16','assets','vendor','gsap.min.js');
    else if(kind==='out'&&id&&rest.length===0&&!id.startsWith('.'))file=await safePath(await safePath(root,'out'),id);
    else if(['videos','styles'].includes(kind)&&id&&rest.length){validateId(id);if(rest.some(s=>s.startsWith('.'))&&!(kind==='videos'&&(rest[0]==='.thumbnails'||(rest[0]==='.hyperframes'&&rest[1]==='artifacts'&&rest[2]==='snapshots'))))throw problem('Archivo privado.',403);file=await safePath(await safePath(root,kind,id),...rest);}
    else throw problem('Archivo no disponible.',404);
-   await sendFile(req,res,file);return;
+   let downloadType;
+   if(kind==='videos' && /^edc-\d{3,}-/.test(id) && rest.length===1 && rest[0]==='subtitulos.srt')
+    downloadType='application/x-subrip; charset=utf-8';
+   if(kind==='out' && /^Encuentro-\d{4}-reels-\d+\.zip$/.test(id)) downloadType='application/zip';
+   await sendFile(req,res,file,downloadType);return;
   }
   if(parts[0]!=='api')throw problem('Ruta no encontrada.',404);
   if(parts[1]==='companion'&&parts.length===2&&method==='GET'){json(res,200,await bridge.status());return;}

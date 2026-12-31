@@ -1,0 +1,97 @@
+{
+  "id": "EDC-117",
+  "lote": 3,
+  "slug": "edc-117-cien-postulaciones",
+  "fps": 30,
+  "duracion": 1213,
+  "ponente": "Andy Clemente Gago",
+  "encuadre": "Andy está arriba a la izquierda. Acercar la expresión y abrir antes de enumerar las aplicaciones. Dejar fuera el icono del micrófono.",
+  "ventana": [
+    152,
+    318,
+    238,
+    248
+  ],
+  "cortes": [
+    {
+      "entrada": 256644,
+      "salida": 257291,
+      "destino": 0
+    },
+    {
+      "entrada": 257429,
+      "salida": 257995,
+      "destino": 647
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 213,
+      "nombre": "Buscar de todo",
+      "voz": "Instala aplicaciones y se postula incluso a puestos fuera de programación.",
+      "pantalla": "100 POSTULACIONES / Y CASI SIN RESPUESTA",
+      "visual": "Empezar con el gesto de Andy, sin un contador encima de la cara.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 213,
+      "hasta": 435,
+      "nombre": "Al llegar",
+      "voz": "Necesita trabajar aunque el empleo sea ajeno a sus estudios.",
+      "pantalla": "«DEBO TRABAJAR»",
+      "visual": "Retirar las fichas de empleo y subrayar sus dos palabras.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 435,
+      "hasta": 647,
+      "nombre": "El silencio",
+      "voz": "Casi nadie contesta tras unas cien postulaciones.",
+      "pantalla": "100 POSTULACIONES / CASI SIN RESPUESTA",
+      "visual": "Llenar una cuadrícula de cien marcas. No asignar una cifra a las respuestas.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 647,
+      "hasta": 1064,
+      "nombre": "El cartel",
+      "voz": "Tras los portales, aparece una oferta de asistente en el grupo de su cuñada.",
+      "pantalla": "EN EL GRUPO / DE SU CUÑADA",
+      "visual": "Pasar de los nombres de los portales a un cartel de asistente, sin simular un mensaje real.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1064,
+      "hasta": 1213,
+      "nombre": "El encuentro",
+      "voz": "Escribió, fue a ver al hombre, le cayó bien y ahora está cómodo.",
+      "pantalla": "¿Quién te mandó aquella oferta?",
+      "visual": "Ampliar a Andy. Respetar la pausa y el «estoy cómodo».",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 256709,
+      "reel": 65,
+      "descripcion": "Andy recuerda las aplicaciones que instaló al llegar."
+    },
+    {
+      "original": 257149,
+      "reel": 505,
+      "descripcion": "Cien marcas y una bandeja de entrada casi en silencio."
+    },
+    {
+      "original": 257714,
+      "reel": 932,
+      "descripcion": "El cartel aparece a través del grupo de su cuñada."
+    },
+    {
+      "original": 257982,
+      "reel": 1200,
+      "descripcion": "Sostener el rostro en la pausa de «estoy cómodo»."
+    }
+  ],
+  "descripcion": "Andy mandó unas cien postulaciones. La oferta que le dio trabajo apareció en un grupo donde estaba su cuñada.\n\nAcababa de emigrar. Se instaló diez aplicaciones y empezó a mandar el CV a todo lo que aparecía. Apenas le respondían. Llegó un momento en que daba igual si el puesto tenía que ver con programación. Había que trabajar.\n\nDespués de tanto mirar LinkedIn e InfoJobs, lo que terminó funcionando fue un cartel. Buscaban asistente. Andy escribió, fue a ver al hombre y le cayó bien.\n\n«Y estoy cómodo».\n\nA veces reenviamos una oferta sin llegar a saber qué pasó después. Si alguna vez te llegó una así, ¿quién te la mandó y cómo acabó la historia?\n\n#ElFrontend #Emigrar #BúsquedaDeEmpleo #DesarrolladoresCubanos"
+}

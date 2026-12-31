@@ -1,0 +1,92 @@
+{
+  "id": "EDC-086",
+  "lote": 3,
+  "slug": "edc-086-quien-supervisa-la-ia",
+  "fps": 30,
+  "duracion": 1385,
+  "ponente": "Isabel Esther",
+  "encuadre": "Isabel es la segunda de la fila inferior. Abrir en vertical y mantener las manos. Al final, cambiar a una placa antes de que la emisión tape la cámara.",
+  "ventana": [
+    428,
+    652,
+    206,
+    276
+  ],
+  "cortes": [
+    {
+      "entrada": 181073,
+      "salida": 182458,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 126,
+      "nombre": "La pregunta",
+      "voz": "Cuestiona que baste con especializarse en un área.",
+      "pantalla": "LA IA ESCRIBE CÓDIGO / ¿QUIÉN LO REVISA?",
+      "visual": "Subir el titular y acercar la ventana vertical de Isabel.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 126,
+      "hasta": 470,
+      "nombre": "El recorrido",
+      "voz": "Une arquitectura, diseño y supervisión desde el inicio hasta el final.",
+      "pantalla": "ARQUITECTURA / DISEÑO DE SOFTWARE",
+      "visual": "Conectar ambas decisiones con una línea que cruza el proyecto.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 470,
+      "hasta": 800,
+      "nombre": "La seguridad",
+      "voz": "Saber de seguridad permite evaluar lo que hace la IA en el sistema.",
+      "pantalla": "¿Y LA SEGURIDAD?",
+      "visual": "Revelar un candado sobre el recorrido y marcar el punto de revisión.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 800,
+      "hasta": 1148,
+      "nombre": "Las decisiones",
+      "voz": "Para resolver problemas hay que analizar y guiar a la IA.",
+      "pantalla": "GUIAR A LA IA / TOMAR DECISIONES",
+      "visual": "Dibujar una bifurcación y destacar la opción elegida.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1148,
+      "hasta": 1385,
+      "nombre": "Quién decide",
+      "voz": "Para Isabel la IA escribe código siguiendo las decisiones de quien la guía.",
+      "pantalla": "¿Qué revisarías antes de publicar?",
+      "visual": "Volver a Isabel y, antes del anuncio, pasar a la placa con la pregunta y su nombre.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 181105,
+      "reel": 32,
+      "descripcion": "Abrir con la pregunta que guía la intervención de Isabel."
+    },
+    {
+      "original": 181436,
+      "reel": 363,
+      "descripcion": "Las fases de un proyecto se conectan bajo su cámara."
+    },
+    {
+      "original": 181775,
+      "reel": 702,
+      "descripcion": "El candado señala el momento de revisar la seguridad."
+    },
+    {
+      "original": 182301,
+      "reel": 1228,
+      "descripcion": "Último acercamiento antes de sustituir el faldón de la emisión por la pregunta."
+    }
+  ],
+  "descripcion": "Imagina que la IA te entrega una pantalla de pedidos. Entras con tu cuenta, ves tus compras y todo parece funcionar. ¿Quién comprueba que solo puedas ver las tuyas?\n\nEse es el tipo de pregunta que me dejó la intervención de Isabel Esther. Mientras hablábamos de lo difícil que es entrar como junior, ella llevó la conversación a la arquitectura, el diseño de software y la seguridad.\n\nPara guiar a un asistente tienes que entender qué decisión estás tomando y en qué parte del proyecto puede tener consecuencias.\n\n¿Qué comprobación de seguridad enseñarías desde el primer día a alguien que empieza a programar con IA?\n\n#ElFrontend #SeguridadDeSoftware #ArquitecturaDeSoftware #DesarrolladoresCubanos"
+}

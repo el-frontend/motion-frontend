@@ -1,0 +1,92 @@
+{
+  "id": "EDC-034",
+  "lote": 2,
+  "slug": "edc-034-aprender-con-errores",
+  "fps": 30,
+  "duracion": 1416,
+  "ponente": "Johan Himely Mendoza",
+  "encuadre": "Johan aparece arriba a la izquierda después del cambio de turno. Tomar desde «Ahora, cuando quiero aprender…». Mantener el movimiento de las cejas y su gesto al hablar de errores.",
+  "ventana": [
+    160,
+    304,
+    292,
+    266
+  ],
+  "cortes": [
+    {
+      "entrada": 75389,
+      "salida": 76805,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 192,
+      "nombre": "Algo nuevo",
+      "voz": "Cuenta cómo empieza a estudiar un lenguaje o concepto nuevo.",
+      "pantalla": "¿Y SI LA IA NO TE DEJA FALLAR?",
+      "visual": "Abrir con Johan en primer plano y subrayar «fallar».",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 192,
+      "hasta": 462,
+      "nombre": "A mano",
+      "voz": "Él escribe el código para recordar cómo se hace.",
+      "pantalla": "LO ESCRIBO YO",
+      "visual": "Abrir el encuadre. Un cursor deja una línea sin terminar.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 462,
+      "hasta": 762,
+      "nombre": "Los errores",
+      "voz": "Recuerda que aprendieron equivocándose.",
+      "pantalla": "APRENDER / CON ERRORES",
+      "visual": "Marcar una línea en naranja. Una sugerencia la cubre al mencionar la predicción.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 762,
+      "hasta": 1068,
+      "nombre": "Funciona",
+      "voz": "La IA predice y prueba. Puede funcionar aunque el código sea mejorable.",
+      "pantalla": "Funcionar ≠ aprender",
+      "visual": "Separar una marca de verificación del cursor y volver a su expresión.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1068,
+      "hasta": 1416,
+      "nombre": "Dos usos",
+      "voz": "Repite que programa a mano para aprender y usa IA en producción.",
+      "pantalla": "Para aprender, lo escribo yo.",
+      "visual": "Volver a Johan. Mantener su última frase completa en subtítulos.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 75450,
+      "reel": 61,
+      "descripcion": "El gesto abre la pregunta sobre fallar."
+    },
+    {
+      "original": 75657,
+      "reel": 268,
+      "descripcion": "El cursor se detiene junto a una línea incompleta."
+    },
+    {
+      "original": 76122,
+      "reel": 733,
+      "descripcion": "La sugerencia automática cubre el error antes de corregirlo."
+    },
+    {
+      "original": 76758,
+      "reel": 1369,
+      "descripcion": "Johan cierra explicando cuándo vuelve a usar IA."
+    }
+  ],
+  "descripcion": "Johan usa IA en producción. Cuando quiere aprender un lenguaje, escribe el código él mismo para poder equivocarse. ¿Qué parte del aprendizaje te perderías si todo funcionara a la primera?"
+}

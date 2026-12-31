@@ -1,0 +1,97 @@
+{
+  "id": "EDC-073",
+  "lote": 3,
+  "slug": "edc-073-formar-a-un-junior",
+  "cursor": {
+    "x": 601,
+    "y": 770,
+    "end": 158165
+  },
+  "fps": 30,
+  "duracion": 1188,
+  "ponente": "Andy Clemente Gago",
+  "encuadre": "Andy es el segundo de la fila inferior. Limpiar el cursor quieto junto al auricular y conservar sus gestos sin el icono del micrófono.",
+  "ventana": [
+    420,
+    646,
+    250,
+    280
+  ],
+  "cortes": [
+    {
+      "entrada": 157639,
+      "salida": 158827,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 239,
+      "nombre": "La decisión",
+      "voz": "Antes una empresa podía apostar por alguien que empezaba.",
+      "pantalla": "¿A QUIÉN CONTRATAS? / ¿JUNIOR O SENIOR?",
+      "visual": "Mantener sus ojos cerca del centro y mostrar la disyuntiva en dos líneas.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 239,
+      "hasta": 546,
+      "nombre": "La prisa",
+      "voz": "Dice que con la IA todo se acelera y se quiere producir más.",
+      "pantalla": "ENTREGAR / MÁS RÁPIDO",
+      "visual": "Abrir el plano y comprimir un calendario con cada «quieren».",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 546,
+      "hasta": 807,
+      "nombre": "La vacante",
+      "voz": "Contrapone un junior que aprende y un senior disponible.",
+      "pantalla": "UNA VACANTE / DOS PERFILES",
+      "visual": "Dos retratos esquemáticos se sitúan junto a una vacante.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 807,
+      "hasta": 1034,
+      "nombre": "Lo que falta",
+      "voz": "Le preocupa que se pierda la base de lógica de programación.",
+      "pantalla": "¿DÓNDE SE APRENDE / ESA LÓGICA?",
+      "visual": "Una consola toma el lugar de las fichas de candidatos.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1034,
+      "hasta": 1188,
+      "nombre": "Las madrugadas",
+      "voz": "Cierra con las madrugadas que se pasan picando código.",
+      "pantalla": "¿Quién apostó por ti al empezar?",
+      "visual": "Acercar el gesto una vez y sostener la pregunta.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 157673,
+      "reel": 34,
+      "descripcion": "Andy habla de la empresa que apuesta por alguien que empieza."
+    },
+    {
+      "original": 157966,
+      "reel": 327,
+      "descripcion": "Se acorta el calendario al acelerar las entregas."
+    },
+    {
+      "original": 158302,
+      "reel": 663,
+      "descripcion": "Una sola vacante entre dos perfiles."
+    },
+    {
+      "original": 158757,
+      "reel": 1118,
+      "descripcion": "El gesto de Andy acompaña la frase sobre las madrugadas."
+    }
+  ],
+  "descripcion": "Tienes presupuesto para una contratación. Hay un junior con ganas de aprender y un senior disponible que ya sabe resolver el problema que te urge entregar. ¿A quién le abres la puerta?\n\nAndy planteó ese dilema en el Encuentro. Con la presión por sacar cada vez más trabajo con IA, le preocupa que se vaya perdiendo el tiempo que antes algunas empresas dedicaban a formar a quien llegaba.\n\nAndy habla de «madrugadas picando código». Me quedé pensando en la otra mitad de ese aprendizaje, en la persona que a la mañana siguiente se sienta contigo y te explica dónde te enredaste.\n\n¿Qué tarea de verdad te confiaron en tu primer trabajo y quién se tomó el tiempo de revisarla contigo?\n\n#ElFrontend #PrimerEmpleo #Mentoría #DesarrolladoresCubanos"
+}

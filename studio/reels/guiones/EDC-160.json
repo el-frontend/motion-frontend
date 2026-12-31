@@ -1,0 +1,97 @@
+{
+  "id": "EDC-160",
+  "lote": 2,
+  "slug": "edc-160-juego-desde-el-movil",
+  "fps": 30,
+  "duracion": 1296,
+  "ponente": "Andy Clemente Gago",
+  "encuadre": "Andy está en la segunda ventana superior. Dejar aire alrededor de la mano que apoya en la barbilla. Conservar la sonrisa de la última frase.",
+  "ventana": [
+    500,
+    287,
+    278,
+    269
+  ],
+  "cortes": [
+    {
+      "entrada": 338716,
+      "salida": 338825,
+      "destino": 0
+    },
+    {
+      "entrada": 339216,
+      "salida": 340403,
+      "destino": 109
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 109,
+      "nombre": "El reto",
+      "voz": "Se pregunta si se puede hacer un buen juego desde el teléfono.",
+      "pantalla": "¿HACER UN JUEGO / DESDE EL MÓVIL?",
+      "visual": "Abrir en su gesto. El contorno de un móvil nace del borde de la ventana.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 109,
+      "hasta": 411,
+      "nombre": "El misterio",
+      "voz": "Recuerda un juego donde encuentras el teléfono de alguien.",
+      "pantalla": "ENCUENTRAS / UN TELÉFONO",
+      "visual": "Abrir a un móvil oscuro con una lupa sobre una pista.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 411,
+      "hasta": 759,
+      "nombre": "Las herramientas",
+      "voz": "Lo hizo desde el teléfono conectando ElevenLabs y Canva por MCP.",
+      "pantalla": "ElevenLabs · Canva",
+      "visual": "Trazar dos cables desde el móvil. Dibujar una onda y una imagen cuando los menciona.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 759,
+      "hasta": 945,
+      "nombre": "Lo jugó",
+      "voz": "Andy probó su juego y le gustó.",
+      "pantalla": "Lo hice desde el teléfono",
+      "visual": "Volver a la cara al escuchar su valoración. Despejar el área del subtítulo.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 945,
+      "hasta": 1296,
+      "nombre": "Los límites",
+      "voz": "Habla de creatividad y conocimientos. Añade los tokens al final.",
+      "pantalla": "La creatividad, el saber… y los tokens.",
+      "visual": "Revelar los dos primeros conceptos al ritmo de su voz. Sumar el último en la pausa del remate.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 338773,
+      "reel": 57,
+      "descripcion": "La pregunta llena el espacio sobre Andy."
+    },
+    {
+      "original": 339420,
+      "reel": 313,
+      "descripcion": "Un teléfono con una pista visual introduce el misterio."
+    },
+    {
+      "original": 339789,
+      "reel": 682,
+      "descripcion": "Dos conexiones salen del móvil hacia ElevenLabs y Canva."
+    },
+    {
+      "original": 340379,
+      "reel": 1272,
+      "descripcion": "La placa reserva «tokens» hasta que lo dice Andy."
+    }
+  ],
+  "descripcion": "Andy dejó la laptop en casa y se hizo una pregunta. ¿Se puede crear un buen juego desde el teléfono? Conectó ElevenLabs y Canva, lo jugó y acabó encontrando tres límites. El último se paga en tokens."
+}

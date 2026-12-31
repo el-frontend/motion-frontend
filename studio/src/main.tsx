@@ -1069,6 +1069,7 @@ function App() {
           </span>
         </div>
         <div className="top-actions">
+          <a className="button subtle" href="/reels/"><Clapperboard size={16} />Reels</a>
           <div className="undo-group">
             <IconButton
               label="Deshacer (⌘Z)"
@@ -2480,4 +2481,10 @@ function App() {
     </div>
   );
 }
-createRoot(document.getElementById("root")!).render(<App />);
+const root = createRoot(document.getElementById("root")!);
+if (location.pathname.replace(/\/$/, "") === "/reels") {
+  document.title = "Reels del Encuentro · ElFrontend";
+  void import("./reels/Reels").then(({ Reels }) => root.render(<Reels />));
+} else {
+  root.render(<App />);
+}

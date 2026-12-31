@@ -1,0 +1,93 @@
+{
+  "id": "EDC-094",
+  "lote": 2,
+  "slug": "edc-094-un-buen-senior",
+  "fps": 30,
+  "duracion": 859,
+  "ponente": "Raúl Ignacio Diéguez Gómez",
+  "encuadre": "Tercera ventana superior. Raúl está sentado a la derecha de su cámara. Acercar la mitad inferior de la ventana sin incluir la etiqueta del nombre.",
+  "ventana": [
+    700,
+    360,
+    204,
+    202
+  ],
+  "cortes": [
+    {
+      "entrada": 200419,
+      "salida": 200912,
+      "destino": 0
+    },
+    {
+      "entrada": 200943,
+      "salida": 201046,
+      "destino": 493
+    },
+    {
+      "entrada": 201180,
+      "salida": 201443,
+      "destino": 596
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 228,
+      "nombre": "El recuerdo",
+      "voz": "Raúl recuerda al senior al que acudía cuando era junior.",
+      "pantalla": "UN BUEN SENIOR / ¿QUÉ HACÍA?",
+      "visual": "Mantener el rostro por encima del nombre y dejar aire hacia su mirada.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 228,
+      "hasta": 493,
+      "nombre": "La pregunta",
+      "voz": "Le devolvía el problema para que pensara su propia solución.",
+      "pantalla": "¿CÓMO LO RESOLVERÍAS?",
+      "visual": "Trazar una flecha de ida y otra de vuelta entre junior y senior.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 493,
+      "hasta": 596,
+      "nombre": "Hoy",
+      "voz": "Ve una función parecida en la IA.",
+      "pantalla": "¿Y CON LA IA?",
+      "visual": "Cambiar la segunda etiqueta con un corte al gesto.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 596,
+      "hasta": 859,
+      "nombre": "La condición",
+      "voz": "La usa como asistente y avisa del «házmelo todo mágico».",
+      "pantalla": "Un asistente o un «házmelo todo».",
+      "visual": "Revelar «asistente» junto al cursor. Volver a la cámara para la frase completa.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 200471,
+      "reel": 52,
+      "descripcion": "Raúl recuerda a quién acudía cuando era junior."
+    },
+    {
+      "original": 200845,
+      "reel": 426,
+      "descripcion": "Una duda vuelve convertida en una pregunta del mentor."
+    },
+    {
+      "original": 201342,
+      "reel": 758,
+      "descripcion": "La palabra «asistente» se coloca junto al cursor."
+    },
+    {
+      "original": 201415,
+      "reel": 831,
+      "descripcion": "La placa recoge la expresión de Raúl."
+    }
+  ],
+  "descripcion": "Raúl llegaba con una duda y salía con un problema que tenía que pensar por sí mismo. Hoy busca esa misma ayuda en la IA. ¿Qué pregunta de un mentor todavía recuerdas?"
+}

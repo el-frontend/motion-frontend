@@ -28,7 +28,7 @@ async function readJson(path,fallback) {
  try{return JSON.parse(await readFile(path,'utf8'));}catch(error){if(error.code==='ENOENT') return fallback; if(error instanceof SyntaxError) throw problem(`JSON inválido en ${basename(path)}.`); throw error;}
 }
 async function exists(path){try{await stat(path);return true;}catch(error){if(error.code==='ENOENT') return false;throw error;}}
-async function atomicJson(root,parts,data) {
+export async function atomicJson(root,parts,data) {
  const path=await safePath(root,...parts); await mkdir(await safePath(root,...parts.slice(0,-1)),{recursive:true});
  const temp=`${path}.${randomUUID()}.tmp`;
  try{await writeFile(temp,jsonText(data),{flag:'wx'}); await rename(temp,path);}finally{await rm(temp,{force:true});}

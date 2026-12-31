@@ -1,0 +1,3841 @@
+{
+  "video": "Flive 2026-12-29 11-20-52.mp4",
+  "huella": "8d7c5ec942021ffdd33662d56a2d746a54a02abed4067e24cc8cfb388066d5e5",
+  "entradas": 3723,
+  "momentos": [
+    {
+      "id": "EDC-001",
+      "desde": 37,
+      "hasta": 46,
+      "tema": "Carrera",
+      "nota": [
+        6,
+        4,
+        6,
+        6
+      ],
+      "titulo": "De seguirlos en LinkedIn a compartir sala",
+      "descripcion": "Un estudiante de cuarto año se encuentra con los desarrolladores que admiraba en redes y cuenta cómo está llevando la IA a su tesis.",
+      "edicion": "Abrir con el encuentro. Comprobar las siglas de la tesis.",
+      "busqueda": "inteligencia artificial tesis",
+      "inicio": "00:01:36.370",
+      "fin": "00:02:10.450"
+    },
+    {
+      "id": "EDC-002",
+      "desde": 49,
+      "hasta": 57,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        6,
+        8,
+        6
+      ],
+      "titulo": "Trabajar para el exterior y buscar colegas en Cuba",
+      "descripcion": "Un recién graduado trabaja en automatización para empresas extranjeras. En su día a día echa de menos poder hablar con otros desarrolladores cubanos.",
+      "edicion": "Conservar la explicación de por qué vino al encuentro.",
+      "busqueda": "programadores cubanos",
+      "inicio": "00:02:18.790",
+      "fin": "00:03:03.110"
+    },
+    {
+      "id": "EDC-003",
+      "desde": 61,
+      "hasta": 71,
+      "tema": "Producto",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "El límite de la IA se paga en tokens",
+      "descripcion": "Un fundador cubano que trabaja con clientes de varios países le pone un límite muy concreto a sus experimentos con IA. Cada idea consume tokens.",
+      "edicion": "Escuchar el remate y abrir con él. Confirmar el nombre de Limbatus.",
+      "busqueda": "precio tokens IA",
+      "inicio": "00:03:12.620",
+      "fin": "00:03:57.610"
+    },
+    {
+      "id": "EDC-004",
+      "desde": 74,
+      "hasta": 82,
+      "tema": "Agentes",
+      "nota": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "titulo": "¿Cómo se gobierna una empresa con agentes?",
+      "descripcion": "Desde Curitiba, un emprendedor presenta una herramienta para que una empresa pueda organizar contactos y controlar lo que hacen sus agentes de IA.",
+      "edicion": "Usar como anticipo de la demo. Verificar el nombre en pantalla.",
+      "busqueda": "agentes IA empresas",
+      "inicio": "00:04:05.180",
+      "fin": "00:04:46.600"
+    },
+    {
+      "id": "EDC-005",
+      "desde": 97,
+      "hasta": 114,
+      "tema": "Carrera",
+      "nota": [
+        6,
+        4,
+        6,
+        6
+      ],
+      "titulo": "Buscar el siguiente trabajo desde Matanzas",
+      "descripcion": "Tras pasar por la UCI y trabajar a distancia, un desarrollador comparte qué oportunidades busca y por qué quiere conectar con quienes están fuera de Cuba.",
+      "edicion": "La ubicación de la empresa aparece confusa en el SRT. Omitirla.",
+      "busqueda": "empleo remoto Cuba",
+      "inicio": "00:05:25.930",
+      "fin": "00:06:19.800"
+    },
+    {
+      "id": "EDC-006",
+      "desde": 116,
+      "hasta": 124,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        6,
+        8,
+        6
+      ],
+      "titulo": "El chat de un evento también sirve para buscar trabajo",
+      "descripcion": "Entre quienes buscan empleo y quienes podrían contratar hay un chat compartido. La propuesta es dejar ahí un perfil y proyectos que se puedan revisar.",
+      "edicion": "Identificar las plataformas al escuchar y evitar mostrar datos del chat.",
+      "busqueda": "GitHub buscar trabajo",
+      "inicio": "00:06:21.380",
+      "fin": "00:06:48.770"
+    },
+    {
+      "id": "EDC-007",
+      "desde": 145,
+      "hasta": 150,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "titulo": "Invitar a una comunidad, una persona a la vez",
+      "descripcion": "Cuando las invitaciones fallaron, tocó buscar a los asistentes en LinkedIn y reenviar los enlaces uno por uno. Así se fueron varias horas antes del directo.",
+      "edicion": "Rematar con la sala llena y verificar el tiempo que menciona.",
+      "busqueda": "organizar eventos online",
+      "inicio": "00:07:43.920",
+      "fin": "00:08:02.960"
+    },
+    {
+      "id": "EDC-008",
+      "desde": 163,
+      "hasta": 171,
+      "tema": "Carrera",
+      "nota": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "titulo": "El backend detrás de las apuestas",
+      "descripcion": "Un desarrollador cuenta desde dentro qué especialidad eligió para trabajar en software de apuestas y qué parte ocupa el diseño de sistemas.",
+      "edicion": "Confirmar los lenguajes en audio antes de rotular.",
+      "busqueda": "diseño de sistemas backend",
+      "inicio": "00:08:29.700",
+      "fin": "00:08:58.170"
+    },
+    {
+      "id": "EDC-009",
+      "desde": 179,
+      "hasta": 188,
+      "tema": "Carrera",
+      "nota": [
+        9,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Dejar la universidad con trabajo en el extranjero",
+      "descripcion": "En tercer año ya tenía empleo fuera de Cuba. Hoy cuenta cómo acabó emprendiendo en La Habana con un sistema de gestión para empresas cubanas.",
+      "edicion": "Verificar la frase sobre la carrera y el nombre del producto.",
+      "busqueda": "programar sin título",
+      "inicio": "00:09:12.680",
+      "fin": "00:09:46.150"
+    },
+    {
+      "id": "EDC-010",
+      "desde": 199,
+      "hasta": 210,
+      "tema": "Carrera",
+      "nota": [
+        9,
+        9,
+        8,
+        9
+      ],
+      "titulo": "De una mipyme cubana a trabajar en Kindle",
+      "descripcion": "Primero hizo de todo en una empresa de software cubana. Hoy trabaja en la aplicación de lectura de Amazon desde Madrid. ¿Cuál fue tu primer proyecto?",
+      "edicion": "Mantener el recorrido completo. Confirmar la grafía de la empresa cubana.",
+      "busqueda": "trabajar en Amazon España",
+      "inicio": "00:10:08.270",
+      "fin": "00:10:47.420"
+    },
+    {
+      "id": "EDC-011",
+      "desde": 239,
+      "hasta": 246,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "titulo": "Desde Santiago, una comunidad sin fronteras",
+      "descripcion": "Un estudiante de Ciencias de la Computación explica qué está construyendo y qué espera de una comunidad que reúne a cubanos dentro y fuera de la isla.",
+      "edicion": "Confirmar el stack. Útil también como cierre de un montaje coral.",
+      "busqueda": "comunidad Flutter Cuba",
+      "inicio": "00:12:09.760",
+      "fin": "00:12:38.610"
+    },
+    {
+      "id": "EDC-012",
+      "desde": 250,
+      "hasta": 261,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        4,
+        8
+      ],
+      "titulo": "Un cubano en el historial de Linux",
+      "descripcion": "Una presentación se convierte en una broma entre colegas sobre contribuir al núcleo de Linux y sobre qué herramientas se usaban para hacerlo.",
+      "edicion": "Audio dudoso. Comprobar la contribución y el chiste antes de usar nombres.",
+      "busqueda": "contribuir kernel Linux",
+      "inicio": "00:12:54.940",
+      "fin": "00:13:44.990"
+    },
+    {
+      "id": "EDC-013",
+      "desde": 304,
+      "hasta": 315,
+      "tema": "Carrera",
+      "nota": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "titulo": "De las mipymes al desarrollo independiente",
+      "descripcion": "Un desarrollador cuenta qué cambió al pasar por varias empresas de software y terminar publicando sus propios proyectos.",
+      "edicion": "Revisar nombres y herramientas con el audio original.",
+      "busqueda": "desarrollador independiente",
+      "inicio": "00:16:21.590",
+      "fin": "00:16:53.090"
+    },
+    {
+      "id": "EDC-014",
+      "desde": 359,
+      "hasta": 370,
+      "tema": "Cuba",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Por qué CubaAPK dejó de ser un repositorio",
+      "descripcion": "Distribuir aplicaciones Android se complicó. CubaAPK cambió de rumbo y empezó a recomendar herramientas que funcionan en las condiciones reales de conexión de la isla.",
+      "edicion": "Conservar los ejemplos de uso sin conexión y sin VPN.",
+      "busqueda": "CubaAPK",
+      "inicio": "00:18:29.980",
+      "fin": "00:19:02.370"
+    },
+    {
+      "id": "EDC-015",
+      "desde": 371,
+      "hasta": 381,
+      "tema": "Cuba",
+      "nota": [
+        6,
+        9,
+        8,
+        6
+      ],
+      "titulo": "¿Dónde dar a conocer tu app en Cuba?",
+      "descripcion": "El equipo de CubaAPK explica cómo sugerir una app, una web o una herramienta que pueda ser útil desde Cuba y llegar a gente que ya está buscando soluciones.",
+      "edicion": "Mostrar la sección de sugerencias. Verificar cualquier cifra de visitas.",
+      "busqueda": "publicar aplicaciones Cuba",
+      "inicio": "00:19:02.370",
+      "fin": "00:19:27.250"
+    },
+    {
+      "id": "EDC-016",
+      "desde": 383,
+      "hasta": 401,
+      "tema": "Cuba",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "¿Qué tasa usaste hace dos semanas?",
+      "descripcion": "Rehacer una cuenta antigua puede requerir la tasa del día de la operación. El equipo de elTOQUE presenta el histórico de su API y un ejemplo de uso en contabilidad.",
+      "edicion": "Presentarlo como función mostrada en el evento. Confirmar el período mencionado.",
+      "busqueda": "API elToque",
+      "inicio": "00:19:31.050",
+      "fin": "00:20:24.863"
+    },
+    {
+      "id": "EDC-017",
+      "desde": 402,
+      "hasta": 415,
+      "tema": "Cuba",
+      "nota": [
+        6,
+        8,
+        6,
+        6
+      ],
+      "titulo": "¿Una herramienta interna puede solicitar acceso a la API?",
+      "descripcion": "El equipo explica qué fuentes oficiales incorpora y qué revisa cuando alguien pide acceso para un proyecto que solo usa su empresa.",
+      "edicion": "Precisar qué estaba disponible y qué seguía en desarrollo.",
+      "busqueda": "elToque API tasas",
+      "inicio": "00:20:24.863",
+      "fin": "00:21:06.363"
+    },
+    {
+      "id": "EDC-018",
+      "desde": 436,
+      "hasta": 447,
+      "tema": "Cuba",
+      "nota": [
+        6,
+        8,
+        6,
+        8
+      ],
+      "titulo": "Cómo plantea QvaPay el pago a equipos en Cuba",
+      "descripcion": "Durante el encuentro se presenta una opción para empresas que necesitan pagar a personas en Cuba y se explica por qué importa la provincia del destinatario.",
+      "edicion": "Identificar el patrocinio y verificar la terminología. Mantener la condición de disponibilidad.",
+      "busqueda": "QvaPay Cuba",
+      "inicio": "00:22:05.403",
+      "fin": "00:22:50.193"
+    },
+    {
+      "id": "EDC-019",
+      "desde": 480,
+      "hasta": 500,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "titulo": "Una ruleta para repartir herramientas de desarrollo",
+      "descripcion": "Créditos de API y asesorías de seguridad entran en el sorteo del encuentro. El organizador explica cómo mostrar a los ganadores sin exponer el correo completo.",
+      "edicion": "Recapitulación del evento pasado. Ocultar datos de contacto.",
+      "busqueda": "sorteo desarrolladores",
+      "inicio": "00:24:44.593",
+      "fin": "00:25:47.693"
+    },
+    {
+      "id": "EDC-020",
+      "desde": 505,
+      "hasta": 516,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "¿Y si el próximo encuentro fuera presencial en Cuba?",
+      "descripcion": "La edición virtual también sirvió para averiguar si las empresas apoyarían un festival de desarrollo en Cuba. El organizador cuenta qué le falta para hacerlo realidad.",
+      "edicion": "Mantener los condicionales. Es una intención del organizador.",
+      "busqueda": "evento programación Cuba",
+      "inicio": "00:26:03.853",
+      "fin": "00:26:44.113"
+    },
+    {
+      "id": "EDC-021",
+      "desde": 544,
+      "hasta": 559,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        6,
+        8
+      ],
+      "titulo": "La primera tarde que recuperó con IA",
+      "descripcion": "Le pidió a la IA que escribiera las pruebas unitarias. El resultado le hizo mirar de otra manera una tarea que antes le ocupaba la tarde.",
+      "edicion": "Confirmar el remate de los minutos. La pregunta original está en 527–528.",
+      "busqueda": "IA tests unitarios",
+      "inicio": "00:28:04.143",
+      "fin": "00:28:47.143"
+    },
+    {
+      "id": "EDC-022",
+      "desde": 564,
+      "hasta": 573,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Tu primer día en un repositorio desconocido",
+      "descripcion": "Antes de preguntar a medio equipo cómo se conectan los servicios, un desarrollador le pide a la IA un diagrama del proyecto. ¿Qué comprobarías primero?",
+      "edicion": "Mostrar el mapa de dependencias al mencionar los recursos.",
+      "busqueda": "entender repositorio con IA",
+      "inicio": "00:28:57.563",
+      "fin": "00:29:34.333"
+    },
+    {
+      "id": "EDC-023",
+      "desde": 580,
+      "hasta": 591,
+      "tema": "Herramientas",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Un directo vertical y horizontal al mismo tiempo",
+      "descripcion": "Un creador adaptó una herramienta de streaming para emitir con escenas distintas, grabar y marcar momentos en una sola sesión.",
+      "edicion": "Verificar el nombre del repositorio. Mostrar las dos escenas en paralelo.",
+      "busqueda": "streaming vertical horizontal OBS",
+      "inicio": "00:29:49.193",
+      "fin": "00:30:29.933"
+    },
+    {
+      "id": "EDC-024",
+      "desde": 598,
+      "hasta": 605,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Un manual de usuario en diez minutos",
+      "descripcion": "Preparar un manual le llevaba uno o dos días. Ahora empieza por una captura de pantalla y cuenta cuánto tarda en convertirla en documentación.",
+      "edicion": "Mantener el tiempo como experiencia personal. Corte breve y autónomo.",
+      "busqueda": "manual de usuario con IA",
+      "inicio": "00:30:51.253",
+      "fin": "00:31:17.663"
+    },
+    {
+      "id": "EDC-025",
+      "desde": 620,
+      "hasta": 636,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Entregamos mejor software o solo más rápido?",
+      "descripcion": "Un desarrollador separa velocidad y calidad a partir de lo que ha visto en su equipo. Su respuesta abre uno de los desacuerdos del encuentro.",
+      "edicion": "Recuperar la pregunta de 616 como rótulo. Limpiar las vacilaciones de entrada.",
+      "busqueda": "calidad código IA",
+      "inicio": "00:32:09.893",
+      "fin": "00:33:01.163"
+    },
+    {
+      "id": "EDC-026",
+      "desde": 641,
+      "hasta": 656,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        8,
+        6,
+        9
+      ],
+      "titulo": "El código funciona. Ahora te toca leerlo",
+      "descripcion": "El programa corre, pero alguien tendrá que revisar esa función interminable. La discusión pasa del formato del código a quién va a leerlo en el futuro.",
+      "edicion": "Verificar la analogía con ensamblador antes de destacarla.",
+      "busqueda": "revisar código IA",
+      "inicio": "00:33:18.253",
+      "fin": "00:34:07.633"
+    },
+    {
+      "id": "EDC-027",
+      "desde": 657,
+      "hasta": 668,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Si tú no eliges la arquitectura, ¿quién la elige?",
+      "descripcion": "Una petición genérica deja decisiones importantes en manos del modelo. Un desarrollador explica qué instrucciones prepara antes de delegar una tarea.",
+      "edicion": "Señalar cómo concreta arquitectura y estilo. Confirmar la herramienta.",
+      "busqueda": "instrucciones Claude Code",
+      "inicio": "00:34:07.633",
+      "fin": "00:34:53.083"
+    },
+    {
+      "id": "EDC-028",
+      "desde": 678,
+      "hasta": 690,
+      "tema": "Producto",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Al cliente le importa cuánto consume tu software?",
+      "descripcion": "El equipo discute optimización y el negocio quiere vender. ¿Dónde pones el límite entre sacar el producto y pagar después el coste técnico?",
+      "edicion": "Evitar cifras de memoria confusas. Conservar el desacuerdo del cierre.",
+      "busqueda": "deuda técnica software",
+      "inicio": "00:35:20.363",
+      "fin": "00:36:00.773"
+    },
+    {
+      "id": "EDC-029",
+      "desde": 718,
+      "hasta": 730,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "titulo": "Su logro del año fue dejar trabajando a los agentes",
+      "descripcion": "Después de fundar empresas y dar clases, un desarrollador elige un logro muy personal del año. Conseguir que los agentes avancen mientras él hace otras cosas.",
+      "edicion": "Audio dudoso en el cierre. Verificar antes de atribuir la frase.",
+      "busqueda": "automatizar agentes IA",
+      "inicio": "00:36:51.673",
+      "fin": "00:37:31.383"
+    },
+    {
+      "id": "EDC-030",
+      "desde": 741,
+      "hasta": 756,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "¿Todavía tiene sentido decir que escribimos software?",
+      "descripcion": "Una pregunta se detiene en el primer verbo. Varios programadores discuten qué hacen hoy cuando producen una aplicación y apenas escriben código.",
+      "edicion": "Conservar las interrupciones y la corrección espontánea del verbo.",
+      "busqueda": "programar con IA",
+      "inicio": "00:37:57.443",
+      "fin": "00:38:36.453"
+    },
+    {
+      "id": "EDC-031",
+      "desde": 773,
+      "hasta": 784,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "La IA lo devolvió de la gestión al código",
+      "descripcion": "Había dejado de programar para dedicarse a gestionar al equipo. Con la IA volvió a implementar funcionalidades del producto.",
+      "edicion": "Centrar el corte en el cambio de rol. El dato final enlaza con la siguiente ficha.",
+      "busqueda": "manager volver a programar",
+      "inicio": "00:39:13.553",
+      "fin": "00:39:47.193"
+    },
+    {
+      "id": "EDC-032",
+      "desde": 783,
+      "hasta": 794,
+      "tema": "IA y código",
+      "nota": [
+        10,
+        9,
+        10,
+        10
+      ],
+      "titulo": "El 98 % de su código de producción lo escribe la IA",
+      "descripcion": "Un equipo estima que ya solo escribe a mano el 2 % de lo que despliega. ¿Qué queda en ese pequeño margen y qué revisan antes de publicar?",
+      "edicion": "Es la estimación de un equipo. Abrir con la cifra completa y conservar el ejemplo de configuración.",
+      "busqueda": "código generado por IA",
+      "inicio": "00:39:39.393",
+      "fin": "00:40:25.423"
+    },
+    {
+      "id": "EDC-033",
+      "desde": 798,
+      "hasta": 809,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Mover un píxel a mano o pedirle otra cosa a la IA",
+      "descripcion": "Un desarrollador traza su frontera entre revisar una funcionalidad, delegarla completa y hacer él mismo un cambio tan pequeño como mover un píxel.",
+      "edicion": "Mantener el ejemplo del píxel para aterrizar el porcentaje.",
+      "busqueda": "programación asistida por IA",
+      "inicio": "00:40:34.813",
+      "fin": "00:41:21.413"
+    },
+    {
+      "id": "EDC-034",
+      "desde": 812,
+      "hasta": 824,
+      "tema": "Aprendizaje",
+      "nota": [
+        10,
+        9,
+        9,
+        10
+      ],
+      "titulo": "¿Cómo aprendes si la IA nunca te deja equivocarte?",
+      "descripcion": "En el trabajo usa IA para casi todo. Cuando estudia un lenguaje nuevo vuelve a escribir a mano porque necesita cometer sus propios errores.",
+      "edicion": "Conservar el contraste entre trabajar y aprender. Identificar bien el cambio de voz.",
+      "busqueda": "aprender a programar con IA",
+      "inicio": "00:41:38.953",
+      "fin": "00:42:41.563"
+    },
+    {
+      "id": "EDC-035",
+      "desde": 825,
+      "hasta": 829,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        8,
+        6,
+        9
+      ],
+      "titulo": "Quiero lanzar el producto. ¿Tengo que aprender Rust?",
+      "descripcion": "La réplica llega enseguida. Si el objetivo es lanzar algo, uno de los participantes prefiere asumir el papel de responsable de producto y delegar el código.",
+      "edicion": "Confirmar Rust en el audio. Puede ir en pareja con EDC-034.",
+      "busqueda": "aprender Rust",
+      "inicio": "00:42:41.563",
+      "fin": "00:43:06.013"
+    },
+    {
+      "id": "EDC-036",
+      "desde": 834,
+      "hasta": 843,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Con ese currículo, ¿cómo te va a costar encontrar trabajo?",
+      "descripcion": "Después de años en la misma empresa, Carlos salió a buscar un puesto que le dejara más tiempo para sus proyectos. La búsqueda fue mucho más dura de lo que esperaba.",
+      "edicion": "Mantener la respuesta a quienes daban por hecho que lo tendría fácil.",
+      "busqueda": "buscar empleo programador",
+      "inicio": "00:43:23.693",
+      "fin": "00:44:13.413"
+    },
+    {
+      "id": "EDC-037",
+      "desde": 866,
+      "hasta": 879,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "titulo": "Ganó un hackathon y seguía siendo un desconocido",
+      "descripcion": "En Surinam, un desarrollador cubano que instalaba redes ganó un hackathon. Una conversación con otro cubano consiguió que una empresa conociera su trabajo.",
+      "edicion": "Enlazar cableado, concurso y oportunidad. Verificar lugar y premio en audio.",
+      "busqueda": "hackathon empleo",
+      "inicio": "00:46:25.893",
+      "fin": "00:48:00.073"
+    },
+    {
+      "id": "EDC-038",
+      "desde": 880,
+      "hasta": 888,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "¿Qué consigue realmente una recomendación interna?",
+      "descripcion": "Un desarrollador explica qué peso tuvo presentar a un colega dentro de su empresa y por qué el candidato todavía tuvo que pasar la entrevista.",
+      "edicion": "Cerrar con los lugares donde cultivar relaciones profesionales.",
+      "busqueda": "referencias laborales",
+      "inicio": "00:48:00.073",
+      "fin": "00:48:49.133"
+    },
+    {
+      "id": "EDC-039",
+      "desde": 889,
+      "hasta": 896,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Aplicar por LinkedIn es perder el tiempo?",
+      "descripcion": "Carlos cuenta qué ocurre cuando encuentra una oferta que le encaja y recibe un rechazo antes de llegar a hablar con una persona.",
+      "edicion": "Presentar como experiencia personal. Contraponer después la visión de EDC-068.",
+      "busqueda": "buscar trabajo LinkedIn",
+      "inicio": "00:48:49.133",
+      "fin": "00:49:29.733"
+    },
+    {
+      "id": "EDC-040",
+      "desde": 903,
+      "hasta": 908,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        4,
+        6,
+        6
+      ],
+      "titulo": "Once años programando y pocos colegas cubanos cerca",
+      "descripcion": "Un desarrollador frontend en España explica por qué sigue buscando una comunidad de colegas cubanos después de años de experiencia.",
+      "edicion": "Confirmar la antigüedad o redondear a una década.",
+      "busqueda": "programadores cubanos España",
+      "inicio": "00:49:54.293",
+      "fin": "00:50:25.213"
+    },
+    {
+      "id": "EDC-041",
+      "desde": 911,
+      "hasta": 920,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "La barrera que encontró al buscar trabajo en Brasil",
+      "descripcion": "Tiene experiencia trabajando con datos y aun así le cuesta pasar el primer filtro como inmigrante. Su testimonio abre la conversación sobre contratar fuera del país de origen.",
+      "edicion": "Conservar el relato en primera persona sin generalizar a todo Brasil.",
+      "busqueda": "trabajo en Brasil programador",
+      "inicio": "00:50:41.023",
+      "fin": "00:51:35.973"
+    },
+    {
+      "id": "EDC-042",
+      "desde": 923,
+      "hasta": 940,
+      "tema": "Comunidad",
+      "nota": [
+        9,
+        6,
+        8,
+        9
+      ],
+      "titulo": "El bug que apareció en pleno sorteo",
+      "descripcion": "La ruleta eligió a los ganadores. El problema llegó al intentar averiguar quiénes eran. Así se descubre un fallo de interfaz en pleno directo.",
+      "edicion": "Cortar antes de leer los alias. Verificar qué llegó a verse en pantalla.",
+      "busqueda": "bug en producción",
+      "inicio": "00:51:44.463",
+      "fin": "00:53:08.193"
+    },
+    {
+      "id": "EDC-043",
+      "desde": 951,
+      "hasta": 964,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "titulo": "Programar, presentar y moderar a la vez",
+      "descripcion": "El chat avisa de que la audiencia de YouTube se está perdiendo parte de la pantalla. Enseguida llega la propuesta de arreglar el fallo en producción.",
+      "edicion": "El chiste depende del intercambio. Evitar mostrar correos.",
+      "busqueda": "fallos streaming en vivo",
+      "inicio": "00:53:49.563",
+      "fin": "00:55:00.883"
+    },
+    {
+      "id": "EDC-044",
+      "desde": 995,
+      "hasta": 1007,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Donde el código todavía se escribe a mano",
+      "descripcion": "Un desarrollador cuenta qué herramientas podía usar en una aerolínea y por qué los datos sensibles cambiaban su forma de programar.",
+      "edicion": "Atribuir el dato a su experiencia y verificar la cifra antes de rotular.",
+      "busqueda": "IA datos sensibles",
+      "inicio": "00:57:02.423",
+      "fin": "00:57:50.313"
+    },
+    {
+      "id": "EDC-045",
+      "desde": 1011,
+      "hasta": 1019,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "Lo que descubrió al salir de su burbuja laboral",
+      "descripcion": "Después de años con acceso limitado a la IA, salió al mercado y tuvo que ponerse al día con herramientas que sus posibles empleadores ya daban por conocidas.",
+      "edicion": "Abrir con el cambio de empleo. Verificar nombres de herramientas.",
+      "busqueda": "herramientas IA programadores",
+      "inicio": "00:57:59.533",
+      "fin": "00:58:39.323"
+    },
+    {
+      "id": "EDC-046",
+      "desde": 1020,
+      "hasta": 1032,
+      "tema": "Empleo",
+      "nota": [
+        10,
+        10,
+        9,
+        10
+      ],
+      "titulo": "La pregunta de Disney que no esperaba",
+      "descripcion": "Llegó a la entrevista final para un puesto sénior listo para explicar sus proyectos. El entrevistador quería saber cómo usaba la IA y esa fue la respuesta que menos había preparado.",
+      "edicion": "Mantenerlo como relato de una entrevista concreta. El SRT no indica el resultado del proceso.",
+      "busqueda": "entrevista técnica IA",
+      "inicio": "00:58:39.323",
+      "fin": "00:59:23.373"
+    },
+    {
+      "id": "EDC-047",
+      "desde": 1037,
+      "hasta": 1048,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        9,
+        8,
+        9
+      ],
+      "titulo": "La pregunta que delata una candidatura automática",
+      "descripcion": "Un candidato delegó parte de sus postulaciones. En mitad de un formulario encontró una instrucción que pedía respuestas distintas a una persona y a una IA.",
+      "edicion": "Mostrar la paradoja del formulario y omitir el rumor sobre LinkedIn que la precede.",
+      "busqueda": "automatizar búsqueda de empleo",
+      "inicio": "00:59:40.403",
+      "fin": "01:00:28.451"
+    },
+    {
+      "id": "EDC-048",
+      "desde": 1049,
+      "hasta": 1056,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Un empleo te exige IA y otro te pide que la evites",
+      "descripcion": "En la misma búsqueda encontró empresas con expectativas opuestas. ¿Preguntas en la entrevista qué se permite hacer con IA?",
+      "edicion": "Cerrar antes de que empiece la hipótesis sobre otra empresa.",
+      "busqueda": "política IA empresas",
+      "inicio": "01:00:28.451",
+      "fin": "01:00:56.491"
+    },
+    {
+      "id": "EDC-049",
+      "desde": 1057,
+      "hasta": 1067,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        6,
+        6,
+        9
+      ],
+      "titulo": "¿Usarías ChatGPT para construir ChatGPT?",
+      "descripcion": "Un participante plantea una paradoja sobre el trabajo de quienes desarrollan las herramientas que después usamos para programar.",
+      "edicion": "Es una pregunta hipotética. Evitar atribuir políticas internas a OpenAI.",
+      "busqueda": "cómo se programa ChatGPT",
+      "inicio": "01:00:56.491",
+      "fin": "01:01:24.931"
+    },
+    {
+      "id": "EDC-050",
+      "desde": 1072,
+      "hasta": 1086,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "titulo": "El consejo de quien acaba de volver al mercado",
+      "descripcion": "Tras una búsqueda difícil, un desarrollador recomienda cuidar el puesto actual. El moderador reconoce que también subestimó lo que costaría encontrar otro.",
+      "edicion": "Dar espacio a la respuesta del segundo participante.",
+      "busqueda": "mercado laboral tecnología",
+      "inicio": "01:01:41.481",
+      "fin": "01:02:31.801"
+    },
+    {
+      "id": "EDC-051",
+      "desde": 1087,
+      "hasta": 1092,
+      "tema": "Aprendizaje",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "¿De dónde saldrán los seniors si nadie contrata juniors?",
+      "descripcion": "Muchos estudiantes le hacen la misma pregunta a Carlos. ¿Cómo se consigue experiencia si los equipos dejan de apostar por quienes empiezan?",
+      "edicion": "Dejar la pregunta abierta. Es un buen inicio para una serie sobre el primer empleo.",
+      "busqueda": "primer empleo junior",
+      "inicio": "01:02:31.801",
+      "fin": "01:02:52.521"
+    },
+    {
+      "id": "EDC-052",
+      "desde": 1130,
+      "hasta": 1146,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Le escribían reclutadores con el perfil casi vacío",
+      "descripcion": "Su LinkedIn apenas decía dónde había estudiado. Aun así las empresas que lo contrataron se pusieron en contacto con él directamente.",
+      "edicion": "Verificar la anécdota del perfil. Comparar con EDC-068.",
+      "busqueda": "reclutadores LinkedIn",
+      "inicio": "01:04:34.201",
+      "fin": "01:05:22.551"
+    },
+    {
+      "id": "EDC-053",
+      "desde": 1150,
+      "hasta": 1170,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        9,
+        8,
+        10
+      ],
+      "titulo": "¿Qué demuestra escribir un algoritmo en una entrevista?",
+      "descripcion": "Un entrevistador cuestiona la prueba de abrir un editor y resolver un algoritmo de memoria. En el trabajo, elegir mal el algoritmo también es parte del problema.",
+      "edicion": "Empezar en la pregunta del editor si el tramo del currículo se alarga.",
+      "busqueda": "entrevista técnica algoritmos",
+      "inicio": "01:05:30.921",
+      "fin": "01:06:36.501"
+    },
+    {
+      "id": "EDC-054",
+      "desde": 1178,
+      "hasta": 1197,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Cómo llegar a una empresa sin depender del feed",
+      "descripcion": "Una página de empleo, alguien que ya trabajó allí y una referencia a la que puedan llamar. Un desarrollador comparte la ruta que prefiere al postularse.",
+      "edicion": "Mostrar los tres pasos y omitir nombres de empresas mal transcritos.",
+      "busqueda": "candidatura espontánea",
+      "inicio": "01:07:00.981",
+      "fin": "01:08:02.921"
+    },
+    {
+      "id": "EDC-055",
+      "desde": 1201,
+      "hasta": 1210,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Cuánto cuesta que el código se equivoque?",
+      "descripcion": "Alguien que trabajó para una aerolínea compara el impacto de un error en una interfaz con el de un fallo en software crítico. La consecuencia cambia el nivel de revisión que exige.",
+      "edicion": "Conservar la comparación como hipótesis. Evitar cifras de víctimas como titular.",
+      "busqueda": "software crítico IA",
+      "inicio": "01:08:15.051",
+      "fin": "01:08:54.571"
+    },
+    {
+      "id": "EDC-056",
+      "desde": 1214,
+      "hasta": 1225,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "¿Y si el asistente decide que sobra la prueba?",
+      "descripcion": "Un desarrollador recuerda una sugerencia de la IA que le hizo desconfiar de cómo estaba resolviendo un error. ¿Qué revisas tú cuando por fin pasan los tests?",
+      "edicion": "Audio dudoso. Comprobar si proponía borrar una prueba o una parte de la lógica.",
+      "busqueda": "IA pruebas unitarias",
+      "inicio": "01:09:03.251",
+      "fin": "01:09:34.381"
+    },
+    {
+      "id": "EDC-057",
+      "desde": 1226,
+      "hasta": 1251,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        6,
+        9
+      ],
+      "titulo": "Pasar la entrevista y quedarse fuera por una verificación",
+      "descripcion": "Un cubano describe las dificultades que vio al comprobar antecedentes de candidatos que ya residían fuera de la isla, incluso después de una buena evaluación técnica.",
+      "edicion": "Recortar repeticiones. Mantener el caso como testimonio y evitar identificar compañías hipotéticas.",
+      "busqueda": "background check empleo",
+      "inicio": "01:09:34.381",
+      "fin": "01:10:49.011"
+    },
+    {
+      "id": "EDC-058",
+      "desde": 1265,
+      "hasta": 1277,
+      "tema": "Cuba",
+      "nota": [
+        10,
+        9,
+        8,
+        10
+      ],
+      "titulo": "El mismo perfil, tres países y distintas ofertas",
+      "descripcion": "Carlos compara los mensajes que recibió al tener su perfil de LinkedIn en Uruguay, México y Cuba. ¿Cuánto cambia la búsqueda según la ubicación?",
+      "edicion": "Es su experiencia. Evitar inferir un bloqueo universal de la plataforma.",
+      "busqueda": "LinkedIn Cuba",
+      "inicio": "01:11:26.571",
+      "fin": "01:12:12.481"
+    },
+    {
+      "id": "EDC-059",
+      "desde": 1278,
+      "hasta": 1284,
+      "tema": "Cuba",
+      "nota": [
+        6,
+        8,
+        6,
+        8
+      ],
+      "titulo": "Cuando la oferta ya contempla trabajar desde Cuba",
+      "descripcion": "Las referencias y los espacios que publican vacantes para residentes en la isla reducen una duda desde el principio. ¿Acepta la empresa contratar en Cuba?",
+      "edicion": "Verificar el nombre de la plataforma al escuchar.",
+      "busqueda": "empleos programadores Cuba",
+      "inicio": "01:12:12.481",
+      "fin": "01:12:40.531"
+    },
+    {
+      "id": "EDC-060",
+      "desde": 1292,
+      "hasta": 1314,
+      "tema": "Cuba",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "¿Dónde se mueven las ofertas de programación en Cuba?",
+      "descripcion": "Un participante recomienda mantener LinkedIn activo y cuenta por qué mira también grupos de Telegram. El reto es separar las vacantes reales del spam.",
+      "edicion": "Verificar los nombres de los canales antes de recomendarlos.",
+      "busqueda": "Telegram empleo Cuba",
+      "inicio": "01:12:59.391",
+      "fin": "01:13:55.881"
+    },
+    {
+      "id": "EDC-061",
+      "desde": 1315,
+      "hasta": 1335,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Qué mostrar cuando aún no tienes experiencia",
+      "descripcion": "Para quienes llegan al primer empleo con un currículo vacío, la propuesta es empezar un proyecto, compartir el proceso y dejar que otros vean cómo trabajan.",
+      "edicion": "Terminar al explicar cómo aparecen los primeros contactos.",
+      "busqueda": "portfolio programador junior",
+      "inicio": "01:13:55.881",
+      "fin": "01:14:48.631"
+    },
+    {
+      "id": "EDC-062",
+      "desde": 1336,
+      "hasta": 1354,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "El trabajo que alguien más no tuvo tiempo de aceptar",
+      "descripcion": "Cuando le llega un encargo que no puede asumir, piensa en jóvenes a quienes ya ha visto construir cosas. Así una publicación termina convirtiéndose en una recomendación.",
+      "edicion": "Abrir con la petición del cliente y cerrar con la derivación del encargo.",
+      "busqueda": "conseguir clientes freelance",
+      "inicio": "01:14:48.631",
+      "fin": "01:15:25.671"
+    },
+    {
+      "id": "EDC-063",
+      "desde": 1355,
+      "hasta": 1364,
+      "tema": "Empleo",
+      "nota": [
+        6,
+        8,
+        8,
+        6
+      ],
+      "titulo": "Entrar en la lista antes de que abra una vacante",
+      "descripcion": "A veces el primer paso es contactar a una empresa y quedar en su base de talento. Un participante explica por qué insiste aunque todavía no haya un puesto abierto.",
+      "edicion": "Confirmar el nombre si se muestra un ejemplo de empresa.",
+      "busqueda": "bolsa de talento",
+      "inicio": "01:15:25.671",
+      "fin": "01:15:49.761"
+    },
+    {
+      "id": "EDC-064",
+      "desde": 1378,
+      "hasta": 1389,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "La aerolínea que sí le daba presupuesto para IA",
+      "descripcion": "Otro desarrollador trae una experiencia distinta en aviación. Accedía a los modelos por una pasarela de la empresa y con un presupuesto asignado.",
+      "edicion": "Contrapunto a EDC-044. Verificar el nombre de la aerolínea antes de usarlo.",
+      "busqueda": "IA corporativa gateway",
+      "inicio": "01:16:30.981",
+      "fin": "01:17:05.541"
+    },
+    {
+      "id": "EDC-065",
+      "desde": 1393,
+      "hasta": 1410,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "La entrevista que te avisa de que te quedaste atrás",
+      "descripcion": "Un trabajo estable puede ocultar lagunas. Salir a entrevistas le sirvió para descubrir qué necesitaba estudiar, retomar el inglés y probar tecnologías nuevas.",
+      "edicion": "Cerrar con lo que recomienda seguir haciendo aunque ya tengas empleo.",
+      "busqueda": "preparar entrevista programación",
+      "inicio": "01:17:20.611",
+      "fin": "01:18:13.971"
+    },
+    {
+      "id": "EDC-066",
+      "desde": 1411,
+      "hasta": 1419,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "¿Memorizaste la respuesta o entiendes el tema?",
+      "descripcion": "Volvió a los libros para estudiar. La diferencia, dice, aparece cuando el entrevistador sale del guion que preparaste el día anterior.",
+      "edicion": "Comprobar la frase inicial y conservar el ejemplo de la entrevista.",
+      "busqueda": "estudiar con IA",
+      "inicio": "01:18:13.971",
+      "fin": "01:18:47.901"
+    },
+    {
+      "id": "EDC-067",
+      "desde": 1424,
+      "hasta": 1430,
+      "tema": "Aprendizaje",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "La trampa de creer que sabes porque entendiste un resumen",
+      "descripcion": "La IA puede explicar algo con una seguridad que se contagia. Un participante cuenta por qué empezó a desconfiar de esa sensación de dominio.",
+      "edicion": "Corte breve. Terminar en la idea de creer que uno sabe.",
+      "busqueda": "resúmenes con inteligencia artificial",
+      "inicio": "01:18:58.261",
+      "fin": "01:19:23.831"
+    },
+    {
+      "id": "EDC-068",
+      "desde": 1444,
+      "hasta": 1458,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Para qué sirve LinkedIn si no te contratan ahí",
+      "descripcion": "Cuando alguien recibe tu nombre, ¿qué encuentra? Un candidato explica cómo cuida su perfil, su portafolio y GitHub para ese segundo vistazo.",
+      "edicion": "Contrastar el uso de LinkedIn como referencia con EDC-039.",
+      "busqueda": "perfil LinkedIn programador",
+      "inicio": "01:20:05.036",
+      "fin": "01:20:49.536"
+    },
+    {
+      "id": "EDC-069",
+      "desde": 1459,
+      "hasta": 1478,
+      "tema": "Producto",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Tu primer cliente puede vivir en tu casa",
+      "descripcion": "¿A quién le construyes algo si aún no tienes clientes? Una página para el negocio familiar o un itinerario para un viaje pueden ser el primer proyecto útil de tu portafolio.",
+      "edicion": "Usar dos ejemplos familiares y rematar con aprender a detectar problemas.",
+      "busqueda": "ideas proyectos portfolio",
+      "inicio": "01:20:49.536",
+      "fin": "01:21:49.926"
+    },
+    {
+      "id": "EDC-070",
+      "desde": 1479,
+      "hasta": 1486,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        9,
+        8
+      ],
+      "titulo": "El encargo que llegó por un amigo de secundaria",
+      "descripcion": "Un antiguo compañero que ni siquiera programa se acordó de él cuando alguien necesitó una solución. Bastó con que supiera a qué se dedicaba.",
+      "edicion": "Revisar la primera frase. Cerrar antes de que intervenga el moderador.",
+      "busqueda": "conseguir primer cliente",
+      "inicio": "01:21:49.926",
+      "fin": "01:22:22.276"
+    },
+    {
+      "id": "EDC-071",
+      "desde": 1491,
+      "hasta": 1511,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Contar lo que haces también se entrena",
+      "descripcion": "En un mercado lleno de candidatos, un programador propone empezar con cambios pequeños en la forma de presentarse y usar las primeras respuestas para seguir mejorando.",
+      "edicion": "Quitar la transición del moderador. Mostrar el ciclo de publicar, recibir respuesta y mejorar.",
+      "busqueda": "marca personal programador",
+      "inicio": "01:22:42.126",
+      "fin": "01:24:08.106"
+    },
+    {
+      "id": "EDC-072",
+      "desde": 1521,
+      "hasta": 1526,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        6,
+        6
+      ],
+      "titulo": "Un premio impreso en 3D y un problema de entrega",
+      "descripcion": "En mitad de un evento virtual aparecen premios físicos. El organizador improvisa una solución para quienes viven lejos.",
+      "edicion": "Confirmar que se ven las figuras y mantener el chiste del viaje.",
+      "busqueda": "impresión 3D figuras",
+      "inicio": "01:24:41.916",
+      "fin": "01:25:17.896"
+    },
+    {
+      "id": "EDC-073",
+      "desde": 1552,
+      "hasta": 1564,
+      "tema": "Empleo",
+      "nota": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "titulo": "¿Formarías a un junior si puedes contratar a un senior?",
+      "descripcion": "Antes la empresa invertía tiempo en capacitar a quien empezaba. Un participante explica por qué la presión por entregar más rápido cambia esa decisión.",
+      "edicion": "Mantener la pregunta como dilema y contrastar con la voz junior más adelante.",
+      "busqueda": "contratar programador junior",
+      "inicio": "01:27:19.716",
+      "fin": "01:28:07.156"
+    },
+    {
+      "id": "EDC-074",
+      "desde": 1564,
+      "hasta": 1579,
+      "tema": "Carrera",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Tengo trabajo y me preocupa dónde estaré en cinco años",
+      "descripcion": "Un programador admite su miedo a la reducción de puestos y explica qué parte del aprendizaje teme que se pierda en el camino.",
+      "edicion": "Es una preocupación personal. El corte anterior comparte una frase de transición.",
+      "busqueda": "IA reemplazará programadores",
+      "inicio": "01:28:02.996",
+      "fin": "01:28:56.216"
+    },
+    {
+      "id": "EDC-075",
+      "desde": 1580,
+      "hasta": 1590,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "¿Qué estudiar si elegir el lenguaje ya no basta?",
+      "descripcion": "La respuesta al miedo por el empleo cambia el foco hacia diseñar un producto, elegir herramientas y conseguir que una aplicación funcione de principio a fin.",
+      "edicion": "Empezar en el cambio de voz y recuperar la pregunta sobre juniors.",
+      "busqueda": "qué estudiar programación",
+      "inicio": "01:28:56.216",
+      "fin": "01:29:40.406"
+    },
+    {
+      "id": "EDC-076",
+      "desde": 1609,
+      "hasta": 1617,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "El problema del primer empleo empezó antes de la IA",
+      "descripcion": "Desde Europa, un desarrollador recuerda el auge de los bootcamps y el aumento de candidatos que ya veía antes de la llegada de los asistentes.",
+      "edicion": "Conservar el contexto geográfico y evitar convertir su cronología en dato global.",
+      "busqueda": "bootcamp programación empleo",
+      "inicio": "01:31:06.476",
+      "fin": "01:31:49.216"
+    },
+    {
+      "id": "EDC-077",
+      "desde": 1617,
+      "hasta": 1628,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Con un tutor disponible todo el día, ¿sube el listón?",
+      "descripcion": "Quien entrevista a juniors valora la capacidad de resolver problemas. Tener una IA para preguntar facilita aprender y también hace más difícil justificar lagunas básicas.",
+      "edicion": "Verificar el cambio de frase inicial y conservar el riesgo de delegarlo todo.",
+      "busqueda": "fundamentos programación junior",
+      "inicio": "01:31:44.926",
+      "fin": "01:32:31.846"
+    },
+    {
+      "id": "EDC-078",
+      "desde": 1631,
+      "hasta": 1639,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "¿Qué pasó después de la ola de contrataciones de la pandemia?",
+      "descripcion": "Un participante en Italia conecta las contrataciones aceleradas de la pandemia con la dificultad que ve hoy para entrar al sector tecnológico.",
+      "edicion": "Mantener la experiencia italiana y la distinción entre factores.",
+      "busqueda": "empleo tecnología después pandemia",
+      "inicio": "01:32:36.866",
+      "fin": "01:33:13.716"
+    },
+    {
+      "id": "EDC-079",
+      "desde": 1642,
+      "hasta": 1653,
+      "tema": "Cuba",
+      "nota": [
+        6,
+        8,
+        6,
+        6
+      ],
+      "titulo": "Lo que cuesta conseguir clientes freelance desde Cuba",
+      "descripcion": "Un desarrollador recuerda cómo era buscar clientes en la isla y qué combinación de referencias, currículo y práctica técnica cree que ayuda a entrar.",
+      "edicion": "Verificar la mención a LeetCode y dónde comienza la respuesta.",
+      "busqueda": "freelance Cuba",
+      "inicio": "01:33:18.756",
+      "fin": "01:34:07.676"
+    },
+    {
+      "id": "EDC-080",
+      "desde": 1654,
+      "hasta": 1665,
+      "tema": "Aprendizaje",
+      "nota": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "titulo": "¿Qué separa a un junior de un senior cuando ambos usan IA?",
+      "descripcion": "Si los dos pueden generar código que luce bien, la diferencia aparece al resolver un problema. Un entrevistador cuenta qué ha visto en juniors que progresan rápido.",
+      "edicion": "Abrir con la comparación y preservar el ejemplo de los candidatos.",
+      "busqueda": "junior vs senior programación",
+      "inicio": "01:34:07.676",
+      "fin": "01:34:52.496"
+    },
+    {
+      "id": "EDC-081",
+      "desde": 1676,
+      "hasta": 1686,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "En su empresa sí están contratando juniors",
+      "descripcion": "Desde Chile, un estudiante que ya trabaja explica qué perfiles busca su empresa y en qué decisiones todavía pesa la experiencia.",
+      "edicion": "Entrar en la respuesta del junior. Verificar cómo describe al senior.",
+      "busqueda": "empleo junior Chile",
+      "inicio": "01:35:27.506",
+      "fin": "01:36:18.176"
+    },
+    {
+      "id": "EDC-082",
+      "desde": 1688,
+      "hasta": 1697,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Lo que hizo para destacar antes de graduarse",
+      "descripcion": "Las certificaciones de su universidad y los hackathons le dieron algo concreto para mostrar mientras todavía estudiaba. Cuenta cómo empezó.",
+      "edicion": "Preservar el punto de vista del estudiante.",
+      "busqueda": "certificaciones programador junior",
+      "inicio": "01:36:18.796",
+      "fin": "01:37:09.726"
+    },
+    {
+      "id": "EDC-083",
+      "desde": 1698,
+      "hasta": 1711,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "El problema llega cuando toca explicar la solución",
+      "descripcion": "Hay juniors que pueden escribir código y se bloquean al hablar en una reunión. Un compañero propone practicar en equipo y conversar con gente en eventos.",
+      "edicion": "Abrir con la reunión. Verificar a quién menciona al final.",
+      "busqueda": "habilidades blandas programador",
+      "inicio": "01:37:09.726",
+      "fin": "01:38:06.126"
+    },
+    {
+      "id": "EDC-084",
+      "desde": 1715,
+      "hasta": 1724,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "La IA como profesor particular de programación",
+      "descripcion": "Dos preguntas tan simples como cómo hacerlo y cómo mejorarlo cambian la experiencia de aprender solo. Un estudiante explica cuándo recurre a ese tutor.",
+      "edicion": "Contrapunto a EDC-067. Cerrar antes del cambio de biografía.",
+      "busqueda": "tutor IA programación",
+      "inicio": "01:38:20.356",
+      "fin": "01:38:58.736"
+    },
+    {
+      "id": "EDC-085",
+      "desde": 1732,
+      "hasta": 1745,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Todavía vale decir que solo haces backend?",
+      "descripcion": "Un junior cuestiona encasillarse en un lenguaje cuando las herramientas permiten probar otras partes del proyecto. ¿Tú hasta dónde ampliarías tu perfil?",
+      "edicion": "Conservar la imitación de quien solo quiere trabajar con Python.",
+      "busqueda": "backend o full stack",
+      "inicio": "01:39:21.886",
+      "fin": "01:40:21.049"
+    },
+    {
+      "id": "EDC-086",
+      "desde": 1748,
+      "hasta": 1757,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        10,
+        9,
+        9
+      ],
+      "titulo": "Si la IA programa, ¿quién revisa la seguridad?",
+      "descripcion": "Una desarrolladora propone supervisar el proyecto completo, desde la arquitectura hasta los controles de seguridad. Delegar el código deja decisiones importantes en tus manos.",
+      "edicion": "Mantener la voz de la ponente y su ejemplo sobre seguridad.",
+      "busqueda": "seguridad código IA",
+      "inicio": "01:40:34.569",
+      "fin": "01:41:23.159"
+    },
+    {
+      "id": "EDC-087",
+      "desde": 1765,
+      "hasta": 1777,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Cuando hasta las ofertas junior parecen una trampa",
+      "descripcion": "Un recién graduado en Florida pidió ayuda tras encontrarse con ofertas sospechosas. Su amigo terminó estudiando junto a él mientras preparaban proyectos para enseñar.",
+      "edicion": "Contar la experiencia sin identificar posibles estafadores. Confirmar la universidad.",
+      "busqueda": "ofertas falsas de trabajo",
+      "inicio": "01:41:54.579",
+      "fin": "01:42:55.939"
+    },
+    {
+      "id": "EDC-088",
+      "desde": 1778,
+      "hasta": 1791,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Qué ocurre antes de que alguien lea tu currículo",
+      "descripcion": "Un desarrollador describe el filtrado por estudios y tecnologías que ha visto en procesos con muchos candidatos. ¿Tu currículo deja claro con qué has trabajado?",
+      "edicion": "Mostrar la selección de palabras clave como ejemplo, sin universalizar el orden.",
+      "busqueda": "filtros ATS currículum",
+      "inicio": "01:42:55.939",
+      "fin": "01:43:55.829"
+    },
+    {
+      "id": "EDC-089",
+      "desde": 1795,
+      "hasta": 1808,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        9,
+        9
+      ],
+      "titulo": "El error de mandar el mismo CV a todas las vacantes",
+      "descripcion": "La oferta ya indica qué experiencia busca la empresa. Un participante propone identificar esos requisitos y adaptar el currículo para que se vea dónde encajas.",
+      "edicion": "Visualizar una oferta junto a un CV y destacar requisitos que el candidato sí cumple.",
+      "busqueda": "adaptar CV a oferta",
+      "inicio": "01:44:14.079",
+      "fin": "01:45:27.029"
+    },
+    {
+      "id": "EDC-090",
+      "desde": 1817,
+      "hasta": 1829,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "titulo": "El portafolio de un junior que sigue buscando trabajo",
+      "descripcion": "Conseguir trabajo sin contactos le está costando. Mientras busca, un junior está construyendo una aplicación propia para dar más peso a su portafolio.",
+      "edicion": "Audio dudoso. Confirmar nombre y destino de la app. Cortar la referencia final si falta contexto.",
+      "busqueda": "proyectos junior GitHub",
+      "inicio": "01:46:10.319",
+      "fin": "01:47:37.649"
+    },
+    {
+      "id": "EDC-091",
+      "desde": 1830,
+      "hasta": 1840,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "¿Qué harías con el tiempo que te ahorra la IA?",
+      "descripcion": "El moderador propone automatizar tareas repetitivas y reinvertir ese tiempo en proyectos, formación y un perfil que se pueda enseñar.",
+      "edicion": "Cerrar con un ejemplo de uso del tiempo y acortar el inciso sobre el evento.",
+      "busqueda": "automatizar tareas con IA",
+      "inicio": "01:47:37.649",
+      "fin": "01:48:33.229"
+    },
+    {
+      "id": "EDC-092",
+      "desde": 1841,
+      "hasta": 1854,
+      "tema": "Aprendizaje",
+      "nota": [
+        9,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Si un agente hace las tareas junior, ¿cómo se forma un senior?",
+      "descripcion": "La pregunta pone en duda el primer peldaño de la carrera. Dariel explica por qué aprender arquitectura y desarrollar criterio empieza a pesar tanto como implementar tareas.",
+      "edicion": "Eliminar la asignación de turnos entre pregunta y respuesta. Confirmar términos técnicos.",
+      "busqueda": "agentes IA programadores junior",
+      "inicio": "01:48:33.229",
+      "fin": "01:50:05.819"
+    },
+    {
+      "id": "EDC-093",
+      "desde": 1855,
+      "hasta": 1864,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "El salto que ahora se le pide a un junior",
+      "descripcion": "Un título puede abrir la puerta, pero el reto es aprender a tomar decisiones. Dariel propone estudiar lo que se espera de un senior mientras la IA se ocupa de tareas repetitivas.",
+      "edicion": "Comprobar que el remate sobre saltarse una etapa se entiende completo.",
+      "busqueda": "pasar de junior a senior",
+      "inicio": "01:50:05.819",
+      "fin": "01:50:56.929"
+    },
+    {
+      "id": "EDC-094",
+      "desde": 1868,
+      "hasta": 1878,
+      "tema": "Aprendizaje",
+      "nota": [
+        9,
+        10,
+        10,
+        9
+      ],
+      "titulo": "Un buen senior no te daba la respuesta",
+      "descripcion": "Cuando llegaba con una duda, su mentor le devolvía un problema para que pensara. Hoy intenta recuperar esa misma dinámica al trabajar con IA.",
+      "edicion": "Empezar en el recuerdo del mentor y terminar en la metáfora del asistente.",
+      "busqueda": "mentoría programación IA",
+      "inicio": "01:51:08.209",
+      "fin": "01:52:16.109"
+    },
+    {
+      "id": "EDC-095",
+      "desde": 1882,
+      "hasta": 1892,
+      "tema": "Carrera",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Vuelve la parte de ingeniería que nadie quería hacer",
+      "descripcion": "Entender un problema, diseñar flujos y justificar decisiones. Un desarrollador cuenta por qué esas tareas aparecen cada vez más en los perfiles que busca su entorno.",
+      "edicion": "Preservar la opinión personal sobre quienes solo escriben código.",
+      "busqueda": "ingeniero de software habilidades",
+      "inicio": "01:52:40.699",
+      "fin": "01:53:48.109"
+    },
+    {
+      "id": "EDC-096",
+      "desde": 1900,
+      "hasta": 1913,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "De aprender un bucle a diseñar un sistema",
+      "descripcion": "Primero aprendes a escribir cada función. Después el reto es saber cómo encaja con todas las demás, incluso cuando un modelo fabrica algunas de las piezas.",
+      "edicion": "Acompañar el recorrido con un diagrama sencillo.",
+      "busqueda": "diseño de sistemas",
+      "inicio": "01:54:26.279",
+      "fin": "01:55:26.669"
+    },
+    {
+      "id": "EDC-097",
+      "desde": 1914,
+      "hasta": 1920,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Qué estudiar después de aprender la sintaxis",
+      "descripcion": "¿Cómo hablan el frontend y el backend? ¿Qué protocolo eliges y dónde puede fallar? Un desarrollador arma una ruta de estudio a partir de una aplicación completa.",
+      "edicion": "Conservar las preguntas concretas y cerrar en el despliegue.",
+      "busqueda": "arquitectura frontend backend",
+      "inicio": "01:55:26.669",
+      "fin": "01:55:56.459"
+    },
+    {
+      "id": "EDC-098",
+      "desde": 1921,
+      "hasta": 1926,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Vibe coding o desarrollo asistido, ¿quién lleva a quién?",
+      "descripcion": "En ambos casos una IA escribe código. Para este desarrollador, la diferencia aparece cuando la herramienta se desvía y alguien tiene que reconocerlo a tiempo.",
+      "edicion": "Confirmar el término en inglés antes de rotular.",
+      "busqueda": "vibe coding",
+      "inicio": "01:55:56.459",
+      "fin": "01:56:25.189"
+    },
+    {
+      "id": "EDC-099",
+      "desde": 1951,
+      "hasta": 1961,
+      "tema": "Cuba",
+      "nota": [
+        10,
+        10,
+        9,
+        9
+      ],
+      "titulo": "Programar en Cuba cuando se va la corriente",
+      "descripcion": "Elegir un equipo de bajo consumo y reunirse donde queda conexión son parte de la rutina que describe un desarrollador en Cuba. ¿Cómo proteges tu jornada de trabajo?",
+      "edicion": "Centrar el reel en electricidad y espacios compartidos. Verificar nombres de equipos.",
+      "busqueda": "apagones teletrabajo Cuba",
+      "inicio": "01:58:24.099",
+      "fin": "01:59:10.339"
+    },
+    {
+      "id": "EDC-100",
+      "desde": 1966,
+      "hasta": 1981,
+      "tema": "Cuba",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "El reto de pagar las herramientas de IA desde Cuba",
+      "descripcion": "Tener fondos y poder pagar una suscripción son problemas distintos. Dos participantes cuentan cómo lo viven al financiar sus propios proyectos.",
+      "edicion": "Identificar el patrocinador y tratarlo como experiencia durante el evento.",
+      "busqueda": "pagar herramientas IA Cuba",
+      "inicio": "01:59:24.339",
+      "fin": "02:00:22.849"
+    },
+    {
+      "id": "EDC-101",
+      "desde": 1982,
+      "hasta": 1992,
+      "tema": "Cuba",
+      "nota": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "titulo": "¿Pagarías un año si mañana puedes perder la cuenta?",
+      "descripcion": "Una verificación inesperada puede dejar a un desarrollador sin su herramienta de trabajo. El invitado explica por qué ese riesgo cambia cómo elige una suscripción.",
+      "edicion": "Mantenerlo como decisión del participante y verificar el servicio citado.",
+      "busqueda": "suscripción IA Cuba",
+      "inicio": "02:00:22.849",
+      "fin": "02:01:08.079"
+    },
+    {
+      "id": "EDC-102",
+      "desde": 2003,
+      "hasta": 2010,
+      "tema": "Cuba",
+      "nota": [
+        8,
+        9,
+        6,
+        8
+      ],
+      "titulo": "Dónde buscar coworking en La Habana",
+      "descripcion": "Para preparar la propia charla, Carlos buscó espacios desde los que pudiera conectarse. Comparte algunas opciones y pide referencias a quienes están en la ciudad.",
+      "edicion": "Confirmar cada local en audio y comprobar vigencia antes de publicarlo como guía.",
+      "busqueda": "coworking La Habana",
+      "inicio": "02:01:47.799",
+      "fin": "02:02:28.569"
+    },
+    {
+      "id": "EDC-103",
+      "desde": 2014,
+      "hasta": 2025,
+      "tema": "Producto",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Una app para encontrar dónde trabajar con internet en Cuba",
+      "descripcion": "La idea es que cada local indique conexión, condiciones y precio. El desarrollador ya empezó el proyecto y ofrece el código a quien quiera continuarlo.",
+      "edicion": "Conservar la invitación final. Confirmar Flutter y el nombre de la app.",
+      "busqueda": "coworking Cuba app",
+      "inicio": "02:02:41.919",
+      "fin": "02:03:23.359"
+    },
+    {
+      "id": "EDC-104",
+      "desde": 2051,
+      "hasta": 2070,
+      "tema": "Historias",
+      "nota": [
+        10,
+        9,
+        10,
+        9
+      ],
+      "titulo": "Emigró con el monitor a cuestas y la empresa le dio equipo",
+      "descripcion": "Consiguió empleo por LinkedIn desde Cuba y empacó hasta el monitor. Al preguntar cuándo debía llevarlo a la oficina se encontró con una sorpresa.",
+      "edicion": "Guardar la respuesta de la empresa y la pregunta final sobre el monitor.",
+      "busqueda": "trabajo en el extranjero",
+      "inicio": "02:05:09.789",
+      "fin": "02:06:15.189"
+    },
+    {
+      "id": "EDC-105",
+      "desde": 2076,
+      "hasta": 2098,
+      "tema": "Historias",
+      "nota": [
+        9,
+        9,
+        9,
+        10
+      ],
+      "titulo": "Su jefe lo vio programando tarde y le habló de horas extra",
+      "descripcion": "Estaba acostumbrado a quedarse programando por gusto. En Argentina, su jefe lo vio repetir la rutina y le explicó qué pasaba si seguía en la oficina después de hora.",
+      "edicion": "La pausa de sorpresa es el remate. Evitar cortar justo antes de la reacción.",
+      "busqueda": "horas extra programadores",
+      "inicio": "02:06:31.489",
+      "fin": "02:07:33.189"
+    },
+    {
+      "id": "EDC-106",
+      "desde": 2099,
+      "hasta": 2115,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Por qué un jefe puede querer que cierres la laptop",
+      "descripcion": "El equipo comenta la otra cara de quedarse programando tarde. Cuando las horas extra se acumulan, la empresa también tiene motivos para frenarlas.",
+      "edicion": "Vincular con la anécdota anterior y presentar el coste como experiencia concreta.",
+      "busqueda": "horas extra trabajo",
+      "inicio": "02:07:35.759",
+      "fin": "02:08:25.039"
+    },
+    {
+      "id": "EDC-107",
+      "desde": 2122,
+      "hasta": 2148,
+      "tema": "Historias",
+      "nota": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "titulo": "Formateó el servidor el primer día de trabajo",
+      "descripcion": "Escogió una computadora del laboratorio, empezó a configurarla y vio entrar a cinco personas de golpe. Acababan de caerse los servicios. Era su primer día de recién graduado.",
+      "edicion": "Es un servidor de desarrollo. El plano de la sala capta las risas. Cerrar en la broma del primer y último día.",
+      "busqueda": "borrar servidor por error",
+      "inicio": "02:08:44.159",
+      "fin": "02:09:58.929"
+    },
+    {
+      "id": "EDC-108",
+      "desde": 2157,
+      "hasta": 2178,
+      "tema": "Historias",
+      "nota": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "titulo": "El platanito que dejó perpleja a la oficina",
+      "descripcion": "Abrió su almuerzo en el trabajo y todos se quedaron mirando. Lo que para él era una comida normal en Cuba abrió un debate sobre cuándo se come la fruta.",
+      "edicion": "Sostener la reacción de los compañeros y el intercambio final.",
+      "busqueda": "plátano con arroz Cuba",
+      "inicio": "02:10:21.809",
+      "fin": "02:11:31.419"
+    },
+    {
+      "id": "EDC-109",
+      "desde": 2181,
+      "hasta": 2194,
+      "tema": "Historias",
+      "nota": [
+        8,
+        4,
+        6,
+        6
+      ],
+      "titulo": "La pregunta sobre las manzanas que no vio venir",
+      "descripcion": "Una conversación sobre fruta termina revelando cuántas costumbres damos por hechas cuando empezamos a trabajar con gente de otros países.",
+      "edicion": "Audio dudoso. Confirmar quién hace la pregunta y si se entiende el remate.",
+      "busqueda": "choque cultural cubanos",
+      "inicio": "02:11:36.219",
+      "fin": "02:12:21.569"
+    },
+    {
+      "id": "EDC-110",
+      "desde": 2200,
+      "hasta": 2217,
+      "tema": "Historias",
+      "nota": [
+        10,
+        9,
+        10,
+        9
+      ],
+      "titulo": "Recursos Humanos tuvo que pedirle que se fuera de vacaciones",
+      "descripcion": "Tenía un mes y medio acumulado. Cuando le pidieron que descansara, su primera preocupación fue cómo iba a pasar todo ese tiempo sin cobrar. Entonces llegó la respuesta.",
+      "edicion": "Conservar la sorpresa de que eran pagadas y el chiste del techo.",
+      "busqueda": "vacaciones pagadas",
+      "inicio": "02:12:36.319",
+      "fin": "02:13:53.659"
+    },
+    {
+      "id": "EDC-111",
+      "desde": 2233,
+      "hasta": 2243,
+      "tema": "Historias",
+      "nota": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "titulo": "Una semana probando todos los cafés de la oficina",
+      "descripcion": "En Montreal, un cubano encontró tantos tipos de café que decidió probarlos uno por uno. Una semana después, su estómago le pasó la cuenta.",
+      "edicion": "Recortar el saludo intermedio y dejar la reacción de la sala.",
+      "busqueda": "café oficina",
+      "inicio": "02:14:30.399",
+      "fin": "02:15:05.699"
+    },
+    {
+      "id": "EDC-112",
+      "desde": 2247,
+      "hasta": 2260,
+      "tema": "Historias",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Empezar a trabajar en Montreal a base de señas",
+      "descripcion": "Cuando le preguntaban algo en francés contestaba como podía. Un desarrollador cubano cuenta cómo empezó a entender el acento y a defenderse en el trabajo.",
+      "edicion": "Verificar el tono del comentario final y dejar que el invitado cierre.",
+      "busqueda": "trabajar Montreal francés",
+      "inicio": "02:15:15.659",
+      "fin": "02:15:53.169"
+    },
+    {
+      "id": "EDC-113",
+      "desde": 2264,
+      "hasta": 2286,
+      "tema": "Historias",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Su primer melocotón y una mentira para salir del paso",
+      "descripcion": "En su primer viaje fuera de Cuba encontró un melocotón en el comedor de la empresa. Nunca había visto uno. Cuando le preguntaron por qué se lo comía así, improvisó una tradición cubana.",
+      "edicion": "Guardar la respuesta de la mesa, la cáscara y la risa. La pausa mejora el remate.",
+      "busqueda": "choque cultural España Cuba",
+      "inicio": "02:16:00.609",
+      "fin": "02:17:11.449"
+    },
+    {
+      "id": "EDC-114",
+      "desde": 2314,
+      "hasta": 2328,
+      "tema": "Historias",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Qué fue más duro, irte o llegar?",
+      "descripcion": "Le preguntaron por el momento de emigrar y él corrigió la pregunta. El reto de verdad apareció después, entre otro idioma y nuevas costumbres.",
+      "edicion": "Mantener el diálogo que cambia el sentido de la pregunta.",
+      "busqueda": "emigrar de Cuba",
+      "inicio": "02:18:56.339",
+      "fin": "02:19:35.079"
+    },
+    {
+      "id": "EDC-115",
+      "desde": 2329,
+      "hasta": 2345,
+      "tema": "Historias",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Diez años en Italia y apenas unos colegas cubanos",
+      "descripcion": "Encontrar gente del mismo oficio también forma parte de empezar de cero. Un desarrollador cuenta cómo vivió la falta de red profesional al llegar a Italia.",
+      "edicion": "Confirmar el número de años y separar la experiencia personal del mercado italiano.",
+      "busqueda": "programadores en Italia",
+      "inicio": "02:19:35.079",
+      "fin": "02:20:40.788"
+    },
+    {
+      "id": "EDC-116",
+      "desde": 2362,
+      "hasta": 2376,
+      "tema": "Historias",
+      "nota": [
+        8,
+        8,
+        9,
+        9
+      ],
+      "titulo": "La presión de sentirte una carga al emigrar",
+      "descripcion": "Al llegar a México pudo quedarse con su hermano. Aun con esa ayuda y un perfil competitivo, la urgencia de conseguir trabajo se colaba en todo.",
+      "edicion": "Cuidar el tono del testimonio y cerrar antes de las postulaciones.",
+      "busqueda": "emigrar a México trabajo",
+      "inicio": "02:21:27.378",
+      "fin": "02:22:34.298"
+    },
+    {
+      "id": "EDC-117",
+      "desde": 2377,
+      "hasta": 2389,
+      "tema": "Empleo",
+      "nota": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "titulo": "Cien postulaciones y el empleo llegó por un grupo familiar",
+      "descripcion": "Probó aplicaciones, portales y puestos fuera de su profesión. La oportunidad terminó llegando por un anuncio que vio la pareja de su hermano en un grupo.",
+      "edicion": "El número es parte de su relato. Verificarlo y conservar la aparición del anuncio.",
+      "busqueda": "enviar currículum sin respuesta",
+      "inicio": "02:22:34.298",
+      "fin": "02:23:22.268"
+    },
+    {
+      "id": "EDC-118",
+      "desde": 2391,
+      "hasta": 2396,
+      "tema": "Historias",
+      "nota": [
+        9,
+        6,
+        8,
+        9
+      ],
+      "titulo": "Cuando acabas de llegar, hasta respirar cuesta",
+      "descripcion": "La urgencia de encontrar un sueldo en otro país cabe en una frase sobre lo rápido que se va el dinero. ¿Recuerdas tu primer mes fuera de casa?",
+      "edicion": "Apoyar la frase con el contexto de México y evitar atribuirla como cita literal.",
+      "busqueda": "costo de emigrar",
+      "inicio": "02:23:22.508",
+      "fin": "02:23:48.538"
+    },
+    {
+      "id": "EDC-119",
+      "desde": 2398,
+      "hasta": 2407,
+      "tema": "Historias",
+      "nota": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "titulo": "Familia lejos, frío y cuatro líneas de metro",
+      "descripcion": "Un cubano recién instalado en España recuerda tres cambios que lo descolocaron al salir de la isla, desde la distancia familiar hasta orientarse bajo tierra.",
+      "edicion": "Conservar el tono coloquial. Revisar el corte al pasar a la comida.",
+      "busqueda": "cubanos en España",
+      "inicio": "02:23:53.038",
+      "fin": "02:24:29.928"
+    },
+    {
+      "id": "EDC-120",
+      "desde": 2408,
+      "hasta": 2420,
+      "tema": "Historias",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Lo que extraña de Cuba cuando se sube al metro",
+      "descripcion": "En Cuba se paraba en una esquina y acababa conversando. En España se encuentra con todo el vagón mirando el móvil. Esa diferencia le pesa más de lo que imaginaba.",
+      "edicion": "Mantener la comparación desde su experiencia. Cerrar antes del cambio a empleo si conviene.",
+      "busqueda": "choque cultural España",
+      "inicio": "02:24:29.928",
+      "fin": "02:25:12.838"
+    },
+    {
+      "id": "EDC-121",
+      "desde": 2425,
+      "hasta": 2433,
+      "tema": "Historias",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Emigrar a España y tener que aprender a hablar más despacio",
+      "descripcion": "Los dos lados hablan español, pero sus compañeros le pedían que repitiera. Un desarrollador cuenta qué tuvo que ajustar en su forma de hablar en el trabajo.",
+      "edicion": "Dejar que la cadencia del ponente ilustre el punto.",
+      "busqueda": "acento cubano España",
+      "inicio": "02:25:30.348",
+      "fin": "02:26:07.458"
+    },
+    {
+      "id": "EDC-122",
+      "desde": 2435,
+      "hasta": 2445,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "El doctorado en Italia que quería cambiar por ingeniería",
+      "descripcion": "Se fue a estudiar y, una vez allí, se dio cuenta de que quería trabajar en software. Empezar a buscar empleo con un permiso de estudiante fue otra historia.",
+      "edicion": "Confirmar el área de estudios o dejarla fuera. Sigue en la próxima ficha.",
+      "busqueda": "doctorado en Italia",
+      "inicio": "02:26:07.798",
+      "fin": "02:26:47.558"
+    },
+    {
+      "id": "EDC-123",
+      "desde": 2447,
+      "hasta": 2461,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        10,
+        8,
+        10
+      ],
+      "titulo": "Pasó todas las entrevistas y el problema llegó con la oferta",
+      "descripcion": "Después de semanas de pruebas técnicas, apareció una pregunta que nadie le había hecho al principio. ¿Podía la empresa contratarlo con su situación migratoria en Italia?",
+      "edicion": "Conservar el desenlace en España y acortar los detalles de las rondas. Testimonio personal.",
+      "busqueda": "entrevista trabajo visado",
+      "inicio": "02:26:48.028",
+      "fin": "02:27:59.038"
+    },
+    {
+      "id": "EDC-124",
+      "desde": 2463,
+      "hasta": 2477,
+      "tema": "Historias",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Necesitas trabajo para el visado y papeles para el trabajo",
+      "descripcion": "Buscar empleo lejos de casa añade otra presión cuando tu situación migratoria depende de un empleador. Un programador explica cómo vivió ese círculo.",
+      "edicion": "Testimonio individual. Mantener la referencia al lugar donde le ocurrió.",
+      "busqueda": "visado trabajo programador",
+      "inicio": "02:28:00.878",
+      "fin": "02:29:02.428"
+    },
+    {
+      "id": "EDC-125",
+      "desde": 2479,
+      "hasta": 2490,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        9,
+        6,
+        9
+      ],
+      "titulo": "Dos rondas técnicas y una política de acceso a datos",
+      "descripcion": "Un candidato recuerda la entrevista en la que la dificultad apareció al decidir a qué datos podría acceder. Para él, la incertidumbre se extendía también al visado.",
+      "edicion": "Verificar el audio. Evitar atribuciones a empresas o conclusiones legales.",
+      "busqueda": "contratación internacional software",
+      "inicio": "02:29:03.218",
+      "fin": "02:29:54.118"
+    },
+    {
+      "id": "EDC-126",
+      "desde": 2496,
+      "hasta": 2506,
+      "tema": "Historias",
+      "nota": [
+        8,
+        6,
+        9,
+        8
+      ],
+      "titulo": "La parte de España que le recordó a Cuba",
+      "descripcion": "Otro participante responde al relato del metro con lo que vivió en Andalucía. Allí le bastaba con saludar para que alguien se detuviera a conversar.",
+      "edicion": "Emparejar con la historia del metro. Confirmar la referencia a Andalucía.",
+      "busqueda": "cubanos en Andalucía",
+      "inicio": "02:30:09.358",
+      "fin": "02:30:52.258"
+    },
+    {
+      "id": "EDC-127",
+      "desde": 2506,
+      "hasta": 2516,
+      "tema": "Empleo",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "La empresa te quiere para ayer y el permiso tarda",
+      "descripcion": "Un desarrollador cuenta qué les ocurrió a amigos cubanos que llegaron a Calabria a estudiar y después intentaron incorporarse a una empresa.",
+      "edicion": "Evitar plazos exactos sin comprobar. Conservar el contraste de tiempos.",
+      "busqueda": "estudiar y trabajar Italia",
+      "inicio": "02:30:48.058",
+      "fin": "02:31:21.218"
+    },
+    {
+      "id": "EDC-128",
+      "desde": 2517,
+      "hasta": 2530,
+      "tema": "Historias",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "El momento en que dice que es cubano en una entrevista",
+      "descripcion": "En Italia, un desarrollador notó que el tono de algunas entrevistas cambiaba cuando decía de dónde venía. Pregunta si alguien más ha vivido lo mismo.",
+      "edicion": "Evitar generalizar sobre nacionalidades. Mantener el matiz personal.",
+      "busqueda": "cubanos Italia trabajo",
+      "inicio": "02:31:21.218",
+      "fin": "02:32:03.448"
+    },
+    {
+      "id": "EDC-129",
+      "desde": 2546,
+      "hasta": 2559,
+      "tema": "Historias",
+      "nota": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "titulo": "Lo más duro de irse fue no poder volver",
+      "descripcion": "Después de dos experiencias migratorias y un doctorado a medias, un desarrollador habla de la familia que dejó en Cuba y de lo que significa no poder regresar.",
+      "edicion": "Conservar pausas y contexto. Evitar especular sobre el motivo personal.",
+      "busqueda": "emigrar Cuba familia",
+      "inicio": "02:33:03.698",
+      "fin": "02:34:01.478"
+    },
+    {
+      "id": "EDC-130",
+      "desde": 2560,
+      "hasta": 2568,
+      "tema": "Historias",
+      "nota": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "titulo": "¿Y si en España das tú los buenos días?",
+      "descripcion": "Otro cubano en España comparte cómo rompe el hielo con alguien que parece distante y por qué su experiencia cambió al empezar él la conversación.",
+      "edicion": "Valorar el remate político según el tono y mantener el diálogo con la opinión previa.",
+      "busqueda": "choque cultural España",
+      "inicio": "02:34:01.478",
+      "fin": "02:34:40.778"
+    },
+    {
+      "id": "EDC-131",
+      "desde": 2579,
+      "hasta": 2584,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "titulo": "La votación en vivo también puso a prueba la aplicación",
+      "descripcion": "La sala intenta arrastrar las herramientas a la clasificación y descubre quién tiene el control para avanzar. Llega la broma sobre cómo se programó la web.",
+      "edicion": "Revisar el chiste de vibe coding y qué se ve al cambiar de modelo.",
+      "busqueda": "tier list programación",
+      "inicio": "02:35:31.408",
+      "fin": "02:36:27.258"
+    },
+    {
+      "id": "EDC-132",
+      "desde": 2596,
+      "hasta": 2611,
+      "tema": "Herramientas",
+      "nota": [
+        8,
+        6,
+        6,
+        9
+      ],
+      "titulo": "Lo que esperaba de Antigravity y lo que se encontró",
+      "descripcion": "La votación se convierte en una discusión sobre precio, modelos y cuánto influye la herramienta que los rodea en el resultado final.",
+      "edicion": "Audio dudoso. Confirmar los modelos y la atribución de las críticas antes de rotular.",
+      "busqueda": "Google Antigravity",
+      "inicio": "02:37:43.758",
+      "fin": "02:38:51.968"
+    },
+    {
+      "id": "EDC-133",
+      "desde": 2614,
+      "hasta": 2622,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "¿Cuánto pesa la memoria al elegir un agente?",
+      "descripcion": "Al comparar herramientas, la conversación pasa de cuánto permiten personalizar a qué ocurre con el contexto cuando se cierra una sesión.",
+      "edicion": "Apoyar nombres con el tablero de Pi y OpenCode. Revisar la transición.",
+      "busqueda": "OpenCode memoria",
+      "inicio": "02:39:00.638",
+      "fin": "02:39:43.378"
+    },
+    {
+      "id": "EDC-134",
+      "desde": 2630,
+      "hasta": 2643,
+      "tema": "Herramientas",
+      "nota": [
+        8,
+        6,
+        4,
+        8
+      ],
+      "titulo": "De la programación competitiva al debate sobre Devin",
+      "descripcion": "Una votación dividida da pie a una anécdota sobre un campeón de programación competitiva y su relación con la IA.",
+      "edicion": "Audio dudoso. Verificar identidad, cargo y empresa antes de usar la anécdota.",
+      "busqueda": "Devin programación competitiva",
+      "inicio": "02:40:23.918",
+      "fin": "02:41:27.398"
+    },
+    {
+      "id": "EDC-135",
+      "desde": 2648,
+      "hasta": 2659,
+      "tema": "Herramientas",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Programar en la nube con una conexión lenta",
+      "descripcion": "Después de probar una cuenta de Devin, Carlos explica por qué poder continuar una sesión en una máquina remota le importa tanto como la velocidad del modelo.",
+      "edicion": "Identificar la cuenta de prueba y evitar presentar el precio como tarifa vigente.",
+      "busqueda": "Devin cloud development",
+      "inicio": "02:41:41.828",
+      "fin": "02:42:23.468"
+    },
+    {
+      "id": "EDC-136",
+      "desde": 2659,
+      "hasta": 2668,
+      "tema": "Herramientas",
+      "nota": [
+        6,
+        8,
+        6,
+        8
+      ],
+      "titulo": "¿Qué ganas al cambiar de modelo dentro del mismo entorno?",
+      "descripcion": "La posibilidad de alternar entre modelos sin cambiar de herramienta pesa en la evaluación de Devin. Carlos explica qué le resultó útil de su prueba.",
+      "edicion": "Comprobar qué plan probó antes de hacer comparaciones de precio.",
+      "busqueda": "Devin modelos IA",
+      "inicio": "02:42:18.638",
+      "fin": "02:43:05.728"
+    },
+    {
+      "id": "EDC-137",
+      "desde": 2670,
+      "hasta": 2683,
+      "tema": "Herramientas",
+      "nota": [
+        10,
+        8,
+        10,
+        10
+      ],
+      "titulo": "Claude Code arriba y Copilot al fondo de la tabla",
+      "descripcion": "La sala ordenó sus herramientas de programación con IA. Claude Code quedó solo en S. Codex, Antigravity y OpenCode compartieron la A. ¿Qué moverías tú?",
+      "edicion": "La tabla final está visible en 2678. Diferenciar el voto del grupo de la opinión del moderador.",
+      "busqueda": "Claude Code vs Codex",
+      "inicio": "02:43:06.108",
+      "fin": "02:44:16.298"
+    },
+    {
+      "id": "EDC-138",
+      "desde": 2685,
+      "hasta": 2696,
+      "tema": "Herramientas",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Le hizo una pregunta a Copilot y empezó a cambiar código",
+      "descripcion": "Solo quería consultar algo en el editor. Un participante recuerda su sorpresa al ver cambios y otro explica qué usa dentro de Visual Studio.",
+      "edicion": "Verificar el modo Ask y la versión de la herramienta. Es una anécdota del usuario.",
+      "busqueda": "GitHub Copilot Ask",
+      "inicio": "02:44:17.218",
+      "fin": "02:44:58.598"
+    },
+    {
+      "id": "EDC-139",
+      "desde": 2712,
+      "hasta": 2715,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        9,
+        9
+      ],
+      "titulo": "Frontend, backend o full stack, ¿qué eligió la sala?",
+      "descripcion": "En la primera ronda de la encuesta, full stack se llevó 6 de 14 votos y frontend y backend empataron con 4 cada uno. ¿En qué grupo estás tú?",
+      "edicion": "Resultado comprobado en pantalla en 2713. Abrir con la pregunta y dar tiempo para elegir.",
+      "busqueda": "frontend backend full stack",
+      "inicio": "02:46:48.428",
+      "fin": "02:47:14.088"
+    },
+    {
+      "id": "EDC-140",
+      "desde": 2715,
+      "hasta": 2718,
+      "tema": "Herramientas",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "TypeScript ganó la votación de lenguajes",
+      "descripcion": "De 18 votos, TypeScript recibió 7 y Java se quedó con 3. Así votó el encuentro cuando tocó elegir un lenguaje favorito. ¿Cuál habría sido el tuyo?",
+      "edicion": "Resultado comprobado en 2715. Mostrar todas las opciones y acotar la muestra a la sala.",
+      "busqueda": "TypeScript vs JavaScript",
+      "inicio": "02:47:08.568",
+      "fin": "02:47:30.108"
+    },
+    {
+      "id": "EDC-141",
+      "desde": 2719,
+      "hasta": 2731,
+      "tema": "Herramientas",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "macOS, Linux o Windows, ¿con qué programas?",
+      "descripcion": "En esta sala, macOS sacó 8 votos, Linux 6 y Windows 5. El debate sobre lo que usa cada uno empezó en cuanto apareció la gráfica.",
+      "edicion": "Resultado comprobado en 2725. El SRT entra en bucle. Reconstruir el diálogo desde el audio.",
+      "busqueda": "Linux vs Windows programar",
+      "inicio": "02:47:30.108",
+      "fin": "02:48:25.448"
+    },
+    {
+      "id": "EDC-142",
+      "desde": 2733,
+      "hasta": 2740,
+      "tema": "Historias",
+      "nota": [
+        8,
+        6,
+        6,
+        9
+      ],
+      "titulo": "Usar Windows porque te toca en el trabajo",
+      "descripcion": "Después de las bromas sobre sistemas operativos, un participante sale en defensa de quienes usan el equipo que exige su empresa.",
+      "edicion": "Revisión del audio necesaria. Quedarse con el intercambio previo al ruido.",
+      "busqueda": "Windows vs Linux",
+      "inicio": "02:48:26.978",
+      "fin": "02:49:10.458"
+    },
+    {
+      "id": "EDC-143",
+      "desde": 2743,
+      "hasta": 2751,
+      "tema": "Herramientas",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "El editor que ganó con 13 de 19 votos",
+      "descripcion": "VS Code se impuso en la encuesta del encuentro. Cursor se quedó sin votos y hubo quien eligió Vim, JetBrains o Zed. ¿Con qué editor te quedarías?",
+      "edicion": "Resultado comprobado en 2745. SRT defectuoso. Basar el corte en el gráfico y revisar el audio.",
+      "busqueda": "VS Code vs Cursor",
+      "inicio": "02:49:28.078",
+      "fin": "02:49:36.938"
+    },
+    {
+      "id": "EDC-144",
+      "desde": 2752,
+      "hasta": 2756,
+      "tema": "Herramientas",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "¿Un editor de video abierto que puedas controlar con IA?",
+      "descripcion": "En mitad de la votación surge una recomendación para creadores de contenido. Una alternativa a CapCut con integración para asistentes de IA.",
+      "edicion": "La segunda transcripción recuperó la referencia a MCP. Escuchar desde 02:49:37 y confirmar el nombre del editor.",
+      "busqueda": "alternativa CapCut open source MCP",
+      "inicio": "02:49:36.938",
+      "fin": "02:50:26.238"
+    },
+    {
+      "id": "EDC-145",
+      "desde": 2757,
+      "hasta": 2762,
+      "tema": "Empleo",
+      "nota": [
+        10,
+        8,
+        10,
+        10
+      ],
+      "titulo": "Veinte votos y nadie eligió ir a la oficina",
+      "descripcion": "La sala se dividió exactamente por la mitad entre trabajo remoto e híbrido. ¿Qué tendría que ofrecerte una oficina para que la eligieras todos los días?",
+      "edicion": "Resultado comprobado en pantalla en 2756 y 2761. Aclarar que es una encuesta del encuentro.",
+      "busqueda": "trabajo remoto o híbrido",
+      "inicio": "02:50:26.238",
+      "fin": "02:50:52.398"
+    },
+    {
+      "id": "EDC-146",
+      "desde": 2762,
+      "hasta": 2766,
+      "tema": "Comunidad",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "¿Programas mejor por la mañana o de madrugada?",
+      "descripcion": "La mañana ganó con 11 de 19 votos. Cinco prefirieron la madrugada y el moderador también se apunta a ese equipo. ¿A qué hora te concentras tú?",
+      "edicion": "Resultado comprobado en 2763. Conservar la reacción al horario español.",
+      "busqueda": "mejor hora programar",
+      "inicio": "02:50:47.468",
+      "fin": "02:51:10.078"
+    },
+    {
+      "id": "EDC-147",
+      "desde": 2769,
+      "hasta": 2781,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "titulo": "El pulóver de México y un ganador que repite",
+      "descripcion": "Un recuerdo de una conferencia en México entra en la ruleta. Cuando vuelve a salir alguien que ya ganó, la sala no tarda en bromear.",
+      "edicion": "Comprobar la prenda en pantalla y cortar identificadores de participantes.",
+      "busqueda": "JSConf México",
+      "inicio": "02:51:16.078",
+      "fin": "02:52:28.608"
+    },
+    {
+      "id": "EDC-148",
+      "desde": 2799,
+      "hasta": 2805,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        4,
+        6,
+        6
+      ],
+      "titulo": "Una empresa cubana de seguridad se suma al encuentro",
+      "descripcion": "Entre los últimos premios aparecen herramientas para revisar la seguridad de proyectos de software, aportadas por un equipo de cubanos.",
+      "edicion": "Verificar nombre del patrocinador y qué se sorteó. Tratar como recuerdo del evento.",
+      "busqueda": "ciberseguridad Cuba",
+      "inicio": "02:53:55.958",
+      "fin": "02:54:25.518"
+    },
+    {
+      "id": "EDC-149",
+      "desde": 2812,
+      "hasta": 2833,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        6,
+        8,
+        6
+      ],
+      "titulo": "Lo que hizo posible emitir en dos redes desde Cuba",
+      "descripcion": "Detrás del directo hay un local prestado, conexión y varias empresas de la comunidad. Carlos cierra la ronda de premios contando qué aportó cada una.",
+      "edicion": "Priorizar la conexión del local. Verificar marcas en los artes del encuentro.",
+      "busqueda": "streaming desde Cuba",
+      "inicio": "02:55:03.518",
+      "fin": "02:56:30.278"
+    },
+    {
+      "id": "EDC-150",
+      "desde": 2851,
+      "hasta": 2860,
+      "tema": "Producto",
+      "nota": [
+        10,
+        9,
+        9,
+        9
+      ],
+      "titulo": "¿Preguntas con qué herramientas hicieron tu sofá?",
+      "descripcion": "La discusión sobre calidad del software acaba en un sofá. Al cliente le importa que aguante cuando se siente. ¿En qué momento empieza a importarle cómo lo construiste?",
+      "edicion": "Mantener la pregunta original y la prueba de resistencia del sofá. La réplica está en EDC-153.",
+      "busqueda": "calidad de software",
+      "inicio": "02:58:04.018",
+      "fin": "02:58:54.398"
+    },
+    {
+      "id": "EDC-151",
+      "desde": 2868,
+      "hasta": 2883,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Los tests pasaron. ¿Puedes explicar la funcionalidad?",
+      "descripcion": "En una reunión te preguntan cómo funciona lo que acabas de entregar. ¿Te bastaría con responder que lo generó la IA y pasó las pruebas?",
+      "edicion": "Retomar el ejemplo de la reunión y revisar los términos sobre reglas del proyecto.",
+      "busqueda": "revisión código generado",
+      "inicio": "02:59:40.388",
+      "fin": "03:00:47.297"
+    },
+    {
+      "id": "EDC-152",
+      "desde": 2894,
+      "hasta": 2903,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        8,
+        6,
+        8
+      ],
+      "titulo": "¿El lenguaje cambia cuánto puedes delegar a la IA?",
+      "descripcion": "Un desarrollador compara las tareas habituales de frontend con problemas donde importa el rendimiento y hace falta aportar documentación especializada.",
+      "edicion": "Comprobar los nombres de los lenguajes y preservar su opinión personal.",
+      "busqueda": "IA programación Rust",
+      "inicio": "03:01:34.877",
+      "fin": "03:02:08.827"
+    },
+    {
+      "id": "EDC-153",
+      "desde": 2907,
+      "hasta": 2920,
+      "tema": "Producto",
+      "nota": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "titulo": "Al sofá le faltaba alguien intentando romperlo",
+      "descripcion": "A la metáfora del mueble le llega una réplica. En software también hay alguien afuera con un martillo, y la seguridad forma parte de la calidad.",
+      "edicion": "Abrir con el sofá de EDC-150 como contexto opcional. Verificar el cambio de voz.",
+      "busqueda": "seguridad aplicaciones IA",
+      "inicio": "03:02:19.477",
+      "fin": "03:03:16.517"
+    },
+    {
+      "id": "EDC-154",
+      "desde": 2921,
+      "hasta": 2929,
+      "tema": "Producto",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Un sofá bonito que se rompe al sentarse dos personas",
+      "descripcion": "Que una interfaz se vea bien dice poco de cómo se siente usarla o de cuánta carga aguanta. La sala lleva la analogía del mueble un paso más lejos.",
+      "edicion": "Separar comodidad y capacidad con dos apoyos visuales.",
+      "busqueda": "usabilidad software",
+      "inicio": "03:03:16.517",
+      "fin": "03:03:53.197"
+    },
+    {
+      "id": "EDC-155",
+      "desde": 2930,
+      "hasta": 2941,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        9,
+        9,
+        10
+      ],
+      "titulo": "Cuando falla el sistema, ¿de quién es la culpa?",
+      "descripcion": "Una landing sencilla y un servicio del que dependen clientes tienen consecuencias muy distintas si fallan. ¿Qué responsabilidad estás dispuesto a delegar en la IA?",
+      "edicion": "Cerrar con la pregunta de responsabilidad. Conservar la distinción de contextos.",
+      "busqueda": "responsabilidad código IA",
+      "inicio": "03:03:53.197",
+      "fin": "03:04:42.507"
+    },
+    {
+      "id": "EDC-156",
+      "desde": 2942,
+      "hasta": 2955,
+      "tema": "IA y código",
+      "nota": [
+        10,
+        9,
+        9,
+        10
+      ],
+      "titulo": "¿Leer código ya es perder el tiempo de la empresa?",
+      "descripcion": "Un desarrollador defiende una postura incómoda. Prefiere dedicar su tiempo a construir controles y pruebas automáticas para poder entregar a gran velocidad. ¿Qué revisarías tú?",
+      "edicion": "Mantener juntos provocación y controles. Verificar la cifra de entregas antes de incluirla.",
+      "busqueda": "code review inteligencia artificial",
+      "inicio": "03:04:42.507",
+      "fin": "03:06:09.717"
+    },
+    {
+      "id": "EDC-157",
+      "desde": 2955,
+      "hasta": 2962,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        8,
+        6,
+        9
+      ],
+      "titulo": "¿Cuánto de tu velocidad depende del sistema de pruebas?",
+      "descripcion": "Para un participante, el ritmo de sus competidores obliga a diseñar un entorno donde los agentes puedan trabajar con límites. Ahí concentra su esfuerzo.",
+      "edicion": "Revisar referencias confusas a terceros. Se puede unir con el corte anterior.",
+      "busqueda": "agentes programación testing",
+      "inicio": "03:06:03.037",
+      "fin": "03:06:45.077"
+    },
+    {
+      "id": "EDC-158",
+      "desde": 2963,
+      "hasta": 2970,
+      "tema": "Herramientas",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Lleva meses sin abrir Visual Studio Code",
+      "descripcion": "Un desarrollador describe cuánto se ha desplazado su trabajo fuera del editor y qué procesos de datos ahora resuelve con IA.",
+      "edicion": "Confirmar la fecha y la anécdota del bloc de notas. Mantener la estimación personal.",
+      "busqueda": "programar sin IDE",
+      "inicio": "03:06:45.077",
+      "fin": "03:07:23.277"
+    },
+    {
+      "id": "EDC-159",
+      "desde": 2971,
+      "hasta": 2976,
+      "tema": "Producto",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "El cliente no quería leer el PDF. Le mandó un video",
+      "descripcion": "Cuando revisar un documento se volvió una barrera, cambió el formato. Un video corto le permite al cliente señalar qué le gusta y qué necesita cambiar.",
+      "edicion": "Mostrar cómo pasa del documento al comentario. Verificar el nombre de la plataforma.",
+      "busqueda": "vídeo explicativo IA",
+      "inicio": "03:07:23.277",
+      "fin": "03:07:41.827"
+    },
+    {
+      "id": "EDC-160",
+      "desde": 2977,
+      "hasta": 2993,
+      "tema": "Agentes",
+      "nota": [
+        10,
+        10,
+        8,
+        10
+      ],
+      "titulo": "Hizo un juego desde el móvil porque dejó la laptop en casa",
+      "descripcion": "De viaje en Cuba se propuso terminar un juego de misterio solo con el teléfono. Cuenta cómo conectó herramientas para generar las voces y las imágenes.",
+      "edicion": "Verificar el nombre del juego y los conectores. Adelantar la pregunta del teléfono y acortar el preámbulo.",
+      "busqueda": "crear juegos con IA móvil",
+      "inicio": "03:07:41.827",
+      "fin": "03:09:10.607"
+    },
+    {
+      "id": "EDC-161",
+      "desde": 2997,
+      "hasta": 3007,
+      "tema": "Historias",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "El juego de piratas que nació de un recuerdo de infancia",
+      "descripcion": "Carlos recuerda el juego de barcos que disfrutaba de niño y cuenta qué quiso rescatar de aquellas mecánicas al construir su propio proyecto con Rust y Godot.",
+      "edicion": "Verificar el nombre del proyecto. Mantener el recuerdo y la elección técnica.",
+      "busqueda": "Rust Godot",
+      "inicio": "03:09:26.687",
+      "fin": "03:10:21.167"
+    },
+    {
+      "id": "EDC-162",
+      "desde": 3008,
+      "hasta": 3016,
+      "tema": "Producto",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Lo que cambia entre un juego personal y el software de un cliente",
+      "descripcion": "Probar sobre la marcha funcionó para un proyecto propio. En un equipo también hay que entender la historia de usuario, decidir qué probar y responder por lo que se despliega.",
+      "edicion": "Introducir el ejemplo del juego como contexto. Cerrar en la responsabilidad de entrega.",
+      "busqueda": "desarrollo software en equipo",
+      "inicio": "03:10:21.167",
+      "fin": "03:10:53.437"
+    },
+    {
+      "id": "EDC-163",
+      "desde": 3017,
+      "hasta": 3023,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "¿A quién le das el crédito si Claude hizo el juego?",
+      "descripcion": "Para un experimento desde el móvil, el autor decidió que la lista de colaboradores debía reflejar quién generó el código. ¿Tú cómo firmarías ese repositorio?",
+      "edicion": "Verificar en audio cómo se atribuyó el trabajo. Es una decisión ética personal.",
+      "busqueda": "Claude coautor GitHub",
+      "inicio": "03:10:53.437",
+      "fin": "03:11:18.767"
+    },
+    {
+      "id": "EDC-164",
+      "desde": 3024,
+      "hasta": 3030,
+      "tema": "Producto",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "¿Qué pasa si dos mil alumnos abren tu curso a la vez?",
+      "descripcion": "Una plataforma de cursos obliga a decidir dónde alojar el video y cómo responder a conexiones simultáneas. El ejemplo cambia la escala del debate sobre vibe coding.",
+      "edicion": "Presentar la concurrencia como escenario hipotético. Confirmar el nombre si se menciona.",
+      "busqueda": "escalar plataforma cursos",
+      "inicio": "03:11:18.767",
+      "fin": "03:11:45.327"
+    },
+    {
+      "id": "EDC-165",
+      "desde": 3033,
+      "hasta": 3045,
+      "tema": "IA y código",
+      "nota": [
+        10,
+        9,
+        9,
+        10
+      ],
+      "titulo": "La IA creó un archivo de 4.000 líneas y luego necesitó ayuda para leerlo",
+      "descripcion": "Con cada funcionalidad creció el mismo archivo. Cuando nadie paró a refactorizar, el agente empezó a generar scripts para entender lo que había escrito.",
+      "edicion": "Mantener la secuencia de causa y efecto y verificar el tamaño del ejemplo.",
+      "busqueda": "refactorizar código IA",
+      "inicio": "03:11:53.327",
+      "fin": "03:13:18.017"
+    },
+    {
+      "id": "EDC-166",
+      "desde": 3046,
+      "hasta": 3055,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "El límite que obliga al agente a refactorizar",
+      "descripcion": "Una regla automática marca cuándo un fichero ha crecido demasiado. El agente recibe una señal concreta y el equipo decide cómo repartir el código.",
+      "edicion": "Confirmar el umbral y la herramienta. Es la regla de ese proyecto.",
+      "busqueda": "reglas agentes código",
+      "inicio": "03:13:18.017",
+      "fin": "03:14:13.697"
+    },
+    {
+      "id": "EDC-167",
+      "desde": 3056,
+      "hasta": 3063,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        9,
+        9
+      ],
+      "titulo": "¿Quién se acuerda del parche que dejó la IA?",
+      "descripcion": "Cuando haces un arreglo urgente sabes qué queda pendiente. Un desarrollador explica por qué pierde esa pista cuando el arreglo lo hizo un agente.",
+      "edicion": "Dejar el ejemplo del hotfix como cierre.",
+      "busqueda": "deuda técnica IA",
+      "inicio": "03:14:13.697",
+      "fin": "03:14:58.387"
+    },
+    {
+      "id": "EDC-168",
+      "desde": 3064,
+      "hasta": 3077,
+      "tema": "Agentes",
+      "nota": [
+        9,
+        10,
+        9,
+        9
+      ],
+      "titulo": "Instalar 99 skills no te da un desarrollador senior",
+      "descripcion": "Las instrucciones de otro repositorio reflejan sus requisitos y su forma de desplegar. Un desarrollador explica cómo adapta las que le sirven y cuándo da libertad al agente.",
+      "edicion": "Usar la cifra como recurso retórico del ponente. Conservar el consejo de adaptación.",
+      "busqueda": "Claude Code skills",
+      "inicio": "03:14:58.387",
+      "fin": "03:16:25.077"
+    },
+    {
+      "id": "EDC-169",
+      "desde": 3084,
+      "hasta": 3093,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Antes de generar archivos, decide dónde van",
+      "descripcion": "Una propuesta para evitar que el siguiente compañero se pierda en el repositorio. Definir la estructura del proyecto y dejar al asistente construir dentro de ella.",
+      "edicion": "Mostrar una estructura de carpetas y conservar la referencia al siguiente desarrollador.",
+      "busqueda": "estructura proyecto IA",
+      "inicio": "03:16:50.147",
+      "fin": "03:17:31.697"
+    },
+    {
+      "id": "EDC-170",
+      "desde": 3094,
+      "hasta": 3102,
+      "tema": "IA y código",
+      "nota": [
+        10,
+        10,
+        9,
+        10
+      ],
+      "titulo": "La IA escribió el código y también el examen",
+      "descripcion": "Si un modelo genera tanto la implementación como las pruebas, un error puede aparecer en los dos sitios y pasar en verde. ¿Qué usarías para comprobar el requisito original?",
+      "edicion": "Retener el matiz sobre instrucciones y necesidades. Evitar sugerir que siempre ocurre.",
+      "busqueda": "tests generados por IA",
+      "inicio": "03:17:31.697",
+      "fin": "03:18:12.797"
+    },
+    {
+      "id": "EDC-171",
+      "desde": 3103,
+      "hasta": 3110,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Una carpeta equivocada se convierte en una regla nueva",
+      "descripcion": "El agente guardaba archivos compartidos dentro de componentes. Corregir la ubicación reveló qué instrucción faltaba en el proyecto.",
+      "edicion": "Confirmar la dirección exacta del movimiento de archivos y distinguir las dos voces.",
+      "busqueda": "reglas Claude Code",
+      "inicio": "03:18:12.797",
+      "fin": "03:18:44.957"
+    },
+    {
+      "id": "EDC-172",
+      "desde": 3111,
+      "hasta": 3119,
+      "tema": "Agentes",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Cuatro agentes y un archivo de memoria",
+      "descripcion": "Un desarrollador reparte funciones como en un equipo de software y mantiene una memoria de los cambios. Así intenta evitar que un solo agente cargue con todo.",
+      "edicion": "Verificar las siglas de la metodología antes de usarlas en pantalla.",
+      "busqueda": "multi agente IA memoria",
+      "inicio": "03:18:44.957",
+      "fin": "03:19:22.847"
+    },
+    {
+      "id": "EDC-173",
+      "desde": 3121,
+      "hasta": 3134,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Programar para un Kindle cambia las reglas",
+      "descripcion": "Un ingeniero de Amazon describe lo que implica construir software para un dispositivo con recursos limitados y compartir componentes entre aplicaciones muy distintas.",
+      "edicion": "Conservar el contexto del dispositivo y confirmar los productos nombrados.",
+      "busqueda": "desarrollo Kindle",
+      "inicio": "03:19:28.867",
+      "fin": "03:20:16.851"
+    },
+    {
+      "id": "EDC-174",
+      "desde": 3135,
+      "hasta": 3150,
+      "tema": "Ingeniería",
+      "nota": [
+        10,
+        10,
+        8,
+        9
+      ],
+      "titulo": "El fallo que tardó meses en verse en un Kindle",
+      "descripcion": "Las clases, las interfaces y las pruebas se veían bien. En una pantalla de tinta electrónica, perder rendimiento en cada actualización terminó haciendo visible el problema.",
+      "edicion": "Atribuirlo al testimonio del ingeniero. Verificar el plazo y la descripción del refresco de pantalla.",
+      "busqueda": "rendimiento Kindle tinta electrónica",
+      "inicio": "03:20:16.851",
+      "fin": "03:21:21.011"
+    },
+    {
+      "id": "EDC-175",
+      "desde": 3151,
+      "hasta": 3163,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Cuando TypeScript carga con demasiado trabajo",
+      "descripcion": "Un ingeniero cuenta por qué trasladaron parte del trabajo de un componente visual a código nativo después de detectar problemas de rendimiento.",
+      "edicion": "Audio dudoso en nombres internos. Usar solo el ejemplo técnico que quede claro.",
+      "busqueda": "React Native rendimiento",
+      "inicio": "03:21:21.011",
+      "fin": "03:22:12.971"
+    },
+    {
+      "id": "EDC-176",
+      "desde": 3164,
+      "hasta": 3178,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Qué le pide al modelo alguien que conoce el hardware",
+      "descripcion": "Saber qué parte de la interfaz cuesta más permite pedir un cambio concreto en el patrón de renderizado. Así explica un ingeniero cómo mejora sus instrucciones.",
+      "edicion": "Aterrizar la teoría con el ejemplo de TypeScript del tramo anterior.",
+      "busqueda": "optimizar renderizado IA",
+      "inicio": "03:22:12.971",
+      "fin": "03:23:16.011"
+    },
+    {
+      "id": "EDC-177",
+      "desde": 3179,
+      "hasta": 3189,
+      "tema": "Agentes",
+      "nota": [
+        9,
+        10,
+        9,
+        10
+      ],
+      "titulo": "¿Cuándo va a dejar Claude de darme la razón?",
+      "descripcion": "El agente recorrió el arreglo entero. Bastó una pregunta sobre otra estructura de datos para que admitiera el problema. La respuesta en inglés ya se había vuelto demasiado familiar.",
+      "edicion": "Conservar la imitación de la respuesta en inglés y confirmar el nombre de la estructura.",
+      "busqueda": "Claude sycophancy",
+      "inicio": "03:23:16.011",
+      "fin": "03:23:58.041"
+    },
+    {
+      "id": "EDC-178",
+      "desde": 3190,
+      "hasta": 3195,
+      "tema": "Aprendizaje",
+      "nota": [
+        9,
+        9,
+        9,
+        10
+      ],
+      "titulo": "¿Tu solución funciona para mil usuarios o para dos millones?",
+      "descripcion": "Entender estructuras de datos cambia las preguntas que puedes hacerle a una IA. Un desarrollador explica por qué la escala sigue siendo una buena prueba de criterio.",
+      "edicion": "Cifras ilustrativas del participante. Cerrar en cómo detectar una mala elección.",
+      "busqueda": "estructuras de datos escalabilidad",
+      "inicio": "03:23:58.041",
+      "fin": "03:24:25.751"
+    },
+    {
+      "id": "EDC-179",
+      "desde": 3196,
+      "hasta": 3211,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Fue a leer Node.js para corregir lo que generó la IA",
+      "descripcion": "Cuando una operación de archivos amenazó con bloquear el hilo principal, buscó cómo lo resuelve Node.js y usó esa referencia para guiar al modelo.",
+      "edicion": "Verificar el vocabulario del bucle de eventos y cortar detalles de nombres confusos.",
+      "busqueda": "Node.js event loop",
+      "inicio": "03:24:25.751",
+      "fin": "03:25:22.941"
+    },
+    {
+      "id": "EDC-180",
+      "desde": 3212,
+      "hasta": 3222,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Una cosa es generar desde cero y otra mantener diez años de código",
+      "descripcion": "La velocidad de una pantalla importa cuando alguien pulsa reproducir. El reto crece si cada cambio tiene que convivir con una década de decisiones anteriores.",
+      "edicion": "Conservar el ejemplo del clic y la transición a sistemas heredados.",
+      "busqueda": "IA código legacy",
+      "inicio": "03:25:22.941",
+      "fin": "03:26:02.201"
+    },
+    {
+      "id": "EDC-181",
+      "desde": 3223,
+      "hasta": 3232,
+      "tema": "Ingeniería",
+      "nota": [
+        10,
+        10,
+        10,
+        9
+      ],
+      "titulo": "Dos dispositivos, un usuario sin conexión. ¿Qué versión guardas?",
+      "descripcion": "La funcionalidad cumple la especificación y pasa las pruebas. Entonces alguien pierde conexión, cambia de dispositivo y vuelve a conectarse. ¿Habías pensado en ese caso?",
+      "edicion": "Mantener las preguntas en secuencia y dejar que el espectador resuelva el conflicto.",
+      "busqueda": "sincronización offline",
+      "inicio": "03:26:02.201",
+      "fin": "03:26:41.671"
+    },
+    {
+      "id": "EDC-182",
+      "desde": 3233,
+      "hasta": 3237,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        6,
+        9
+      ],
+      "titulo": "Lo que el equipo acabó pagando en correcciones",
+      "descripcion": "Un ingeniero distingue entre la cantidad de incidencias y el tiempo que dedicaron a corregir errores después de acelerar con IA. Medir entregas cuenta solo una parte.",
+      "edicion": "Cifras sensibles. Verificar los dos porcentajes y sus denominadores antes de usarlos. No extrapolar al resto de la empresa.",
+      "busqueda": "vibe coding bugs",
+      "inicio": "03:26:41.671",
+      "fin": "03:27:03.031"
+    },
+    {
+      "id": "EDC-183",
+      "desde": 3239,
+      "hasta": 3254,
+      "tema": "Empleo",
+      "nota": [
+        9,
+        9,
+        9,
+        10
+      ],
+      "titulo": "¿Por qué siguen preguntando algoritmos si ya existe la IA?",
+      "descripcion": "Un ingeniero cuenta qué le explicaron al cuestionar las preguntas de LeetCode. Detectar cuándo una estructura no cabe en memoria sigue importando aunque alguien más escriba la sintaxis.",
+      "edicion": "Aclarar que participó como observador. Comprobar la estructura de datos del ejemplo.",
+      "busqueda": "entrevista Amazon LeetCode",
+      "inicio": "03:27:10.381",
+      "fin": "03:28:13.651"
+    },
+    {
+      "id": "EDC-184",
+      "desde": 3255,
+      "hasta": 3268,
+      "tema": "Empleo",
+      "nota": [
+        10,
+        10,
+        9,
+        9
+      ],
+      "titulo": "La entrevista donde te dan código de producción y un problema",
+      "descripcion": "El rendimiento cae con usuarios simultáneos. Tienes un fragmento de código y un agente a tu disposición. ¿Cuál sería tu primera pregunta?",
+      "edicion": "Presentar como ejercicio contado por el participante y contrastar el número de usuarios en audio.",
+      "busqueda": "entrevista debugging software",
+      "inicio": "03:28:13.651",
+      "fin": "03:29:02.061"
+    },
+    {
+      "id": "EDC-185",
+      "desde": 3289,
+      "hasta": 3307,
+      "tema": "Producto",
+      "nota": [
+        8,
+        9,
+        8,
+        9
+      ],
+      "titulo": "Una startup corre. ¿Tu producto necesita ese mismo ritmo?",
+      "descripcion": "Lanzar antes de saber si hay mercado tiene una lógica. Cuando ya tienes clientes que dependen de un servicio, un desarrollador propone revisar qué ganas al acelerar.",
+      "edicion": "Acortar la referencia a nombres y conservar los dos contextos.",
+      "busqueda": "startup velocidad desarrollo",
+      "inicio": "03:30:13.511",
+      "fin": "03:31:16.861"
+    },
+    {
+      "id": "EDC-186",
+      "desde": 3313,
+      "hasta": 3327,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Se creía muy bueno maquetando hasta que probó la IA",
+      "descripcion": "Después de años trabajando en diseño, un desarrollador admite que la IA lo supera en algunas tareas. También cuenta dónde sigue haciendo falta su criterio.",
+      "edicion": "Conservar la admisión en primera persona y la reacción del grupo.",
+      "busqueda": "IA diseño frontend",
+      "inicio": "03:31:31.031",
+      "fin": "03:32:17.621"
+    },
+    {
+      "id": "EDC-187",
+      "desde": 3328,
+      "hasta": 3336,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Qué pasa cuando le dices al agente todo lo que debe hacer",
+      "descripcion": "Un prototipo que nunca habría diseñado así le hizo replantearse sus instrucciones. Ahora prefiere fijar ciertos límites y dejar espacio para explorar.",
+      "edicion": "Mostrar la diferencia entre límites y órdenes paso a paso.",
+      "busqueda": "prompts diseño web",
+      "inicio": "03:32:17.621",
+      "fin": "03:32:43.101"
+    },
+    {
+      "id": "EDC-188",
+      "desde": 3337,
+      "hasta": 3349,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "No esperabas a terminar veinte funcionalidades para probarlas",
+      "descripcion": "La costumbre de pedir cambio tras cambio a un agente puede terminar en un fichero inmenso. Un desarrollador recupera una práctica clásica para evitarlo.",
+      "edicion": "Preservar el ejemplo de las veinte funcionalidades y el desarrollo incremental.",
+      "busqueda": "desarrollo iterativo IA",
+      "inicio": "03:32:43.101",
+      "fin": "03:33:17.091"
+    },
+    {
+      "id": "EDC-189",
+      "desde": 3350,
+      "hasta": 3364,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "El valor de pedir una optimización que parece imposible",
+      "descripcion": "Un participante anima a explorar más allá de la primera solución correcta. A veces la propuesta será absurda y otras revelará una mejora que nadie había considerado.",
+      "edicion": "Verificar la referencia del comienzo o abrir directamente con el experimento.",
+      "busqueda": "optimizar código IA",
+      "inicio": "03:33:17.091",
+      "fin": "03:34:10.391"
+    },
+    {
+      "id": "EDC-190",
+      "desde": 3376,
+      "hasta": 3381,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "El código más bonito puede ser el más lento",
+      "descripcion": "En sistemas embebidos, un detalle de caché puede decidir si una solución sirve. La conversación sobre calidad baja hasta el hardware.",
+      "edicion": "Confirmar unidades antes de citar latencias. Evitar cifras dudosas.",
+      "busqueda": "sistemas embebidos caché",
+      "inicio": "03:35:02.031",
+      "fin": "03:35:28.581"
+    },
+    {
+      "id": "EDC-191",
+      "desde": 3382,
+      "hasta": 3397,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "La arquitectura que le sobraba a un microcontrolador",
+      "descripcion": "Un desarrollador recuerda cuándo simplificar llamadas redujo el coste de su implementación. Su ejemplo cuestiona usar las mismas reglas en todos los proyectos.",
+      "edicion": "Audio dudoso. Confirmar chip, llamadas virtuales y mediciones antes de presentar resultados.",
+      "busqueda": "ESP32 optimización memoria",
+      "inicio": "03:35:28.581",
+      "fin": "03:36:34.241"
+    },
+    {
+      "id": "EDC-192",
+      "desde": 3398,
+      "hasta": 3415,
+      "tema": "Ingeniería",
+      "nota": [
+        9,
+        10,
+        9,
+        10
+      ],
+      "titulo": "¿Revisarías un pull request gigante aunque pasen los tests?",
+      "descripcion": "Hay equipos que agrupan todo en un cambio enorme y otros que entregan poco a poco. Un revisor explica por qué devuelve ciertos PR antes de leerlos.",
+      "edicion": "Abrir con la objeción de que las pruebas pasan y recuperar su criterio de tamaño.",
+      "busqueda": "pull request buenas prácticas",
+      "inicio": "03:36:34.241",
+      "fin": "03:37:46.161"
+    },
+    {
+      "id": "EDC-193",
+      "desde": 3416,
+      "hasta": 3429,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "La IA es un destornillador con suscripción",
+      "descripcion": "Una herramienta que cobra por uso y genera parte de tu producto cambia la relación con el proveedor. Un programador lo explica con una comparación de taller.",
+      "edicion": "Respetar la analogía y mantener las dudas del ponente como opinión.",
+      "busqueda": "dependencia proveedores IA",
+      "inicio": "03:37:46.161",
+      "fin": "03:38:32.241"
+    },
+    {
+      "id": "EDC-194",
+      "desde": 3430,
+      "hasta": 3446,
+      "tema": "IA y código",
+      "nota": [
+        10,
+        8,
+        10,
+        10
+      ],
+      "titulo": "¿Se te acabaron los tokens o se te acabó la jornada?",
+      "descripcion": "Después de acostumbrarte a resolver tareas con tres instrucciones, ¿qué haces cuando se agota el saldo? La sala se ríe de una dependencia cada vez más familiar.",
+      "edicion": "El remate es dejar el trabajo para mañana. Evitar atribuir intenciones comerciales como hechos.",
+      "busqueda": "límite tokens Claude",
+      "inicio": "03:38:32.241",
+      "fin": "03:39:23.361"
+    },
+    {
+      "id": "EDC-195",
+      "desde": 3447,
+      "hasta": 3457,
+      "tema": "IA y código",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿Es el español el nuevo lenguaje de programación?",
+      "descripcion": "Antes el compilador traducía lo que escribías en C++. Hoy describes el resultado en lenguaje natural. El ponente señala una diferencia que aparece en la factura.",
+      "edicion": "Conservar la analogía como punto de vista y verificar los nombres técnicos.",
+      "busqueda": "programar en lenguaje natural",
+      "inicio": "03:39:23.361",
+      "fin": "03:39:57.293"
+    },
+    {
+      "id": "EDC-196",
+      "desde": 3454,
+      "hasta": 3465,
+      "tema": "Herramientas",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "¿Cuánto cuesta ejecutar la IA en tu propia máquina?",
+      "descripcion": "Cambiar la factura de tokens por un modelo local abre otra cuenta. Un participante recuerda que ejecutar el modelo consume recursos y electricidad.",
+      "edicion": "Evitar comparaciones de modelos que puedan quedar desactualizadas y conservar el coste operativo.",
+      "busqueda": "coste IA local",
+      "inicio": "03:39:41.441",
+      "fin": "03:40:22.683"
+    },
+    {
+      "id": "EDC-197",
+      "desde": 3466,
+      "hasta": 3472,
+      "tema": "Carrera",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Si delegamos la escritura, ¿qué nos queda?",
+      "descripcion": "Revisión y arquitectura son las dos tareas que un desarrollador conserva por ahora. Ese por ahora es lo que inquieta de su predicción.",
+      "edicion": "Usar como pregunta breve para debate. El cierre es una conjetura.",
+      "busqueda": "futuro ingeniero de software",
+      "inicio": "03:40:22.683",
+      "fin": "03:40:49.573"
+    },
+    {
+      "id": "EDC-198",
+      "desde": 3473,
+      "hasta": 3486,
+      "tema": "IA y código",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Le pediste mover unos píxeles y cambió otro archivo",
+      "descripcion": "Un retoque pequeño puede arrastrar cambios inesperados. Un desarrollador cuenta por qué a veces prefiere ajustar él mismo la interfaz antes de acumular parches.",
+      "edicion": "Diferenciarlo de EDC-033 por el efecto secundario del cambio.",
+      "busqueda": "IA modifica código",
+      "inicio": "03:40:49.573",
+      "fin": "03:41:30.573"
+    },
+    {
+      "id": "EDC-199",
+      "desde": 3487,
+      "hasta": 3495,
+      "tema": "Herramientas",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Solo quería mover un carro. La IA hizo otra película",
+      "descripcion": "Quienes han probado a editar video con IA reconocerán el problema. Pides cambiar una sola cosa y la escena entera vuelve a generarse.",
+      "edicion": "Conservar el ejemplo del carro y la reacción. Cerrar antes de la explicación de tokens.",
+      "busqueda": "edición video IA",
+      "inicio": "03:41:30.573",
+      "fin": "03:41:58.923"
+    },
+    {
+      "id": "EDC-200",
+      "desde": 3495,
+      "hasta": 3507,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        8,
+        8,
+        9
+      ],
+      "titulo": "Por qué usa un dos más dos imposible para explicar un modelo",
+      "descripcion": "Un desarrollador inventa un ejemplo de entrenamiento para ilustrar qué significa predecir el siguiente token y por qué conviene revisar la respuesta.",
+      "edicion": "Presentarlo como analogía simplificada, sin convertirla en una demostración matemática.",
+      "busqueda": "qué es un token IA",
+      "inicio": "03:41:56.443",
+      "fin": "03:42:32.843"
+    },
+    {
+      "id": "EDC-201",
+      "desde": 3508,
+      "hasta": 3518,
+      "tema": "Aprendizaje",
+      "nota": [
+        6,
+        8,
+        6,
+        8
+      ],
+      "titulo": "Lo que cambia cuando le das contexto al modelo",
+      "descripcion": "Solemos hablarle al asistente como si ya conociera nuestro problema. Un desarrollador explica cómo las instrucciones anteriores influyen en lo que genera después.",
+      "edicion": "Comprobar el cierre en audio. Evitar prometer que más texto siempre mejora el resultado.",
+      "busqueda": "contexto modelos IA",
+      "inicio": "03:42:32.843",
+      "fin": "03:43:11.643"
+    },
+    {
+      "id": "EDC-202",
+      "desde": 3520,
+      "hasta": 3529,
+      "tema": "Agentes",
+      "nota": [
+        9,
+        8,
+        9,
+        9
+      ],
+      "titulo": "Hazme una interfaz rápida. ¿Qué significa rápida?",
+      "descripcion": "Esa petición parece clara hasta que otra persona tiene que implementarla. En un dispositivo pequeño, dejar sin definir el rendimiento obliga a adivinar demasiado.",
+      "edicion": "Comprobar el ejemplo de interfaz embebida y conservar la réplica sobre definir rápido.",
+      "busqueda": "requisitos rendimiento interfaz",
+      "inicio": "03:43:15.303",
+      "fin": "03:43:44.293"
+    },
+    {
+      "id": "EDC-203",
+      "desde": 3532,
+      "hasta": 3546,
+      "tema": "Ingeniería",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Cómo pedirle a un agente que compare librerías",
+      "descripcion": "Si conoce el terreno, propone una biblioteca concreta. Si quiere explorar, toma LVGL como referencia, busca alternativas y compara su rendimiento antes de decidir.",
+      "edicion": "Confirmar el nombre de la biblioteca y que el benchmark es un paso propuesto.",
+      "busqueda": "LVGL alternativas",
+      "inicio": "03:43:50.123",
+      "fin": "03:44:27.583"
+    },
+    {
+      "id": "EDC-204",
+      "desde": 3548,
+      "hasta": 3556,
+      "tema": "Agentes",
+      "nota": [
+        6,
+        8,
+        6,
+        6
+      ],
+      "titulo": "¿Necesita tu agente saber cómo funciona la caché?",
+      "descripcion": "El contexto útil depende de la tarea. Un programador de sistemas embebidos contrasta el trabajo de interfaz con el que baja hasta el procesador.",
+      "edicion": "Audio dudoso. Recuperar en el corte la tarea concreta a la que se refiere.",
+      "busqueda": "contexto agentes programación",
+      "inicio": "03:44:29.833",
+      "fin": "03:44:52.823"
+    },
+    {
+      "id": "EDC-205",
+      "desde": 3557,
+      "hasta": 3573,
+      "tema": "Agentes",
+      "nota": [
+        8,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Cada desarrollador tiene su propio librito",
+      "descripcion": "Copiar la configuración completa de otro equipo puede traer hábitos que chocan con los tuyos. Un desarrollador explica qué rescata de los repositorios de otros y qué adapta.",
+      "edicion": "Rematar con la metáfora del librito. Complementa la crítica a las colecciones de skills.",
+      "busqueda": "configurar agentes programación",
+      "inicio": "03:44:52.823",
+      "fin": "03:45:44.333"
+    },
+    {
+      "id": "EDC-206",
+      "desde": 3575,
+      "hasta": 3590,
+      "tema": "Agentes",
+      "nota": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "titulo": "Usan el mismo Copilot. ¿Por qué su agente encuentra más cosas?",
+      "descripcion": "Sus compañeros querían saber por qué recibía informes más detallados. La diferencia estaba en haber convertido su rutina de diagnóstico en instrucciones para el agente.",
+      "edicion": "Comprobar el ejemplo de revisión y la marca antes de publicar.",
+      "busqueda": "GitHub Copilot agentes personalizados",
+      "inicio": "03:45:46.413",
+      "fin": "03:46:29.663"
+    },
+    {
+      "id": "EDC-207",
+      "desde": 3591,
+      "hasta": 3606,
+      "tema": "Aprendizaje",
+      "nota": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Misma herramienta, distinto resultado",
+      "descripcion": "Dos personas pueden pedir lo mismo y quedarse con respuestas diferentes. La experiencia les permite detectar en qué momento deben parar, investigar y cambiar de rumbo.",
+      "edicion": "Recortar la transición inicial y dejar la reflexión sobre las bases.",
+      "busqueda": "pensamiento crítico IA",
+      "inicio": "03:46:29.663",
+      "fin": "03:47:15.253"
+    },
+    {
+      "id": "EDC-208",
+      "desde": 3607,
+      "hasta": 3619,
+      "tema": "Agentes",
+      "nota": [
+        6,
+        8,
+        8,
+        8
+      ],
+      "titulo": "Cuándo merece la pena escribir una skill propia",
+      "descripcion": "Si una tarea exige pasos muy concretos y la instrucción genérica sigue fallando, el equipo propone guardar ese conocimiento en una skill adaptada a la funcionalidad.",
+      "edicion": "Comprobar cómo nombra la herramienta y evitar repetir el ejemplo de Copilot.",
+      "busqueda": "crear skills IA",
+      "inicio": "03:47:15.253",
+      "fin": "03:48:04.133"
+    },
+    {
+      "id": "EDC-209",
+      "desde": 3639,
+      "hasta": 3643,
+      "tema": "Historias",
+      "nota": [
+        9,
+        6,
+        8,
+        9
+      ],
+      "titulo": "Si la IA nos quita el trabajo, montamos una banda",
+      "descripcion": "Después de horas hablando del futuro del software, alguien ya tiene plan B y está aprendiendo guitarra. Enseguida aparecen compañeros para formar una banda.",
+      "edicion": "Recuperar la reacción del grupo. Terminar antes de la despedida.",
+      "busqueda": "IA reemplaza programadores",
+      "inicio": "03:49:11.833",
+      "fin": "03:49:37.223"
+    },
+    {
+      "id": "EDC-210",
+      "desde": 3655,
+      "hasta": 3671,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        9,
+        8,
+        8
+      ],
+      "titulo": "Cómo imaginan un encuentro de tecnología en Cuba",
+      "descripcion": "La idea toma forma en el cierre. Uno o dos días de talleres, charlas en vivo y una invitación abierta para ayudar a organizar el evento.",
+      "edicion": "La sede y los ponentes son aspiraciones. No anunciar empresas confirmadas.",
+      "busqueda": "evento desarrolladores Cuba",
+      "inicio": "03:50:10.863",
+      "fin": "03:51:03.283"
+    },
+    {
+      "id": "EDC-211",
+      "desde": 3672,
+      "hasta": 3681,
+      "tema": "Comunidad",
+      "nota": [
+        6,
+        6,
+        8,
+        6
+      ],
+      "titulo": "La cantidad de apoyo que Carlos no esperaba",
+      "descripcion": "Al cerrar la charla, Carlos agradece a quienes pusieron tiempo, recursos y conexión para que personas en distintos países pudieran coincidir.",
+      "edicion": "Evitar cifras de duración inconsistentes y verificar marcas si aparecen.",
+      "busqueda": "comunidad programadores Cuba",
+      "inicio": "03:51:03.283",
+      "fin": "03:51:39.393"
+    },
+    {
+      "id": "EDC-212",
+      "desde": 3682,
+      "hasta": 3693,
+      "tema": "Comunidad",
+      "nota": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "titulo": "El momento en que esta charla se convirtió en una serie de reels",
+      "descripcion": "Antes de despedirse, Carlos les pregunta a los participantes si puede convertir la grabación en contenido para redes. La respuesta queda dentro de la propia grabación.",
+      "edicion": "Buen prólogo de la serie. Revisar voces y respuesta antes del montaje.",
+      "busqueda": "reels de entrevistas",
+      "inicio": "03:51:39.393",
+      "fin": "03:52:05.453"
+    },
+    {
+      "id": "EDC-213",
+      "desde": 3702,
+      "hasta": 3710,
+      "tema": "Carrera",
+      "nota": [
+        9,
+        8,
+        8,
+        9
+      ],
+      "titulo": "¿El enlace de LinkedIn va en el post o en el primer comentario?",
+      "descripcion": "En plena despedida aparece un último consejo. Un participante cuenta dónde pone los enlaces por lo que ha observado en sus publicaciones. ¿Te funciona igual?",
+      "edicion": "Es una observación personal sobre alcance. Evitar presentarla como una regla del algoritmo.",
+      "busqueda": "LinkedIn enlaces primer comentario",
+      "inicio": "03:52:24.413",
+      "fin": "03:52:46.613"
+    }
+  ]
+}

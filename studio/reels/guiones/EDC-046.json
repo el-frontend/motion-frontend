@@ -1,0 +1,114 @@
+{
+  "id": "EDC-046",
+  "slug": "edc-046-entrevista-disney",
+  "fps": 30,
+  "duracion": 1011,
+  "ponente": "José Vicente",
+  "encuadre": "José Vicente habla con la cámara apagada, arriba a la derecha. Conservo su avatar JV y convierto la pregunta en el centro del plano.",
+  "ventana": [
+    1164,
+    271,
+    302,
+    295
+  ],
+  "cortes": [
+    {
+      "entrada": 105574,
+      "salida": 106023,
+      "destino": 0
+    },
+    {
+      "entrada": 106352,
+      "salida": 106914,
+      "destino": 449
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 198,
+      "nombre": "El puesto",
+      "voz": "José Vicente identifica el puesto de ingeniería en Disney.",
+      "pantalla": "LA PREGUNTA / DE DISNEY",
+      "visual": "Acercar el avatar real. Conservar el pulso de voz del directo y el nombre legible fuera de la ventana.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 198,
+      "hasta": 348,
+      "nombre": "La última entrevista",
+      "voz": "Llega a la última entrevista y recuerda qué le preguntaron.",
+      "pantalla": "ÚLTIMA / ENTREVISTA",
+      "visual": "Abrir en 0,72 s. Desplazar el avatar hacia arriba y revelar la última etapa con una línea que se detiene.",
+      "transicion": "Continuidad"
+    },
+    {
+      "desde": 348,
+      "hasta": 449,
+      "nombre": "La pregunta",
+      "voz": "Le preguntan por su experiencia trabajando con IA.",
+      "pantalla": "¿Cómo usas la IA?",
+      "visual": "Sustituir la etapa por la pregunta, en dos golpes. Subrayar IA una vez y dejar que se lea.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 449,
+      "hasta": 630,
+      "nombre": "Los proyectos",
+      "voz": "Dice que mostró lo que había hecho. Vuelve a la cuestión del uso de la IA.",
+      "pantalla": "Mis proyectos / ¿Cómo usas la IA?",
+      "visual": "Una carpeta abierta se recoge. La pregunta ocupa el espacio que deja, sin presentarla como cita literal.",
+      "transicion": "Corte a la voz"
+    },
+    {
+      "desde": 630,
+      "hasta": 732,
+      "nombre": "Su respuesta",
+      "voz": "Admite que respondió de manera muy vaga.",
+      "pantalla": "Su respuesta sobre la IA",
+      "visual": "Acercar el avatar y presentar la respuesta. Conservar su vacilación y la repetición.",
+      "transicion": "Abrir la toma"
+    },
+    {
+      "desde": 732,
+      "hasta": 852,
+      "nombre": "Lo que entendió",
+      "voz": "Interpreta que buscaban experiencia usando IA.",
+      "pantalla": "Lo que entendió / SABER USAR IA",
+      "visual": "Volver a abrir la toma. Trazar una línea hacia la conclusión personal de José Vicente.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 852,
+      "hasta": 1011,
+      "nombre": "Antes de llegar ahí",
+      "voz": "Destaca el currículum y la experiencia.",
+      "pantalla": "Buen currículum / Experiencia",
+      "visual": "Completar las dos marcas de verificación cuando cita cada requisito. Mantener el avatar hasta la pausa anterior a LinkedIn.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 105677,
+      "reel": 103,
+      "descripcion": "El avatar JV identifica la voz. El título se lee en dos líneas."
+    },
+    {
+      "original": 105855,
+      "reel": 281,
+      "descripcion": "El avatar cede espacio a la etapa final de la entrevista."
+    },
+    {
+      "original": 106389,
+      "reel": 486,
+      "descripcion": "Una carpeta de proyectos deja paso a la pregunta sobre IA."
+    },
+    {
+      "original": 106882,
+      "reel": 979,
+      "descripcion": "Las dos marcas acompañan su reflexión sobre el currículum y la experiencia."
+    }
+  ],
+  "descripcion": "En su última entrevista para Disney, José Vicente mostró sus proyectos. Cuando le preguntaron cómo usaba la IA, su respuesta fue vaga. Cuenta qué aprendió y qué papel tuvieron el currículum y la experiencia. ¿Qué ejemplo llevarías a tu entrevista?"
+}

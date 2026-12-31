@@ -1,0 +1,97 @@
+{
+  "id": "EDC-058",
+  "lote": 3,
+  "slug": "edc-058-linkedin-desde-cuba",
+  "fps": 30,
+  "duracion": 995,
+  "ponente": "Carlos Chao",
+  "encuadre": "Usar la cámara del presentador en la esquina inferior derecha, por dentro del borde naranja. Dejar fuera la franja inferior de la emisión.",
+  "ventana": [
+    1444,
+    678,
+    374,
+    268
+  ],
+  "cortes": [
+    {
+      "entrada": 129084,
+      "salida": 129657,
+      "destino": 0
+    },
+    {
+      "entrada": 129969,
+      "salida": 130391,
+      "destino": 573
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 139,
+      "nombre": "En primera persona",
+      "voz": "Cuenta lo que pasó con su perfil de LinkedIn.",
+      "pantalla": "EL MISMO PERFIL / EN TRES PAÍSES",
+      "visual": "Subir la toma al centro y conservar su gesto.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 139,
+      "hasta": 384,
+      "nombre": "Dos ubicaciones",
+      "voz": "Recuerda recibir ofertas en Uruguay y México.",
+      "pantalla": "URUGUAY / MÉXICO",
+      "visual": "Mostrar dos ubicaciones sobre una misma ficha y animar la llegada de mensajes.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 384,
+      "hasta": 573,
+      "nombre": "Desde Cuba",
+      "voz": "Dice qué percibió al indicar Cuba en su perfil.",
+      "pantalla": "CUBA / MI EXPERIENCIA",
+      "visual": "Cambiar solo la ubicación. Dejar a Carlos en primer plano al explicar su percepción.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 573,
+      "hasta": 875,
+      "nombre": "Las referencias",
+      "voz": "Explica la importancia de los contactos y las recomendaciones.",
+      "pantalla": "UNA REFERENCIA / DE ALGUIEN QUE TE CONOCE",
+      "visual": "Dibujar una conexión entre dos perfiles.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 875,
+      "hasta": 995,
+      "nombre": "La conversación",
+      "voz": "Concluye que así muchos consiguen trabajo.",
+      "pantalla": "¿Cómo llegó tu primera oferta?",
+      "visual": "Regresar a Carlos y sostener la pregunta al terminar «trabajo».",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 129173,
+      "reel": 89,
+      "descripcion": "Carlos recuerda lo que pasó con su propio perfil."
+    },
+    {
+      "original": 129381,
+      "reel": 297,
+      "descripcion": "El nombre de la ubicación cambia. Los mensajes empiezan a llegar."
+    },
+    {
+      "original": 130081,
+      "reel": 685,
+      "descripcion": "Dos personas se conectan por una recomendación."
+    },
+    {
+      "original": 130359,
+      "reel": 963,
+      "descripcion": "El consejo de Carlos termina con una pregunta personal."
+    }
+  ],
+  "descripcion": "Cuando tenía Uruguay o México en mi perfil de LinkedIn, las ofertas me llegaban «de diez en diez». Con Cuba en la ubicación, buscar trabajo se sentía muy distinto.\n\nLo conté en el Encuentro porque, cuando llevas semanas mandando el CV y nadie responde, es muy fácil empezar a dudar de lo que sabes hacer. Desde este lado de la pantalla cuesta saber hasta dónde llegó tu candidatura.\n\nPor eso insistí tanto en las referencias. Que alguien que ya trabajó contigo pueda contar cómo resolviste un problema le pone una historia a ese CV.\n\nSi conseguiste trabajo desde Cuba, ¿por dónde llegó la primera conversación con quien te contrató? Deja una pista para el próximo que está buscando. 🇨🇺\n\n#ElFrontend #EmpleoTech #LinkedIn #DesarrolladoresCubanos"
+}

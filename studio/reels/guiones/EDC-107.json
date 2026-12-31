@@ -1,0 +1,111 @@
+{
+  "id": "EDC-107",
+  "slug": "edc-107-primer-dia",
+  "fps": 30,
+  "duracion": 1620,
+  "ponente": "Frank Yasel de Armas Mora",
+  "encuadre": "Frank está en la segunda ventana de arriba. Al final se ven juntos Frank y Alex, que en la llamada aparece justo debajo de él.",
+  "ventana": [
+    407,
+    326,
+    232,
+    232
+  ],
+  "reaccion": [
+    428,
+    657,
+    244,
+    226
+  ],
+  "cortes": [
+    {
+      "entrada": 231940,
+      "salida": 233367,
+      "destino": 0
+    },
+    {
+      "entrada": 233774,
+      "salida": 233967,
+      "destino": 1427
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 156,
+      "nombre": "Primer día",
+      "voz": "Frank se sitúa en su primer día en la UCI.",
+      "pantalla": "PRIMER DÍA / Y TODO SE CAYÓ",
+      "visual": "Acercar el gesto de Frank bajo el titular. Reservar el tipo de máquina para la revelación.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 156,
+      "hasta": 522,
+      "nombre": "El laboratorio",
+      "voz": "Le indican qué equipos puede escoger y cuáles debe evitar.",
+      "pantalla": "¿Cuál escogerías?",
+      "visual": "Abrir en 0,72 s. Dibujar las pantallas de los equipos y dejar bloqueadas las que menciona. Volver a la cara cuando elige.",
+      "transicion": "Corte al gesto"
+    },
+    {
+      "desde": 522,
+      "hasta": 825,
+      "nombre": "La elección",
+      "voz": "Escoge una computadora y comienza a formatearla.",
+      "pantalla": "Formateando…",
+      "visual": "Reducir la toma y trazar una barra naranja dentro de un monitor. El indicador se interrumpe antes de completarse.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 825,
+      "hasta": 1023,
+      "nombre": "Entran al laboratorio",
+      "voz": "Varias personas entran de golpe. Se oye la pregunta repetida.",
+      "pantalla": "¿Qué pasó?",
+      "visual": "Volver al gesto. Retirar el monitor cuando mira a un lado. Sostener la pregunta entre las dos repeticiones.",
+      "transicion": "Corte seco"
+    },
+    {
+      "desde": 1023,
+      "hasta": 1427,
+      "nombre": "La caída",
+      "voz": "Los servicios se habían caído. La computadora era el servidor de pruebas.",
+      "pantalla": "SERVIDOR / DE PRUEBAS",
+      "visual": "Apagar los testigos del servidor de arriba abajo. Reservar el nombre para cuando lo dice. Mantener la mano junto a la cara.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1427,
+      "hasta": 1620,
+      "nombre": "La broma",
+      "voz": "Se recuerda la anécdota de Frank y alguien bromea sobre su primer y último día.",
+      "pantalla": "Casi tu primer y último día.",
+      "visual": "Cortar a Frank y Alex en paralelo. Esperar hasta que se oiga la última palabra para completar la placa. Dejar la risa limpia.",
+      "transicion": "Sostener la reacción"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 232005,
+      "reel": 65,
+      "descripcion": "Frank en camiseta amarilla. El titular promete el desastre y oculta qué se cayó."
+    },
+    {
+      "original": 232602,
+      "reel": 662,
+      "descripcion": "La ventana se encoge. Una barra a medio llenar en el monitor acompaña el formateo."
+    },
+    {
+      "original": 233099,
+      "reel": 1159,
+      "descripcion": "Los módulos del servidor sustituyen al monitor. El rótulo ya puede revelar que era de pruebas."
+    },
+    {
+      "original": 233949,
+      "reel": 1602,
+      "descripcion": "Dos sonrisas en simultáneo. La frase de la sala queda sobre vidrio claro."
+    }
+  ],
+  "descripcion": "El primer día en la UCI le dijeron qué computadoras podía usar. Frank escogió una, empezó a formatearla y de pronto entraron varias personas al laboratorio. ¿Qué acababa de tumbar?"
+}

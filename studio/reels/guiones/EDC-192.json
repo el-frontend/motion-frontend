@@ -1,0 +1,103 @@
+{
+  "id": "EDC-192",
+  "lote": 3,
+  "avatarFijo": true,
+  "slug": "edc-192-pr-denegado",
+  "fps": 30,
+  "duracion": 1143,
+  "ponente": "Luis Felipe Domínguez Vega",
+  "encuadre": "Usar la foto de perfil de Luis Felipe, abajo a la izquierda. Mantenerla fija para evitar que las reacciones de la llamada tapen su cara.",
+  "ventana": [
+    166,
+    670,
+    224,
+    224
+  ],
+  "cortes": [
+    {
+      "entrada": 391364,
+      "salida": 391526,
+      "destino": 0
+    },
+    {
+      "entrada": 390079,
+      "salida": 390666,
+      "destino": 162
+    },
+    {
+      "entrada": 391537,
+      "salida": 391931,
+      "destino": 749
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 162,
+      "nombre": "Denegado",
+      "voz": "Devuelve el PR. Le preguntan por qué si pasó las pruebas.",
+      "pantalla": "TODOS LOS TESTS EN VERDE / PR DENEGADO",
+      "visual": "Fijar el avatar y hacer caer el sello naranja al decir «denegado».",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 162,
+      "hasta": 453,
+      "nombre": "Dos formas",
+      "voz": "Compara muchos PR pequeños con pocos y grandes.",
+      "pantalla": "MUCHOS PR / POCO CÓDIGO",
+      "visual": "Separar un bloque de cambios en cuatro piezas con la misma altura total.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 453,
+      "hasta": 749,
+      "nombre": "La preferencia",
+      "voz": "Prefiere los cambios pequeños y encadenados.",
+      "pantalla": "UN CAMBIO / POR PASO",
+      "visual": "Conectar las piezas, una detrás de otra.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 749,
+      "hasta": 973,
+      "nombre": "El límite",
+      "voz": "Se ríe y dice que no le da la vida para revisar todo eso.",
+      "pantalla": "«NO ME DA LA VIDA»",
+      "visual": "La lista de cambios crece hacia arriba. Detenerla en la risa.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 973,
+      "hasta": 1143,
+      "nombre": "Paso a paso",
+      "voz": "Propone comprobar y adaptar poco a poco.",
+      "pantalla": "¿Por dónde lo dividirías?",
+      "visual": "Volver al avatar y abrir la pregunta sobre la placa de cierre.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 391373,
+      "reel": 9,
+      "descripcion": "La negativa abre el reel. Mantener el avatar real de Luis Felipe."
+    },
+    {
+      "original": 390246,
+      "reel": 329,
+      "descripcion": "El mismo volumen de código, repartido en piezas pequeñas."
+    },
+    {
+      "original": 390576,
+      "reel": 659,
+      "descripcion": "Cada PR enlaza con el anterior."
+    },
+    {
+      "original": 391875,
+      "reel": 1087,
+      "descripcion": "La pregunta queda en pantalla mientras termina de recomendar ir paso a paso."
+    }
+  ],
+  "descripcion": "«Pero ¿por qué, si ha pasado las pruebas?»\n\nLuis Felipe cuenta cómo devuelve un pull request demasiado grande. Al otro lado hay alguien que ve todos los checks en verde y quiere saber qué más le falta. La respuesta viene con una risa y una frase que más de uno ha pensado en silencio.\n\n«No me da la vida para revisar todo el código que tú hiciste ahí».\n\nMe quedé pensando en la diferencia entre entregar una funcionalidad y entregarla de una forma que otro pueda revisar. Luis prefiere separar los cambios y, si uno depende del anterior, encadenar los PR.\n\n¿Cuál fue el último PR que pediste dividir? ¿Por dónde hiciste el primer corte?\n\n#ElFrontend #DesarrolladoresCubanos #CodeReview #PullRequest"
+}

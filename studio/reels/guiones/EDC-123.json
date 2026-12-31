@@ -1,0 +1,97 @@
+{
+  "id": "EDC-123",
+  "lote": 3,
+  "slug": "edc-123-tres-semanas-de-entrevistas",
+  "fps": 30,
+  "duracion": 1366,
+  "ponente": "José Alejandro Concepción Álvarez",
+  "encuadre": "Elegir a José Alejandro, en el extremo superior derecho. Dejarle sitio para girarse y terminar en el gesto que acompaña su llegada a España.",
+  "ventana": [
+    1238,
+    316,
+    236,
+    246
+  ],
+  "cortes": [
+    {
+      "entrada": 264328,
+      "salida": 265364,
+      "destino": 0
+    },
+    {
+      "entrada": 265848,
+      "salida": 266178,
+      "destino": 1036
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 239,
+      "nombre": "Tres procesos",
+      "voz": "Explica que pasó todas las rondas de tres procesos de selección.",
+      "pantalla": "PASÓ LAS ENTREVISTAS / ¿Y LA OFERTA?",
+      "visual": "Entrar con su cara y dejar el titular sobre la toma.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 239,
+      "hasta": 455,
+      "nombre": "Faltaba la oferta",
+      "voz": "Al llegar la oferta revisaron su situación migratoria.",
+      "pantalla": "TRES PROCESOS / SUPERADOS",
+      "visual": "Dibujar tres marcas. Detener el trazo antes de la oferta.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 455,
+      "hasta": 741,
+      "nombre": "El obstáculo",
+      "voz": "Relata lo que le dijeron por haber llegado a Italia como estudiante.",
+      "pantalla": "ITALIA / COMO ESTUDIANTE",
+      "visual": "Cambiar las marcas por una ficha de situación, sin escudos ni documentos reales.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 741,
+      "hasta": 1036,
+      "nombre": "Las semanas",
+      "voz": "Recuerda la ilusión y las semanas de pruebas técnicas y entrevistas.",
+      "pantalla": "TRES SEMANAS / DE ENTREVISTAS",
+      "visual": "Pasar tres hojas de calendario al recordar el tiempo invertido.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1036,
+      "hasta": 1366,
+      "nombre": "España",
+      "voz": "Una empresa española se ofreció a tramitar el visado laboral y se mudó.",
+      "pantalla": "ITALIA → ESPAÑA / ¿Qué preguntarías en la primera llamada?",
+      "visual": "Trazar el cambio de país y volver a su rostro al terminar.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 264493,
+      "reel": 165,
+      "descripcion": "José Alejandro recuerda los procesos que había superado."
+    },
+    {
+      "original": 264801,
+      "reel": 473,
+      "descripcion": "Las tres marcas se frenan antes de llegar a la oferta."
+    },
+    {
+      "original": 265139,
+      "reel": 811,
+      "descripcion": "Tres semanas de ilusión y pruebas técnicas."
+    },
+    {
+      "original": 266101,
+      "reel": 1289,
+      "descripcion": "La empresa en España y el cambio de país cierran la historia."
+    }
+  ],
+  "descripcion": "Tres semanas haciendo entrevistas. Pruebas de código, preguntas sobre cómo trabajas y, por fin, la conversación sobre la oferta. Justo ahí salió el tema que podía haber cambiado todo desde la primera llamada.\n\nJosé Alejandro había llegado a Italia como estudiante. Según contó en el Encuentro, llegó al final de tres procesos y fue entonces cuando las empresas le dijeron que no podían seguir adelante con la contratación por su situación migratoria.\n\nDespués apareció una empresa en España dispuesta a tramitarle el visado de trabajo. Y se mudó.\n\nSi te ha tocado buscar empleo en otro país, ¿qué pregunta haces ahora en la primera llamada que aprendiste a hacer por las malas?\n\n#ElFrontend #EmpleoTech #Entrevistas #Migración #DesarrolladoresCubanos"
+}

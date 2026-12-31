@@ -1,0 +1,103 @@
+{
+  "id": "EDC-156",
+  "lote": 2,
+  "avatarFijo": true,
+  "slug": "edc-156-leer-codigo",
+  "fps": 30,
+  "duracion": 1629,
+  "ponente": "Royler Marichal Carrazana",
+  "encuadre": "Usar el avatar de Royler de la esquina inferior izquierda del primer plano. Mantener esa imagen fija porque la cuadrícula cambia cuando entra otra persona. Su voz continúa durante los gráficos.",
+  "ventana": [
+    204,
+    710,
+    148,
+    148
+  ],
+  "cortes": [
+    {
+      "entrada": 332743,
+      "salida": 333065,
+      "destino": 0
+    },
+    {
+      "entrada": 333216,
+      "salida": 334306,
+      "destino": 322
+    },
+    {
+      "entrada": 334722,
+      "salida": 334939,
+      "destino": 1412
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 322,
+      "nombre": "La polémica",
+      "voz": "En su opinión, hasta leer código puede desperdiciar tiempo de la empresa.",
+      "pantalla": "¿LEER CÓDIGO ES PERDER TIEMPO?",
+      "visual": "Presentar el avatar fijo de Royler y destacar el interrogante con naranja.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 322,
+      "hasta": 597,
+      "nombre": "El volumen",
+      "voz": "Dice que en su caso entrega unos 32 PR al día.",
+      "pantalla": "UNOS 32 PR / AL DÍA",
+      "visual": "Compactar el avatar. Apilar marcas de revisión en torno a la cifra aproximada.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 597,
+      "hasta": 900,
+      "nombre": "Responsabilidad",
+      "voz": "Usar IA le sigue exigiendo entender lo que hace.",
+      "pantalla": "Entender lo que haces",
+      "visual": "Despejar la cifra para dar prioridad a la advertencia.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 900,
+      "hasta": 1412,
+      "nombre": "Los controles",
+      "voz": "Explica los flujos automáticos y las pruebas unitarias y de extremo a extremo.",
+      "pantalla": "PRUEBAS UNITARIAS / DE EXTREMO A EXTREMO",
+      "visual": "Conectar los dos controles con una línea que avanza al ritmo de su explicación.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1412,
+      "hasta": 1629,
+      "nombre": "El criterio",
+      "voz": "Construye herramientas para poder mantener ese ritmo.",
+      "pantalla": "¿Qué revisarías tú a mano?",
+      "visual": "Retirar los controles, recuperar el avatar y abrir la pregunta.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 332794,
+      "reel": 51,
+      "descripcion": "La pregunta rodea el avatar real y fijo de Royler."
+    },
+    {
+      "original": 333320,
+      "reel": 426,
+      "descripcion": "Un contador muestra el volumen aproximado que declara."
+    },
+    {
+      "original": 334227,
+      "reel": 1333,
+      "descripcion": "Los controles conectan pruebas unitarias y de extremo a extremo."
+    },
+    {
+      "original": 334917,
+      "reel": 1607,
+      "descripcion": "Regresa el avatar con la pregunta de debate."
+    }
+  ],
+  "descripcion": "Royler dice que en su caso llega a unos 32 PR al día. Prefiere dedicar tiempo a las pruebas y los controles automáticos. ¿Qué parte del código seguirías revisando a mano?"
+}

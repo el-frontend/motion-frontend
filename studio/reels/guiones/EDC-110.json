@@ -1,0 +1,97 @@
+{
+  "id": "EDC-110",
+  "lote": 2,
+  "slug": "edc-110-vacaciones-pagadas",
+  "fps": 30,
+  "duracion": 1313,
+  "ponente": "Raúl Ignacio Diéguez Gómez",
+  "encuadre": "Raúl aparece abajo a la izquierda con gafas y camiseta azul. Seguir su cara hasta la risa y mantenerlo en pantalla cuando Carlos interviene.",
+  "ventana": [
+    160,
+    672,
+    224,
+    226
+  ],
+  "cortes": [
+    {
+      "entrada": 239790,
+      "salida": 240179,
+      "destino": 0
+    },
+    {
+      "entrada": 240418,
+      "salida": 241342,
+      "destino": 389
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 102,
+      "nombre": "Recursos Humanos",
+      "voz": "Le dicen que tiene vacaciones pendientes.",
+      "pantalla": "RR. HH. LE PIDIÓ / IRSE DE VACACIONES",
+      "visual": "Ir al rostro al empezar la llamada. Evitar anticipar la respuesta.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 102,
+      "hasta": 389,
+      "nombre": "El calendario",
+      "voz": "Tiene un mes y medio acumulado y le piden que salga de vacaciones.",
+      "pantalla": "MES Y MEDIO / ACUMULADO",
+      "visual": "Reducir el plano. Desplegar una hoja y media de calendario.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 389,
+      "hasta": 591,
+      "nombre": "El sueldo",
+      "voz": "Raúl teme quedarse sin cobrar. Le aclaran que le pagarán igual.",
+      "pantalla": "¿Y EL SUELDO? / SE PAGA IGUAL",
+      "visual": "Retener la segunda línea hasta escuchar la respuesta de la empresa.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 591,
+      "hasta": 1017,
+      "nombre": "En casa",
+      "voz": "Cuenta que se pasó el tiempo en casa mirando el techo. Se oye la broma de Carlos.",
+      "pantalla": "Mirando el techo…",
+      "visual": "Acercar a Raúl y hacer subir su mirada hacia una línea horizontal. Esperar la risa.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1017,
+      "hasta": 1313,
+      "nombre": "Entre comillas",
+      "voz": "Aclara que mirar el techo era un decir y que al final uno apenas descansa.",
+      "pantalla": "¿Descansaste? «Entre comillas».",
+      "visual": "Completar las comillas en dos tiempos y sostener la respuesta de la sala.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 239844,
+      "reel": 54,
+      "descripcion": "Raúl recuerda la llamada de Recursos Humanos."
+    },
+    {
+      "original": 239952,
+      "reel": 162,
+      "descripcion": "El calendario marca un mes y medio acumulado."
+    },
+    {
+      "original": 240576,
+      "reel": 547,
+      "descripcion": "La nómina se mantiene cuando por fin llega la respuesta."
+    },
+    {
+      "original": 241301,
+      "reel": 1272,
+      "descripcion": "Se oyen las risas y la aclaración de Raúl."
+    }
+  ],
+  "descripcion": "Recursos Humanos le pidió a Raúl que se fuera de vacaciones. Tenía un mes y medio acumulado y una preocupación. ¿Cómo iba a estar todo ese tiempo sin cobrar? La respuesta le cambió los planes."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "EDC-099",
+  "lote": 2,
+  "slug": "edc-099-programar-sin-corriente",
+  "fps": 30,
+  "duracion": 661,
+  "ponente": "Manuel Garcia",
+  "encuadre": "Manuel está arriba a la derecha, con audífonos negros. En el segundo 5 del reel, cubrir el menú de la llamada con la batería a pantalla completa hasta volver a su cara en el segundo 11.",
+  "ventana": [
+    1228,
+    304,
+    224,
+    248
+  ],
+  "cortes": [
+    {
+      "entrada": 213316,
+      "salida": 213647,
+      "destino": 0
+    },
+    {
+      "entrada": 214190,
+      "salida": 214520,
+      "destino": 331
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 93,
+      "nombre": "Mañana",
+      "voz": "Manuel bromea sobre si mañana habrá corriente.",
+      "pantalla": "¿CÓMO PROGRAMAS / SIN CORRIENTE?",
+      "visual": "Acercar su expresión. Hacer entrar la segunda línea al oír «corriente».",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 93,
+      "hasta": 216,
+      "nombre": "El equipo",
+      "voz": "Recomienda una laptop o un dispositivo móvil de bajo consumo.",
+      "pantalla": "BAJO CONSUMO",
+      "visual": "Abrir el plano y trazar la batería. En 5 s sustituir por completo la imagen de la llamada.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 216,
+      "hasta": 331,
+      "nombre": "El apagón",
+      "voz": "Explica lo que implica vivir sin electricidad.",
+      "pantalla": "Sin electricidad",
+      "visual": "Apagar las barras una a una. Mantener los subtítulos sobre carbón hasta el empalme.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 331,
+      "hasta": 528,
+      "nombre": "La conexión",
+      "voz": "Ha oído de personas que se reúnen donde tienen internet.",
+      "pantalla": "UNA CONEXIÓN / COMPARTIDA",
+      "visual": "Recuperar el rostro arriba y acercar dos laptops a la señal en el centro.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 528,
+      "hasta": 661,
+      "nombre": "La mesa",
+      "voz": "Se reúnen allí para poder trabajar.",
+      "pantalla": "¿Dónde trabajas si se va la luz?",
+      "visual": "Volver a Manuel y subir la placa clara con la pregunta.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 213357,
+      "reel": 41,
+      "descripcion": "Manuel abre con «si mañana tenemos corriente» y mira a cámara."
+    },
+    {
+      "original": 213470,
+      "reel": 154,
+      "descripcion": "Una batería en naranja toma el plano mientras se oye la recomendación."
+    },
+    {
+      "original": 214374,
+      "reel": 515,
+      "descripcion": "Las laptops se reúnen bajo una señal compartida."
+    },
+    {
+      "original": 214474,
+      "reel": 615,
+      "descripcion": "Volvemos a Manuel. La pregunta invita a contar experiencias."
+    }
+  ],
+  "descripcion": "¿Qué haces si se va la corriente a mitad de la jornada? Manuel habla de equipos de bajo consumo y de una solución que ha visto surgir en Cuba. Reunirse donde queda conexión y trabajar juntos."
+}

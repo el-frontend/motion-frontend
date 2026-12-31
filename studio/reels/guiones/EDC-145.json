@@ -1,0 +1,83 @@
+{
+  "id": "EDC-145",
+  "lote": 3,
+  "slug": "edc-145-cero-en-la-oficina",
+  "fps": 30,
+  "duracion": 223,
+  "ponente": "Carlos Chao",
+  "encuadre": "Recortar a Carlos en la esquina inferior derecha. Dejar sus gestos a la vista mientras aparecen los resultados de la encuesta.",
+  "ventana": [
+    1650,
+    880,
+    250,
+    178
+  ],
+  "cortes": [
+    {
+      "entrada": 307260,
+      "salida": 307483,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 44,
+      "nombre": "La pregunta",
+      "voz": "Pregunta cómo prefieren trabajar.",
+      "pantalla": "20 VOTOS / ¿Y LA OFICINA?",
+      "visual": "Mostrar el total y acercar a Carlos medio segundo.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 44,
+      "hasta": 127,
+      "nombre": "Empate",
+      "voz": "Lee las opciones híbrida y remota.",
+      "pantalla": "HÍBRIDO 10 / REMOTO 10",
+      "visual": "Dos barras alcanzan la misma longitud al ritmo de la lectura.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 127,
+      "hasta": 179,
+      "nombre": "Nadie",
+      "voz": "Reacciona al resultado del trabajo presencial.",
+      "pantalla": "OFICINA 0",
+      "visual": "Incorporar una línea vacía con el cero en naranja. Conservar las otras dos.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 179,
+      "hasta": 223,
+      "nombre": "Voto 21",
+      "voz": "Termina su comentario antes de pasar a la siguiente encuesta.",
+      "pantalla": "Tu voto sería el 21. ¿Qué eliges?",
+      "visual": "Sostener el empate y el cero sobre la última pregunta.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 307286,
+      "reel": 26,
+      "descripcion": "Los veinte votos del encuentro."
+    },
+    {
+      "original": 307345,
+      "reel": 85,
+      "descripcion": "Híbrido y remoto empatan con diez votos cada uno."
+    },
+    {
+      "original": 307414,
+      "reel": 154,
+      "descripcion": "El cero de oficina queda a la vista junto al empate."
+    },
+    {
+      "original": 307466,
+      "reel": 206,
+      "descripcion": "La pregunta del voto 21 llega con la reacción de Carlos."
+    }
+  ],
+  "descripcion": "Veinte votos y ni uno para la oficina a tiempo completo. 😅\n\nEn el Encuentro preguntamos cómo preferíamos trabajar. Diez eligieron remoto y los otros diez, híbrido.\n\nDiez personas sí querían combinar la casa y la oficina. Me dio curiosidad saber para qué guardaríamos esos días. ¿Para sentarnos al lado de alguien que acaba de entrar al equipo? ¿Para destrabar juntos un problema que lleva una semana dando vueltas por el chat? ¿O para almorzar con los socios?\n\nTú tienes el voto 21. ¿Remoto, híbrido u oficina? Si eliges híbrido, cuéntame qué haría que valiera la pena el viaje.\n\n#ElFrontend #TrabajoRemoto #TrabajoHíbrido #DesarrolladoresCubanos"
+}

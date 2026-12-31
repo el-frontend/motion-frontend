@@ -1,0 +1,97 @@
+{
+  "id": "EDC-165",
+  "lote": 2,
+  "slug": "edc-165-cuatro-mil-lineas",
+  "fps": 30,
+  "duracion": 1366,
+  "ponente": "Reinier Hernández Ávila",
+  "encuadre": "Segunda cámara de abajo, con gafas y audífonos blancos. Recortar por debajo del cursor del ratón y dejar espacio para los movimientos de la cabeza.",
+  "ventana": [
+    428,
+    668,
+    238,
+    244
+  ],
+  "cortes": [
+    {
+      "entrada": 346585,
+      "salida": 347503,
+      "destino": 0
+    },
+    {
+      "entrada": 347927,
+      "salida": 348375,
+      "destino": 918
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 218,
+      "nombre": "El crecimiento",
+      "voz": "Las funciones crecen y con ellas los archivos.",
+      "pantalla": "UN ARCHIVO DE / 4.000 LÍNEAS",
+      "visual": "La ventana se abre y un fichero se estira hacia abajo.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 218,
+      "hasta": 687,
+      "nombre": "El archivo",
+      "voz": "La IA trabaja con un fichero de 4.000 líneas que nadie refactorizó.",
+      "pantalla": "4.000 LÍNEAS",
+      "visual": "Acumular renglones hasta desbordar el papel. Detener la cifra en la pausa.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 687,
+      "hasta": 918,
+      "nombre": "El rodeo",
+      "voz": "La IA empieza a crear scripts para poder leer el documento.",
+      "pantalla": "UN SCRIPT / PARA LEERLO",
+      "visual": "Dibujar un recorrido de vuelta hasta el mismo archivo con una flecha naranja.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 918,
+      "hasta": 1254,
+      "nombre": "Los controles",
+      "voz": "Reinier emplea límites, pruebas automáticas y un linter.",
+      "pantalla": "Pruebas y linter",
+      "visual": "Colocar topes sobre el documento y marcar los dos controles al nombrarlos.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 1254,
+      "hasta": 1366,
+      "nombre": "El límite",
+      "voz": "Resume el propósito de esos controles con «de aquí no salgas».",
+      "pantalla": "Ponle límites antes de que crezca.",
+      "visual": "Volver a Reinier y dejar el último gesto visible.",
+      "transicion": "Sostener el cierre"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 346657,
+      "reel": 72,
+      "descripcion": "Reinier ilustra cómo crece una función."
+    },
+    {
+      "original": 346892,
+      "reel": 307,
+      "descripcion": "Una hoja se alarga hasta mostrar las 4.000 líneas del ejemplo."
+    },
+    {
+      "original": 347382,
+      "reel": 797,
+      "descripcion": "Un script intenta leer el mismo archivo."
+    },
+    {
+      "original": 348342,
+      "reel": 1333,
+      "descripcion": "La placa final resume la propuesta de poner límites."
+    }
+  ],
+  "descripcion": "Una función crece, el archivo llega a 4.000 líneas y la IA termina creando scripts para leerlo. Reinier explica qué controles pondría antes de llegar a ese punto. ¿Cuál usarías en tu proyecto?"
+}

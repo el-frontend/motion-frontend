@@ -1,0 +1,83 @@
+{
+  "id": "EDC-181",
+  "slug": "edc-181-dos-dispositivos",
+  "fps": 30,
+  "duracion": 580,
+  "ponente": "José Alejandro Concepción Álvarez",
+  "encuadre": "José Alejandro habla arriba a la izquierda. Conservo el ancho de su ventana porque se inclina al comparar los dos dispositivos.",
+  "ventana": [
+    159,
+    295,
+    307,
+    258
+  ],
+  "cortes": [
+    {
+      "entrada": 370990,
+      "salida": 371570,
+      "destino": 0,
+      "fundidoVoz": 566
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 144,
+      "nombre": "El contrato",
+      "voz": "Presenta la especificación y los tests. La función responde como se espera.",
+      "pantalla": "DOS VERSIONES. / ¿CUÁL GUARDAS?",
+      "visual": "Abrir con la pregunta sobre el plano del ponente. Bajo el título, dos marcas confirman especificación y pruebas.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 144,
+      "hasta": 327,
+      "nombre": "Sin conexión",
+      "voz": "El usuario pierde la conexión. La aplicación debe funcionar sin red.",
+      "pantalla": "SIN CONEXIÓN",
+      "visual": "Abrir en 0,72 s. Una línea entre los equipos se interrumpe en el centro. Se conserva el documento sobre el primero.",
+      "transicion": "Continuidad"
+    },
+    {
+      "desde": 327,
+      "hasta": 519,
+      "nombre": "Otro dispositivo",
+      "voz": "El usuario escribe un archivo y recupera la conexión en otro dispositivo.",
+      "pantalla": "Mismo usuario / A / B",
+      "visual": "Dibujar la segunda copia al inclinarse el ponente. Volver a trazar el enlace sin fusionar los archivos.",
+      "transicion": "Corte al gesto"
+    },
+    {
+      "desde": 519,
+      "hasta": 580,
+      "nombre": "La decisión",
+      "voz": "Pregunta con qué versión quedarse.",
+      "pantalla": "¿Con qué versión te quedas?",
+      "visual": "Recuperar al ponente antes de la pregunta. Mantener ambas letras del mismo tamaño. Terminar con la entonación en el aire.",
+      "transicion": "Sostener la pregunta"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 371018,
+      "reel": 28,
+      "descripcion": "El ponente plantea el dilema. La pregunta se lee antes de que cambie la toma."
+    },
+    {
+      "original": 371236,
+      "reel": 246,
+      "descripcion": "Se rompe la conexión entre las dos pantallas."
+    },
+    {
+      "original": 371450,
+      "reel": 460,
+      "descripcion": "Las copias A y B pertenecen al mismo usuario. Ninguna lleva una marca de victoria."
+    },
+    {
+      "original": 371540,
+      "reel": 550,
+      "descripcion": "Regresa el gesto de José Alejandro. Queda la pregunta en primer plano."
+    }
+  ],
+  "descripcion": "La función pasa las pruebas. Un usuario edita un archivo sin conexión y vuelve a conectarse desde otro dispositivo. ¿Con qué versión te quedas?"
+}

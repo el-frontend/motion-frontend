@@ -1,0 +1,92 @@
+{
+  "id": "EDC-137",
+  "lote": 3,
+  "slug": "edc-137-tabla-de-agentes",
+  "fps": 30,
+  "duracion": 881,
+  "ponente": "Carlos Chao",
+  "encuadre": "Carlos aparece en la esquina inferior derecha de la diapositiva. Ampliar esa ventana y reconstruir la tabla en vertical sin los cursores del directo.",
+  "ventana": [
+    1650,
+    880,
+    250,
+    178
+  ],
+  "cortes": [
+    {
+      "entrada": 294584,
+      "salida": 295465,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 156,
+      "nombre": "La sala votó",
+      "voz": "Carlos presenta la tabla del encuentro.",
+      "pantalla": "CLAUDE CODE ARRIBA / ¿Y COPILOT?",
+      "visual": "Acercar su cámara y situar la pregunta encima.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 156,
+      "hasta": 366,
+      "nombre": "La fila S",
+      "voz": "Coincide con la valoración de Claude Code.",
+      "pantalla": "S · CLAUDE CODE",
+      "visual": "Abrir plano y revelar la primera fila con un único nombre.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 366,
+      "hasta": 624,
+      "nombre": "La mitad",
+      "voz": "Lee las herramientas de los grupos A y B.",
+      "pantalla": "A · Codex, Antigravity, OpenCode / B · Cursor, Devin, Pi",
+      "visual": "Alinear cada grupo bajo la fila S y sostener los nombres para su lectura.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 624,
+      "hasta": 744,
+      "nombre": "La fila D",
+      "voz": "Llega a Copilot y lo valora desde su propia experiencia.",
+      "pantalla": "C · Sin entradas / D · GitHub Copilot",
+      "visual": "Conservar la fila C libre y subrayar la D. Separar la opinión individual.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 744,
+      "hasta": 881,
+      "nombre": "Tu turno",
+      "voz": "Dice que lo ha probado en varios sitios y explica por qué no le gusta.",
+      "pantalla": "¿Qué moverías de fila?",
+      "visual": "Quitar la tabla y volver a la expresión de Carlos.",
+      "transicion": "Sostener hasta el final"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 294609,
+      "reel": 25,
+      "descripcion": "Carlos presenta la tabla que votó la sala."
+    },
+    {
+      "original": 294866,
+      "reel": 282,
+      "descripcion": "Claude Code ocupa la primera fila en solitario."
+    },
+    {
+      "original": 295269,
+      "reel": 685,
+      "descripcion": "La tabla completa, con la fila C vacía y Copilot en D."
+    },
+    {
+      "original": 295398,
+      "reel": 814,
+      "descripcion": "La opinión de Carlos da paso al turno de quien mira."
+    }
+  ],
+  "descripcion": "A Claude Code le dejamos la fila S entera. A GitHub Copilot le tocó la D. Y en el medio hubo una decisión con la que yo mismo habría votado distinto. 👀\n\nAsí quedó la tabla que armamos en el Encuentro de Desarrolladores Cubanos.\n\nS · Claude Code\nA · Codex, Antigravity y OpenCode\nB · Cursor, Devin y Pi\nC · Vacía\nD · GitHub Copilot\n\nYo habría puesto a Devin por encima de Codex. La sala los dejó al revés. Ahí es donde se pone buena la conversación, porque cada cual llega con una tarea distinta en la cabeza.\n\nTe dejo hacer un solo cambio en la tabla. ¿Qué herramienta moverías y qué te pasó usándola para ganarse ese puesto?\n\n#ElFrontend #ClaudeCode #Codex #GitHubCopilot #DesarrolladoresCubanos"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "EDC-170",
+  "slug": "edc-170-pruebas-ia",
+  "fps": 30,
+  "duracion": 444,
+  "ponente": "Alex Brito de las Cuevas",
+  "encuadre": "Alex está en la tercera ventana de abajo. Mantengo visibles sus gestos y abro el plano para conectar la implementación y las pruebas.",
+  "ventana": [
+    693,
+    655,
+    243,
+    247
+  ],
+  "cortes": [
+    {
+      "entrada": 355986,
+      "salida": 356430,
+      "destino": 0
+    }
+  ],
+  "escenas": [
+    {
+      "desde": 0,
+      "hasta": 69,
+      "nombre": "Pasan las pruebas",
+      "voz": "Alex concede que las pruebas pueden pasar.",
+      "pantalla": "PASAN LOS TESTS. / ¿TODO BIEN?",
+      "visual": "Entrar cerca de Alex y dejar espacio a la izquierda mientras baja la mano. La pregunta se asienta antes del primer segundo.",
+      "transicion": "Corte por frase"
+    },
+    {
+      "desde": 69,
+      "hasta": 177,
+      "nombre": "Un solo autor",
+      "voz": "Explica que la IA también escribió los tests.",
+      "pantalla": "IA / Código / Tests",
+      "visual": "Abrir en 0,72 s. Desde una misma marca IA se trazan dos ramas hacia el código y los tests.",
+      "transicion": "Continuidad"
+    },
+    {
+      "desde": 177,
+      "hasta": 333,
+      "nombre": "El circuito",
+      "voz": "Puede escribir las pruebas en función del código que ya produjo.",
+      "pantalla": "Código / Tests / ¿Y el requisito?",
+      "visual": "Curvar la segunda rama de vuelta a la primera. Dejar fuera del circuito la pregunta por el requisito.",
+      "transicion": "Corte al gesto"
+    },
+    {
+      "desde": 333,
+      "hasta": 444,
+      "nombre": "El matiz",
+      "voz": "Matiza que depende de las indicaciones que reciba.",
+      "pantalla": "¿Qué le pediste a la IA?",
+      "visual": "Cortar de vuelta a Alex y sostener la placa mientras completa la salvedad.",
+      "transicion": "Sostener el gesto"
+    }
+  ],
+  "fotogramas": [
+    {
+      "original": 356013,
+      "reel": 27,
+      "descripcion": "La pregunta ocupa el tercio superior. Se mantiene el gesto de Alex."
+    },
+    {
+      "original": 356144,
+      "reel": 158,
+      "descripcion": "IA es el origen común de las dos flechas."
+    },
+    {
+      "original": 356262,
+      "reel": 276,
+      "descripcion": "La segunda flecha vuelve al código. La pregunta queda fuera del circuito."
+    },
+    {
+      "original": 356390,
+      "reel": 404,
+      "descripcion": "La placa de cierre devuelve la atención a las instrucciones."
+    }
+  ],
+  "descripcion": "El test pasa. La misma IA escribió el código y decidió qué debía comprobar la prueba. Si ambos comparten un error, ¿cómo lo descubrirías?"
+}
